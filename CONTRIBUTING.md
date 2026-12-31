@@ -1,16 +1,17 @@
 # Contributing to Doodlez
 
-Doodlez is in early design. These are proposed standards for contributors. Public contributions will be enabled once artwork and quality standards are stable. Review the public project README and any available asset guidelines before beginning.
+Doodlez is in private development. These are proposed standards for contributors. Public contributions will be enabled once artwork and quality standards are stable. Review the public project README and any available asset guidelines before beginning.
 
 ## Asset workflow
 
 1. Identify a useful subject and its collection. Search existing assets to avoid near-duplicates.
 2. Create an original concept and editable SVG using the approved style guide.
 3. Record provenance, intended description, useful tags and synonyms, supported variants and color roles.
-4. Place authored source and metadata in the canonical asset directory chosen during architecture.
-5. Run the repository's actual validator and generator scripts once they exist.
+4. Place authored source and metadata in the canonical `assets/<collection>/<slug>/` directory.
+5. Run `pnpm run validate`, `pnpm run generate`, and `pnpm run check`.
 6. Inspect the generated component, plain/sticker variants, transparent exports, light/dark backgrounds and representative sizes.
-7. Submit the source, relevant generated changes according to repository policy, and visual examples or test evidence for review.
+7. Run `pnpm run review:contrast --sheets /tmp/doodlez-review` with Pillow and `rsvg-convert` available. Inspect all supported presets at 48px and 96px (and larger sizes as needed); do not accept low-contrast subjects merely because generation passes. Classify every canonical ink paint: exposed ink, exterior filled outline, or fixed interior detail. Never recolor all strokes or force sticker mode to hide a dark-plain issue.
+8. Submit the source, relevant generated changes according to repository policy, and visual examples or test evidence for review.
 
 Do not manually modify generated components when the intended fix belongs in source art, metadata or generation templates. Do not submit copyrighted characters, externally sourced artwork, unlicensed fonts, traced third-party images or code that the project lacks permission to redistribute. Track any approved non-original input and its licensing requirements.
 

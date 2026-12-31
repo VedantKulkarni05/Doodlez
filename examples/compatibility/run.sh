@@ -5,23 +5,30 @@ root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
 fixtures="$root/examples/compatibility"
 browser=false
 tooling=false
+vite=false
 reuse=""
 while (($#)); do
   case "$1" in
     --browser) browser=true;;
     --tooling) tooling=true;;
+    --vite) vite=true;;
     --reuse)
       shift
       if (($# == 0)); then echo "--reuse needs an existing evidence directory"; exit 2; fi
-      reuse="$(realpath "$1")"
-      if [[ "$reuse" != /tmp/doodlez-compat-* || ! -d "$reuse/npm-cache" ]]; then
-        echo "Invalid previous compatibility evidence directory: $reuse"; exit 2
+      if ! reuse="$(realpath -e -- "$1")" ||
+        [[ ! "$(basename -- "$reuse")" =~ ^doodlez-compat-[[:alnum:]]{6}$ || ! -d "$reuse/npm-cache" || ! -f "$reuse/pack.json" ]]; then
+        echo "Invalid previous compatibility evidence directory: $1" >&2; exit 2
       fi;;
     *) echo "Unknown option: $1"; exit 2;;
   esac
   shift
 done
-work="$(mktemp -d /tmp/doodlez-compat-XXXXXX)"
+# Respect the caller's TMPDIR; Arch Linux commonly mounts /tmp as size-limited tmpfs.
+if ! temp_root="$(realpath -e -- "${TMPDIR:-/tmp}")" || [[ ! -d "$temp_root" || ! -w "$temp_root" ]]; then
+  echo "Temporary directory must exist and be writable: ${TMPDIR:-/tmp}" >&2
+  exit 2
+fi
+work="$(mktemp -d -- "$temp_root/doodlez-compat-XXXXXX")"
 echo "Compatibility evidence: $work"
 export npm_config_cache="$work/npm-cache"
 export NEXT_TELEMETRY_DISABLED=1
@@ -44,9 +51,19 @@ npm install --strict-peer-deps --ignore-scripts --no-audit --no-fund --save-exac
   "$archive" react@18.3.1 react-dom@18.3.1 @types/react@18 @types/react-dom@18 typescript@5.9.3
 cp "$fixtures/react18.mjs" .
 cp "$root/packages/react/tests/fixtures/consumer.tsx" .
-node react18.mjs
+node react18.mjs 18.3.1 "$root/packages/react/src/generated/catalog.json"
 node node_modules/typescript/bin/tsc --noEmit --strict --module NodeNext --moduleResolution NodeNext --target ES2022 --jsx react-jsx --types react consumer.tsx
 echo "PASS React 18 runtime, consumer declarations and strict peer resolution"
+mkdir "$work/react19"
+cd "$work/react19"
+printf '%s\n' '{"name":"doodlez-react19-fixture","private":true,"type":"module"}' > package.json
+npm install --strict-peer-deps --ignore-scripts --no-audit --no-fund --save-exact \
+  "$archive" react@19.3.1 react-dom@19.3.1 @types/react@19.3.4 @types/react-dom@19.3.0 typescript@5.9.3
+cp "$fixtures/react18.mjs" .
+cp "$root/packages/react/tests/fixtures/consumer.tsx" .
+node react18.mjs 19.3.1 "$root/packages/react/src/generated/catalog.json"
+node node_modules/typescript/bin/tsc --noEmit --strict --module NodeNext --moduleResolution NodeNext --target ES2022 --jsx react-jsx --types react consumer.tsx
+echo "PASS React 19 runtime, consumer declarations and strict peer resolution"
 mkdir "$work/next"
 cp -r "$fixtures/next/." "$work/next/"
 cd "$work/next"
@@ -62,6 +79,16 @@ if "$browser"; then
   node node_modules/playwright/cli.js install chromium --only-shell
   cp "$fixtures/browser.mjs" .
   node browser.mjs
+fi
+if "$vite"; then
+  mkdir "$work/vite"
+  cd "$work/vite"
+  printf '%s\n' '{"name":"doodlez-vite-fixture","private":true,"type":"module"}' > package.json
+  npm install --strict-peer-deps --ignore-scripts --no-audit --no-fund --save-exact "$archive" vite@8.4.1 react@19.3.1 react-dom@19.3.1
+  cp -r "$fixtures/vite/." .
+  node node_modules/vite/bin/vite.js build single --outDir ../dist-single
+  node node_modules/vite/bin/vite.js build all --outDir ../dist-all
+  node check.mjs
 fi
 if "$tooling"; then
   mkdir "$work/tooling"

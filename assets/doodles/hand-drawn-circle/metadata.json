@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "slug": "hand-drawn-circle",
+  "component": "HandDrawnCircle",
+  "name": "Hand-drawn Circle",
+  "collection": "Doodles & Symbols",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent"
+  ],
+  "accent_default": "#F05252",
+  "accent_test": "#8AD6AE",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "recommended_display_px": 96,
+  "tags": [
+    "highlight",
+    "circle",
+    "annotation",
+    "emphasis"
+  ],
+  "synonyms": [
+    "hand-drawn circle",
+    "highlight",
+    "circle"
+  ],
+  "use_cases": [
+    "creative websites",
+    "developer portfolios",
+    "annotations"
+  ],
+  "description": "An imperfect red annotation circle",
+  "provenance": "Owner-provided Claude-generated artwork, visually accepted; original source retained in private intake. Public license review pending.",
+  "license_status": "pending-review",
+  "changes": [
+    "Normalize explicit SVG paint attributes and semantic theme roles; preserve default artwork and authored contour."
+  ]
+}

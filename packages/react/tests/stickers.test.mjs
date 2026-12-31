@@ -68,6 +68,8 @@ test("render every catalog preset and optionally emit actual SSR SVGs", () => {
       const html = draw(stickers[record.component],{size:Math.max(...record.viewBox.slice(2)),theme,variant:mode,
         ...(variant.startsWith("accent") ? {accent:record.accentTest} : {})});
       assert.match(html,/^<svg /);
+      assert.match(html,/aria-hidden="true" focusable="false"/);
+      assert.doesNotMatch(html,/\sid=|\son[a-z]+=/);
       assert.doesNotMatch(html,/data-(?:fill|stroke)-role|var\(--doodlez/);
       if(out) writeFileSync(join(out,path.split("/").at(-1)),html);
     }
@@ -80,6 +82,17 @@ test("malformed size and JS label input are handled safely", () => {
   assert.match(draw(CurvedArrow,{size:"12rem"}), /style="[^"]*width:12rem;height:auto/);
   assert.match(draw(Coffee,{"aria-label":123}), /aria-hidden="true"/);
   assert.match(draw(Coffee,{focusable:true}), /focusable="false"/);
+});
+test("malformed Booleanish ARIA inputs retain safe decorative and named defaults", () => {
+  for (const value of ["invalid", 1, {}, []]) {
+    assert.match(draw(Coffee,{"aria-hidden":value,focusable:value}), /aria-hidden="true" focusable="false"/);
+    const named=draw(Coffee,{"aria-label":"Coffee","aria-hidden":value,focusable:value,"aria-describedby":42});
+    assert.match(named,/role="img" aria-label="Coffee" focusable="false"/);
+    assert.doesNotMatch(named,/aria-hidden=|aria-describedby=/);
+  }
+  assert.match(draw(Coffee,{"aria-hidden":"false",focusable:"true","aria-describedby":" hint "}), /aria-describedby="hint" aria-hidden="false" focusable="true"/);
+  const label="  लांब वर्णन — Aleksandra Wiśniewska-Kowalczyk & <coffee>  ";
+  assert.match(draw(Coffee,{"aria-label":label}), /aria-label="लांब वर्णन — Aleksandra Wiśniewska-Kowalczyk &amp; &lt;coffee&gt;"/);
 });
 test("CSS motion stylesheet is opt-in and respects media preferences", () => {
   const css = readFileSync(new URL("../dist/interactions/interactions.css",import.meta.url),"utf8");
@@ -96,4 +109,35 @@ test("CSS dimensions never produce invalid SVG length attributes", () => {
   }
   assert.match(draw(CurvedArrow,{size:"96"}),/style="[^"]*width:96px;height:auto/);
   assert.match(draw(CurvedArrow,{width:"100%",style:{width:80}}),/style="[^"]*width:80px;height:auto/);
+});
+
+test("all assets support accessible naming and their declared default mode", () => {
+  const catalog = JSON.parse(readFileSync(new URL("../src/generated/catalog.json", import.meta.url), "utf8"));
+  for (const record of catalog) {
+    const Component = stickers[record.component];
+    assert.equal(draw(Component), draw(Component, {variant:record.defaultMode}));
+    assert.match(draw(Component, {"aria-label":"Illustration"}), /role="img" aria-label="Illustration"/);
+    assert.match(draw(Component, {theme:"dark"}), /^<svg /);
+    if (!record.modes.includes("sticker")) {
+      assert.equal(draw(Component,{variant:"sticker"}),draw(Component,{variant:"plain"}));
+    }
+    if (!record.colorRoles.includes("accent")) {
+      assert.equal(draw(Component,{accent:"#123456"}),draw(Component));
+    }
+  }
+});
+
+test("dark contrast edges are isolated from light, backed, and implicit-theme artwork", () => {
+  for (const Component of [Coffee, CodingStickman, stickers.VectorPen, stickers.Rocket]) {
+    const dark = draw(Component, {theme:"dark",variant:"plain"});
+    assert.match(dark, /stroke="#9B9B9B"/);
+    assert.match(dark, /#191919/);
+    for (const props of [{theme:"light",variant:"plain"}, {variant:"plain"}]) {
+      assert.doesNotMatch(draw(Component,props), /#9B9B9B/);
+    }
+  }
+  assert.doesNotMatch(draw(Coffee,{theme:"dark",variant:"sticker"}), /#9B9B9B/);
+  assert.match(draw(stickers.ThinkingStickman,{theme:"dark"}), /#8BAEFF/);
+  assert.match(draw(stickers.ThinkingStickman,{theme:"light"}), /#346BFF/);
+  assert.doesNotMatch(draw(CurvedArrow,{theme:"dark"}), /#9B9B9B/);
 });

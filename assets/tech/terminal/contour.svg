@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <g transform="translate(8 8) scale(0.9375)">
+    <g id="outer-contour">
+      <g transform="rotate(-8 128 128)">
+        <path d="M44 61 Q42 49 56 48 L201 48 Q213 48 214 62 L217 170 Q216 186 202 186 L192 186 Q194 195 200 201 L194 210 Q180 214 172 187 L90 187 Q87 213 69 210 L61 202 Q72 198 76 186 L55 186 Q42 186 42 172 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d="M222 40 l7 -12 M230 54 l13 -2" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

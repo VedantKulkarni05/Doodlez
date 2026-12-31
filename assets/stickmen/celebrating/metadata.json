@@ -1,0 +1,46 @@
+{
+  "slug": "celebrating",
+  "collection": "Stickmen",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain"
+  ],
+  "theme_roles": [
+    "fixed-ink",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": null,
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Uniformly inset full artwork by 14 reference units, including sparks.",
+    "Body/hand ink changes on dark, fixed face/head ink.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
+  ],
+  "recommended_display_px": 96,
+  "component": "CelebratingStickman",
+  "name": "Celebrating Stickman",
+  "tags": [
+    "celebration",
+    "success",
+    "joy"
+  ],
+  "synonyms": [
+    "cheering",
+    "victory",
+    "achievement"
+  ],
+  "use_cases": [
+    "milestones",
+    "success states"
+  ],
+  "description": "A stickman raising both arms in celebration",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

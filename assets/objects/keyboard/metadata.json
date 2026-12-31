@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "keyboard",
+  "component": "Keyboard",
+  "name": "Keyboard",
+  "collection": "Playful Objects",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge"
+  ],
+  "accent_default": "#B8A1FF",
+  "accent_test": "#8AD6AE",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "recommended_display_px": 96,
+  "tags": [
+    "typing",
+    "mechanical",
+    "desk",
+    "workspace"
+  ],
+  "synonyms": [
+    "keyboard",
+    "typing",
+    "mechanical"
+  ],
+  "use_cases": [
+    "creative websites",
+    "developer portfolios",
+    "workspace & design"
+  ],
+  "description": "A tilted compact mechanical keyboard with colored keycaps",
+  "provenance": "Owner-provided Claude-generated artwork, visually accepted; original source retained in private intake. Public license review pending.",
+  "license_status": "pending-review",
+  "changes": [
+    "Normalize explicit SVG paint attributes and semantic theme roles; preserve default artwork and authored contour."
+  ]
+}

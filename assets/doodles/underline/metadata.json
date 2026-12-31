@@ -1,0 +1,45 @@
+{
+  "slug": "underline",
+  "collection": "Doodles & Symbols",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain"
+  ],
+  "theme_roles": [
+    "accent",
+    "surface-ink"
+  ],
+  "accent_default": "#FFD65A",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Normalize to 256×112 wide canvas without distorting drawing.",
+    "Underline ink adapts; highlight stroke is independently customizable. Plain-only."
+  ],
+  "accent_test": "#8AD6AE",
+  "recommended_display_px": 48,
+  "component": "Underline",
+  "name": "Underline",
+  "tags": [
+    "underline",
+    "highlight",
+    "annotation"
+  ],
+  "synonyms": [
+    "emphasis",
+    "marker",
+    "stroke"
+  ],
+  "use_cases": [
+    "headings",
+    "annotations"
+  ],
+  "description": "A hand-drawn underline with a colored highlight",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

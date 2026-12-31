@@ -13,6 +13,11 @@ export function PocketGhost(props: StickerProps) {
           <path d={"M49 54 l-10 -10 M42 75 l-15 -3"} fill={"none"} stroke={"#FFFFFF"} strokeWidth={"15"} strokeLinecap={"round"} strokeLinejoin={"round"} />
         </>
       )}
+      {resolved.darkPlain && (
+        <>
+          <path d={"M67 91 Q72 48 126 48 Q181 48 190 100 L197 187 Q198 204 183 201 L163 193 L138 206 L113 195 L86 206 Q66 208 65 190 Z"} fill={"none"} stroke={"#9B9B9B"} strokeWidth={"15.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
+        </>
+      )}
       <path d={"M70 147 Q43 130 36 150 M186 146 Q209 130 222 149"} fill={"none"} stroke={resolved.ink} strokeWidth={"7"} strokeLinecap={"round"} strokeLinejoin={"round"} />
       <path d={"M67 91 Q72 48 126 48 Q181 48 190 100 L197 187 Q198 204 183 201 L163 193 L138 206 L113 195 L86 206 Q66 208 65 190 Z"} fill={resolved.accent} stroke={"#191919"} strokeWidth={"7.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
       <circle cx={"113"} cy={"115"} r={"3.7"} fill={"#191919"} stroke={"none"} strokeWidth={"0"} />

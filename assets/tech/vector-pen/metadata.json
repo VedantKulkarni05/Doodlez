@@ -1,0 +1,50 @@
+{
+  "slug": "vector-pen",
+  "collection": "Tech & Creative",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-blue",
+    "surface-edge"
+  ],
+  "accent_default": "#FFD65A",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Authored continuous nib silhouette and separate control-handle/line backing.",
+    "Nominated nib fill as accent; blue control marks and interior ink remain fixed.",
+    "Made inherited group paint explicit on child shapes for strict engine ingestion; geometry and paint values unchanged.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged. Exposed cobalt strokes use lighter blue in dark plain."
+  ],
+  "accent_test": "#8AD6AE",
+  "recommended_display_px": 96,
+  "component": "VectorPen",
+  "name": "Vector Pen",
+  "tags": [
+    "design",
+    "vector",
+    "pen"
+  ],
+  "synonyms": [
+    "bezier",
+    "pen tool",
+    "illustration"
+  ],
+  "use_cases": [
+    "design tools",
+    "portfolios"
+  ],
+  "description": "A tilted vector pen nib with control handles",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

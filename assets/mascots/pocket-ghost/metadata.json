@@ -8,6 +8,8 @@
   ],
   "theme_roles": [
     "accent",
+    "fixed-ink",
+    "surface-edge",
     "surface-ink"
   ],
   "accent_default": "#8AD6AE",
@@ -20,7 +22,8 @@
   "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
   "changes": [
     "Authored body, arm and expression-mark contours.",
-    "Exposed arm ink adapts; body accent adjustable, pocket and facial ink fixed."
+    "Exposed arm ink adapts; body accent adjustable, pocket and facial ink fixed.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
   ],
   "accent_test": "#B8A1FF",
   "recommended_display_px": 96,

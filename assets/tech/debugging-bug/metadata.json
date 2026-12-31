@@ -1,0 +1,49 @@
+{
+  "slug": "debugging-bug",
+  "collection": "Tech & Creative",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": "#B8A1FF",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "changes": [
+    "New original debugging mascot; broad shell accent, two dot eyes only per owner feedback.",
+    "Authored contour follows legs, antennae and shell."
+  ],
+  "accent_test": "#8AD6AE",
+  "recommended_display_px": 96,
+  "component": "DebuggingBug",
+  "name": "Debugging Bug",
+  "tags": [
+    "debugging",
+    "bug",
+    "code",
+    "beetle"
+  ],
+  "synonyms": [
+    "issue",
+    "error",
+    "fix"
+  ],
+  "use_cases": [
+    "developer documentation",
+    "bug reports"
+  ],
+  "description": "A beetle with two dot eyes, antennae and a split wing shell",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

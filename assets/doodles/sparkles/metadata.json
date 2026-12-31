@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "slug": "sparkles",
+  "component": "Sparkles",
+  "name": "Sparkles",
+  "collection": "Doodles & Symbols",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "surface-ink"
+  ],
+  "accent_default": "#FFD65A",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "recommended_display_px": 96,
+  "tags": [
+    "sparkles",
+    "stars",
+    "celebration"
+  ],
+  "synonyms": [
+    "twinkle",
+    "shine",
+    "magic"
+  ],
+  "use_cases": [
+    "highlights",
+    "celebration",
+    "decorative accents"
+  ],
+  "description": "Three hand-drawn four-point sparkles",
+  "license_status": "pending-review",
+  "provenance": "Original Doodlez Phase 2 artwork adapted for Phase 6.5; no third-party art; licensing decision pending.",
+  "changes": [
+    "Preserve original three stars and highlight; inset for authored backing.",
+    "Accent on dominant star; exposed outline contrast."
+  ],
+  "accent_test": "#8AD6AE"
+}

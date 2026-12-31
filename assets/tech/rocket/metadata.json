@@ -1,0 +1,47 @@
+{
+  "slug": "rocket",
+  "collection": "Tech & Creative",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge"
+  ],
+  "accent_default": "#346BFF",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Authored body, fins, exhaust, flame and motion-mark contours.",
+    "Window accent only; preserve red nose, paper body and fixed outline.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
+  ],
+  "accent_test": "#B8A1FF",
+  "recommended_display_px": 48,
+  "component": "Rocket",
+  "name": "Rocket",
+  "tags": [
+    "rocket",
+    "launch",
+    "space"
+  ],
+  "synonyms": [
+    "spaceship",
+    "liftoff"
+  ],
+  "use_cases": [
+    "product launches",
+    "onboarding"
+  ],
+  "description": "A small rocket taking off",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

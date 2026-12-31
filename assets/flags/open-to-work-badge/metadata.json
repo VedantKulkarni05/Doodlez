@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "open-to-work-badge",
+  "component": "OpenToWorkBadge",
+  "name": "Open to Work Badge",
+  "collection": "Flags & Badges",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge"
+  ],
+  "accent_default": "#8AD6AE",
+  "accent_test": "#B8A1FF",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "recommended_display_px": 160,
+  "tags": [
+    "hiring",
+    "career",
+    "portfolio",
+    "available"
+  ],
+  "synonyms": [
+    "open to work badge",
+    "hiring",
+    "career"
+  ],
+  "use_cases": [
+    "creative websites",
+    "developer portfolios",
+    "status badges"
+  ],
+  "description": "A hand-lettered green Open to Work badge",
+  "provenance": "Owner-provided Claude-generated artwork, visually accepted; original source retained in private intake. Public license review pending.",
+  "license_status": "pending-review",
+  "changes": [
+    "Normalize explicit SVG paint attributes and semantic theme roles; preserve default artwork and authored contour."
+  ]
+}

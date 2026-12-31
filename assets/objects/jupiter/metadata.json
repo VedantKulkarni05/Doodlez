@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "jupiter",
+  "component": "Jupiter",
+  "name": "Jupiter",
+  "collection": "Playful Objects",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": "#FAF9F6",
+  "accent_test": "#8AD6AE",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "recommended_display_px": 96,
+  "tags": [
+    "gas giant",
+    "planet",
+    "space"
+  ],
+  "synonyms": [
+    "jupiter",
+    "gas giant",
+    "planet"
+  ],
+  "use_cases": [
+    "creative websites",
+    "developer portfolios",
+    "celestial bodies"
+  ],
+  "description": "A striped gas giant with a red spot",
+  "provenance": "Owner-provided Claude-generated artwork, visually accepted; original source retained in private intake. Public license review pending.",
+  "license_status": "pending-review",
+  "changes": [
+    "Normalize explicit SVG paint attributes and semantic theme roles; preserve default artwork and authored contour."
+  ]
+}

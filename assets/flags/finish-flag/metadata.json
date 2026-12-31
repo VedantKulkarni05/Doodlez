@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "finish-flag",
+  "component": "FinishFlag",
+  "name": "Finish Flag",
+  "collection": "Flags & Badges",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "fixed-ink",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": null,
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "recommended_display_px": 96,
+  "tags": [
+    "finish",
+    "flag",
+    "checkered",
+    "race"
+  ],
+  "synonyms": [
+    "milestone",
+    "finish line",
+    "completion"
+  ],
+  "use_cases": [
+    "milestones",
+    "completion",
+    "launch"
+  ],
+  "description": "A tilted checkered finish flag on a pole",
+  "license_status": "pending-review",
+  "provenance": "Original Doodlez Phase 2 artwork adapted for Phase 6.5; no third-party art; licensing decision pending.",
+  "changes": [
+    "Preserve Phase 2 flag/checker shapes; normalize rectangles to closed paths and inset for contour.",
+    "Checker pattern remains fixed; pole adapts to dark mode."
+  ]
+}
