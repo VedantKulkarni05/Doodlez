@@ -1,0 +1,85 @@
+# Internal working documentation (publish only after review)
+AGENTS.md
+/PROJECT.md
+/HANDOFF.md
+/docs/ROADMAP.md
+/docs/DESIGN_SYSTEM.md
+/docs/ARCHITECTURE.md
+/docs/DECISIONS.md
+/docs/QUALITY_RELEASE.md
+/docs/API.md
+
+# Private concept work, handoff artifacts and local agent tooling
+/design/exploration/
+/library-read-*/
+.agents/
+skills-lock.json
+.codex/
+.claude/
+.cursor/
+
+# Dependencies and package-manager caches (keep dependency lockfiles tracked)
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+
+# Generated build artifacts and framework caches
+dist/
+build/
+out/
+.next/
+.turbo/
+.cache/
+*.tsbuildinfo
+*.tgz
+
+# Test output, coverage and temporary reports
+coverage/
+test-results/
+playwright-report/
+playwright/.cache/
+*.log
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration, credentials and deployment state
+.env
+.env.*
+.envrc
+!.env.example
+!.env.sample
+!.env.template
+.npmrc
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.vercel/
+.netlify/
+
+# Local editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Disposable engine/build staging directories
+.doodlez-stage-*/
+build-stage-*/

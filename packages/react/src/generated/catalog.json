@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "coding",
+    "component": "CodingStickman",
+    "name": "Coding stickman",
+    "description": "A stickman writing code at a desk",
+    "collection": "Stickmen",
+    "tags": [
+      "coding",
+      "developer",
+      "work"
+    ],
+    "synonyms": [
+      "programming",
+      "computer"
+    ],
+    "useCases": [
+      "portfolio",
+      "technical blog"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/coding-plain-light.svg",
+      "plain-dark": "svg/coding-plain-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "coffee",
+    "component": "Coffee",
+    "name": "Coffee",
+    "description": "A smiling coffee mug",
+    "collection": "Playful Objects",
+    "tags": [
+      "coffee",
+      "drink",
+      "break"
+    ],
+    "synonyms": [
+      "mug",
+      "caffeine"
+    ],
+    "useCases": [
+      "portfolio",
+      "productivity"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#B8A1FF",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/coffee-plain-light.svg",
+      "plain-dark": "svg/coffee-plain-dark.svg",
+      "sticker": "svg/coffee-sticker.svg",
+      "accent-light": "svg/coffee-accent-light.svg",
+      "accent-dark": "svg/coffee-accent-dark.svg",
+      "accent-sticker": "svg/coffee-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "curved-arrow",
+    "component": "CurvedArrow",
+    "name": "Curved arrow",
+    "description": "A hand-drawn curved arrow",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "arrow",
+      "annotation",
+      "direction"
+    ],
+    "synonyms": [
+      "pointer",
+      "curve"
+    ],
+    "useCases": [
+      "technical blog",
+      "annotation"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      176
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 48,
+    "exports": {
+      "plain-light": "svg/curved-arrow-plain-light.svg",
+      "plain-dark": "svg/curved-arrow-plain-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "pocket-ghost",
+    "component": "PocketGhost",
+    "name": "Pocket ghost",
+    "description": "A friendly ghost with a pocket",
+    "collection": "Mascots",
+    "tags": [
+      "ghost",
+      "mascot",
+      "friendly"
+    ],
+    "synonyms": [
+      "spooky",
+      "character"
+    ],
+    "useCases": [
+      "empty state",
+      "portfolio"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#8AD6AE",
+    "accentTest": "#B8A1FF",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/pocket-ghost-plain-light.svg",
+      "plain-dark": "svg/pocket-ghost-plain-dark.svg",
+      "sticker": "svg/pocket-ghost-sticker.svg",
+      "accent-light": "svg/pocket-ghost-accent-light.svg",
+      "accent-dark": "svg/pocket-ghost-accent-dark.svg",
+      "accent-sticker": "svg/pocket-ghost-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  }
+]

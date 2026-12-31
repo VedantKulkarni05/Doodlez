@@ -1,0 +1,45 @@
+{
+  "slug": "pocket-ghost",
+  "collection": "Mascots",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "surface-ink"
+  ],
+  "accent_default": "#8AD6AE",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Authored body, arm and expression-mark contours.",
+    "Exposed arm ink adapts; body accent adjustable, pocket and facial ink fixed."
+  ],
+  "accent_test": "#B8A1FF",
+  "recommended_display_px": 96,
+  "component": "PocketGhost",
+  "name": "Pocket ghost",
+  "tags": [
+    "ghost",
+    "mascot",
+    "friendly"
+  ],
+  "synonyms": [
+    "spooky",
+    "character"
+  ],
+  "use_cases": [
+    "empty state",
+    "portfolio"
+  ],
+  "description": "A friendly ghost with a pocket",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

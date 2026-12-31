@@ -1,0 +1,42 @@
+{
+  "slug": "curved-arrow",
+  "collection": "Doodles & Symbols",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain"
+  ],
+  "theme_roles": [
+    "surface-ink"
+  ],
+  "accent_default": null,
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Wide 256 \u00d7 176 canvas with preserved geometry; default plain only.",
+    "Curved ink and arrowhead adapt together."
+  ],
+  "recommended_display_px": 48,
+  "component": "CurvedArrow",
+  "name": "Curved arrow",
+  "tags": [
+    "arrow",
+    "annotation",
+    "direction"
+  ],
+  "synonyms": [
+    "pointer",
+    "curve"
+  ],
+  "use_cases": [
+    "technical blog",
+    "annotation"
+  ],
+  "description": "A hand-drawn curved arrow",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

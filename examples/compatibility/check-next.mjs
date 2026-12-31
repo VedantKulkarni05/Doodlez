@@ -1,0 +1,15 @@
+import assert from "node:assert/strict";
+import {readFileSync, readdirSync, statSync} from "node:fs";
+import {join} from "node:path";
+const root=process.argv[2];
+const html=readFileSync(join(root,"out/index.html"),"utf8");
+assert.match(html,/aria-label="Server coffee"/);
+assert.match(html,/data-doodlez-effect="pop"/);
+assert.match(html,/aria-label="Client coffee"/);
+assert.match(html,/data-hydrated="false"/);
+assert.match(html,/viewBox="0 0 256 176"/);
+const find=(dir)=>readdirSync(dir).flatMap(name=>{const p=join(dir,name);return statSync(p).isDirectory()?find(p):[p];});
+const css=find(join(root,"out/_next")).filter(p=>p.endsWith(".css")).map(p=>readFileSync(p,"utf8")).join("");
+assert.match(css,/doodlez-motion/);
+assert.match(css,/prefers-reduced-motion/);
+console.log("Next production export: server SVG, client SSR and motion stylesheet passed.");

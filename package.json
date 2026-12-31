@@ -1,0 +1,16 @@
+{
+  "name": "doodlez-workspace",
+  "private": true,
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "build": "pnpm run generate:check && pnpm --filter doodlez build",
+    "typecheck": "pnpm --filter doodlez typecheck",
+    "test": "pnpm --filter doodlez test",
+    "check": "pnpm run generate:check && pnpm run test:engine && pnpm run typecheck && pnpm run test && pnpm run pack:check",
+    "pack:check": "pnpm --filter doodlez pack:check",
+    "validate": "python -B -m scripts.svg_engine.generate --validate",
+    "generate": "python -B -m scripts.svg_engine.generate",
+    "generate:check": "python -B -m scripts.svg_engine.generate --check",
+    "test:engine": "python -B -m unittest discover -s scripts/svg_engine -p \"test_*.py\" -v"
+  }
+}

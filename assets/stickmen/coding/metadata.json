@@ -1,0 +1,42 @@
+{
+  "slug": "coding",
+  "collection": "Stickmen",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain"
+  ],
+  "theme_roles": [
+    "surface-ink"
+  ],
+  "accent_default": null,
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Raised eye/hand and chair line weight for small-size recognition.",
+    "Exposed body, desk and chair ink adapts on dark; facial and laptop details stay fixed."
+  ],
+  "recommended_display_px": 96,
+  "component": "CodingStickman",
+  "name": "Coding stickman",
+  "tags": [
+    "coding",
+    "developer",
+    "work"
+  ],
+  "synonyms": [
+    "programming",
+    "computer"
+  ],
+  "use_cases": [
+    "portfolio",
+    "technical blog"
+  ],
+  "description": "A stickman writing code at a desk",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

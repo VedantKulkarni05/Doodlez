@@ -1,0 +1,45 @@
+{
+  "slug": "coffee",
+  "collection": "Playful Objects",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "surface-ink"
+  ],
+  "accent_default": "#FFD65A",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Authored cup body, open handle, detached steam and underline backing; uniform inset.",
+    "Steam ink adapts in dark plain; cup and handle share the accent role."
+  ],
+  "accent_test": "#B8A1FF",
+  "recommended_display_px": 96,
+  "component": "Coffee",
+  "name": "Coffee",
+  "tags": [
+    "coffee",
+    "drink",
+    "break"
+  ],
+  "synonyms": [
+    "mug",
+    "caffeine"
+  ],
+  "use_cases": [
+    "portfolio",
+    "productivity"
+  ],
+  "description": "A smiling coffee mug",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

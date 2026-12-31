@@ -1,0 +1,30 @@
+.doodlez-motion {
+  display: inline-grid;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.doodlez-motion > .doodlez-art {
+  display: grid;
+  min-width: 0;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  /* Keep the pointer target stationary as decorative art moves. */
+  .doodlez-motion:is([data-doodlez-effect="wobble"], [data-doodlez-effect="pop"]) > .doodlez-art {
+    pointer-events: none;
+    transition: transform 200ms ease;
+  }
+  .doodlez-motion[data-doodlez-effect="wobble"]:hover > .doodlez-art {
+    transform: translateY(-2px) rotate(3deg);
+    transition-duration: 250ms;
+  }
+  .doodlez-motion[data-doodlez-effect="pop"]:hover > .doodlez-art {
+    transform: translateY(-2px) scale(1.04);
+    transition-duration: 250ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .doodlez-motion[data-doodlez-effect] > .doodlez-art {
+    transform: none;
+    transition: none;
+  }
+}
