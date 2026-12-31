@@ -1,0 +1,1980 @@
+[
+  {
+    "slug": "coding",
+    "component": "CodingStickman",
+    "name": "Coding stickman",
+    "description": "A stickman writing code at a desk",
+    "collection": "Stickmen",
+    "tags": [
+      "coding",
+      "developer",
+      "work"
+    ],
+    "synonyms": [
+      "programming",
+      "computer"
+    ],
+    "useCases": [
+      "portfolio",
+      "technical blog"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/featured/coding-plain-light.svg",
+      "dark": "/featured/coding-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "coffee",
+    "component": "Coffee",
+    "name": "Coffee",
+    "description": "A smiling coffee mug",
+    "collection": "Playful Objects",
+    "tags": [
+      "coffee",
+      "drink",
+      "break"
+    ],
+    "synonyms": [
+      "mug",
+      "caffeine"
+    ],
+    "useCases": [
+      "portfolio",
+      "productivity"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/featured/coffee-sticker.svg",
+      "dark": "/featured/coffee-sticker.svg"
+    }
+  },
+  {
+    "slug": "rocket",
+    "component": "Rocket",
+    "name": "Rocket",
+    "description": "A small rocket taking off",
+    "collection": "Tech & Creative",
+    "tags": [
+      "rocket",
+      "launch",
+      "space"
+    ],
+    "synonyms": [
+      "spaceship",
+      "liftoff"
+    ],
+    "useCases": [
+      "product launches",
+      "onboarding"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 48,
+    "preview": {
+      "light": "/featured/rocket-sticker.svg",
+      "dark": "/featured/rocket-sticker.svg"
+    }
+  },
+  {
+    "slug": "pocket-ghost",
+    "component": "PocketGhost",
+    "name": "Pocket ghost",
+    "description": "A friendly ghost with a pocket",
+    "collection": "Mascots",
+    "tags": [
+      "ghost",
+      "mascot",
+      "friendly"
+    ],
+    "synonyms": [
+      "spooky",
+      "character"
+    ],
+    "useCases": [
+      "empty state",
+      "portfolio"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/featured/pocket-ghost-sticker.svg",
+      "dark": "/featured/pocket-ghost-sticker.svg"
+    }
+  },
+  {
+    "slug": "curved-arrow",
+    "component": "CurvedArrow",
+    "name": "Curved arrow",
+    "description": "A hand-drawn curved arrow",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "arrow",
+      "annotation",
+      "direction"
+    ],
+    "synonyms": [
+      "pointer",
+      "curve"
+    ],
+    "useCases": [
+      "technical blog",
+      "annotation"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      176
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "recommendedDisplayPx": 48,
+    "preview": {
+      "light": "/featured/curved-arrow-plain-light.svg",
+      "dark": "/featured/curved-arrow-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "red-flag",
+    "component": "RedFlag",
+    "name": "Red Flag",
+    "description": "A red flag on a pole",
+    "collection": "Flags & Badges",
+    "tags": [
+      "flag",
+      "warning",
+      "marker"
+    ],
+    "synonyms": [
+      "caution",
+      "alert",
+      "red pennant"
+    ],
+    "useCases": [
+      "warnings",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 48,
+    "preview": {
+      "light": "/featured/red-flag-sticker.svg",
+      "dark": "/featured/red-flag-sticker.svg"
+    }
+  },
+  {
+    "slug": "earth",
+    "component": "Earth",
+    "name": "Earth",
+    "description": "A blue globe with green continents",
+    "collection": "Playful Objects",
+    "tags": [
+      "world",
+      "global",
+      "planet",
+      "geography"
+    ],
+    "synonyms": [
+      "earth",
+      "world",
+      "global"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/earth-sticker.svg",
+      "dark": "/catalog/earth-sticker.svg"
+    }
+  },
+  {
+    "slug": "headphones",
+    "component": "Headphones",
+    "name": "Headphones",
+    "description": "Tilted over-ear headphones with a half note and an eighth note",
+    "collection": "Playful Objects",
+    "tags": [
+      "headphones",
+      "audio",
+      "music"
+    ],
+    "synonyms": [
+      "headset",
+      "listening",
+      "sound"
+    ],
+    "useCases": [
+      "creative portfolios",
+      "audio projects"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/headphones-sticker.svg",
+      "dark": "/catalog/headphones-sticker.svg"
+    }
+  },
+  {
+    "slug": "daisy",
+    "component": "Daisy",
+    "name": "Daisy",
+    "description": "A white-petaled daisy with a golden center",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "spring",
+      "bloom",
+      "nature"
+    ],
+    "synonyms": [
+      "daisy",
+      "flower",
+      "spring"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/daisy-sticker.svg",
+      "dark": "/catalog/daisy-sticker.svg"
+    }
+  },
+  {
+    "slug": "git-branch",
+    "component": "GitBranch",
+    "name": "Git Branch",
+    "description": "A hand-drawn branching version-control diagram with two completed nodes",
+    "collection": "Tech & Creative",
+    "tags": [
+      "git",
+      "branch",
+      "version control"
+    ],
+    "synonyms": [
+      "merge",
+      "commit",
+      "workflow"
+    ],
+    "useCases": [
+      "technical blogs",
+      "developer workflows"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 48,
+    "preview": {
+      "light": "/catalog/git-branch-sticker.svg",
+      "dark": "/catalog/git-branch-sticker.svg"
+    }
+  },
+  {
+    "slug": "waving",
+    "component": "WavingStickman",
+    "name": "Waving Stickman",
+    "description": "A smiling stickman raising a hand in greeting",
+    "collection": "Stickmen",
+    "tags": [
+      "greeting",
+      "waving",
+      "hello"
+    ],
+    "synonyms": [
+      "welcome",
+      "hi",
+      "hand wave"
+    ],
+    "useCases": [
+      "portfolio introductions",
+      "onboarding"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/waving-sticker.svg",
+      "dark": "/catalog/waving-sticker.svg"
+    }
+  },
+  {
+    "slug": "saturn",
+    "component": "Saturn",
+    "name": "Saturn",
+    "description": "A golden planet with tilted rings",
+    "collection": "Playful Objects",
+    "tags": [
+      "ring",
+      "space",
+      "planet"
+    ],
+    "synonyms": [
+      "saturn",
+      "ring",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/saturn-sticker.svg",
+      "dark": "/catalog/saturn-sticker.svg"
+    }
+  },
+  {
+    "slug": "astronaut",
+    "component": "Astronaut",
+    "name": "Astronaut",
+    "description": "A waving astronaut in a spacesuit and visor",
+    "collection": "Tech & Creative",
+    "tags": [
+      "space",
+      "explorer",
+      "astronaut",
+      "hello"
+    ],
+    "synonyms": [
+      "astronaut",
+      "space",
+      "explorer"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "space & launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/astronaut-sticker.svg",
+      "dark": "/catalog/astronaut-sticker.svg"
+    }
+  },
+  {
+    "slug": "beta-badge",
+    "component": "BetaBadge",
+    "name": "Beta Badge",
+    "description": "A blue Beta badge with a laboratory flask",
+    "collection": "Flags & Badges",
+    "tags": [
+      "beta",
+      "testing",
+      "preview",
+      "experimental"
+    ],
+    "synonyms": [
+      "beta badge",
+      "beta",
+      "testing"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 160,
+    "preview": {
+      "light": "/catalog/beta-badge-sticker.svg",
+      "dark": "/catalog/beta-badge-sticker.svg"
+    }
+  },
+  {
+    "slug": "burst",
+    "component": "Burst",
+    "name": "Burst",
+    "description": "An orange and yellow comic-style emphasis burst",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "burst",
+      "alert",
+      "emphasis",
+      "comic"
+    ],
+    "synonyms": [
+      "burst",
+      "burst",
+      "alert"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/burst-sticker.svg",
+      "dark": "/catalog/burst-sticker.svg"
+    }
+  },
+  {
+    "slug": "celebrating",
+    "component": "CelebratingStickman",
+    "name": "Celebrating Stickman",
+    "description": "A stickman raising both arms in celebration",
+    "collection": "Stickmen",
+    "tags": [
+      "celebration",
+      "success",
+      "joy"
+    ],
+    "synonyms": [
+      "cheering",
+      "victory",
+      "achievement"
+    ],
+    "useCases": [
+      "milestones",
+      "success states"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/celebrating-plain-light.svg",
+      "dark": "/catalog/celebrating-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "cherry-blossom",
+    "component": "CherryBlossom",
+    "name": "Cherry Blossom",
+    "description": "A five-petaled cherry blossom",
+    "collection": "Playful Objects",
+    "tags": [
+      "sakura",
+      "spring",
+      "flower",
+      "bloom"
+    ],
+    "synonyms": [
+      "cherry blossom",
+      "sakura",
+      "spring"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/cherry-blossom-sticker.svg",
+      "dark": "/catalog/cherry-blossom-sticker.svg"
+    }
+  },
+  {
+    "slug": "cloud",
+    "component": "Cloud",
+    "name": "Cloud",
+    "description": "A cheerful cloud mascot with small limbs",
+    "collection": "Mascots",
+    "tags": [
+      "cloud",
+      "mascot",
+      "weather"
+    ],
+    "synonyms": [
+      "sky",
+      "fluffy"
+    ],
+    "useCases": [
+      "empty states",
+      "playful illustrations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/cloud-sticker.svg",
+      "dark": "/catalog/cloud-sticker.svg"
+    }
+  },
+  {
+    "slug": "code-brackets",
+    "component": "CodeBrackets",
+    "name": "Code Brackets",
+    "description": "Hand-drawn angle brackets and a forward slash",
+    "collection": "Tech & Creative",
+    "tags": [
+      "code",
+      "html",
+      "markup",
+      "developer",
+      "programming"
+    ],
+    "synonyms": [
+      "code brackets",
+      "code",
+      "html"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/code-brackets-sticker.svg",
+      "dark": "/catalog/code-brackets-sticker.svg"
+    }
+  },
+  {
+    "slug": "color-palette",
+    "component": "ColorPalette",
+    "name": "Color Palette",
+    "description": "An artist palette with paint spots and a brush",
+    "collection": "Tech & Creative",
+    "tags": [
+      "paint",
+      "art",
+      "design",
+      "color",
+      "creative"
+    ],
+    "synonyms": [
+      "color palette",
+      "paint",
+      "art"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/color-palette-sticker.svg",
+      "dark": "/catalog/color-palette-sticker.svg"
+    }
+  },
+  {
+    "slug": "crescent-moon",
+    "component": "CrescentMoon",
+    "name": "Crescent Moon",
+    "description": "A golden crescent moon with craters and a star",
+    "collection": "Playful Objects",
+    "tags": [
+      "night",
+      "moon",
+      "dark mode",
+      "space"
+    ],
+    "synonyms": [
+      "crescent moon",
+      "night",
+      "moon"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/crescent-moon-sticker.svg",
+      "dark": "/catalog/crescent-moon-sticker.svg"
+    }
+  },
+  {
+    "slug": "debugging-bug",
+    "component": "DebuggingBug",
+    "name": "Debugging Bug",
+    "description": "A beetle with two dot eyes, antennae and a split wing shell",
+    "collection": "Tech & Creative",
+    "tags": [
+      "debugging",
+      "bug",
+      "code",
+      "beetle"
+    ],
+    "synonyms": [
+      "issue",
+      "error",
+      "fix"
+    ],
+    "useCases": [
+      "developer documentation",
+      "bug reports"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/debugging-bug-sticker.svg",
+      "dark": "/catalog/debugging-bug-sticker.svg"
+    }
+  },
+  {
+    "slug": "explaining",
+    "component": "ExplainingStickman",
+    "name": "Explaining Stickman",
+    "description": "A stickman gesturing while explaining",
+    "collection": "Stickmen",
+    "tags": [
+      "explaining",
+      "teaching",
+      "gesture"
+    ],
+    "synonyms": [
+      "presenting",
+      "pointing",
+      "instruction"
+    ],
+    "useCases": [
+      "documentation",
+      "tutorials"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/explaining-plain-light.svg",
+      "dark": "/catalog/explaining-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "fantasy-planet",
+    "component": "FantasyPlanet",
+    "name": "Fantasy Planet",
+    "description": "An imaginary lavender world with green rings",
+    "collection": "Playful Objects",
+    "tags": [
+      "science fiction",
+      "imaginary",
+      "space",
+      "planet"
+    ],
+    "synonyms": [
+      "fantasy planet",
+      "science fiction",
+      "imaginary"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/fantasy-planet-sticker.svg",
+      "dark": "/catalog/fantasy-planet-sticker.svg"
+    }
+  },
+  {
+    "slug": "finish-flag",
+    "component": "FinishFlag",
+    "name": "Finish Flag",
+    "description": "A tilted checkered finish flag on a pole",
+    "collection": "Flags & Badges",
+    "tags": [
+      "finish",
+      "flag",
+      "checkered",
+      "race"
+    ],
+    "synonyms": [
+      "milestone",
+      "finish line",
+      "completion"
+    ],
+    "useCases": [
+      "milestones",
+      "completion",
+      "launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/finish-flag-sticker.svg",
+      "dark": "/catalog/finish-flag-sticker.svg"
+    }
+  },
+  {
+    "slug": "hand-drawn-circle",
+    "component": "HandDrawnCircle",
+    "name": "Hand-drawn Circle",
+    "description": "An imperfect red annotation circle",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "highlight",
+      "circle",
+      "annotation",
+      "emphasis"
+    ],
+    "synonyms": [
+      "hand-drawn circle",
+      "highlight",
+      "circle"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/hand-drawn-circle-sticker.svg",
+      "dark": "/catalog/hand-drawn-circle-sticker.svg"
+    }
+  },
+  {
+    "slug": "jupiter",
+    "component": "Jupiter",
+    "name": "Jupiter",
+    "description": "A striped gas giant with a red spot",
+    "collection": "Playful Objects",
+    "tags": [
+      "gas giant",
+      "planet",
+      "space"
+    ],
+    "synonyms": [
+      "jupiter",
+      "gas giant",
+      "planet"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/jupiter-sticker.svg",
+      "dark": "/catalog/jupiter-sticker.svg"
+    }
+  },
+  {
+    "slug": "keyboard",
+    "component": "Keyboard",
+    "name": "Keyboard",
+    "description": "A tilted compact mechanical keyboard with colored keycaps",
+    "collection": "Playful Objects",
+    "tags": [
+      "typing",
+      "mechanical",
+      "desk",
+      "workspace"
+    ],
+    "synonyms": [
+      "keyboard",
+      "typing",
+      "mechanical"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/keyboard-sticker.svg",
+      "dark": "/catalog/keyboard-sticker.svg"
+    }
+  },
+  {
+    "slug": "lavender",
+    "component": "Lavender",
+    "name": "Lavender",
+    "description": "Lavender sprigs tied together",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "herb",
+      "calm",
+      "garden"
+    ],
+    "synonyms": [
+      "lavender",
+      "flower",
+      "herb"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/lavender-sticker.svg",
+      "dark": "/catalog/lavender-sticker.svg"
+    }
+  },
+  {
+    "slug": "lotus",
+    "component": "Lotus",
+    "name": "Lotus",
+    "description": "A lavender lotus flower on rippling water",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "calm",
+      "focus",
+      "water"
+    ],
+    "synonyms": [
+      "lotus",
+      "flower",
+      "calm"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/lotus-sticker.svg",
+      "dark": "/catalog/lotus-sticker.svg"
+    }
+  },
+  {
+    "slug": "mars",
+    "component": "Mars",
+    "name": "Mars",
+    "description": "A warm red cratered planet",
+    "collection": "Playful Objects",
+    "tags": [
+      "mars",
+      "space",
+      "planet",
+      "exploration"
+    ],
+    "synonyms": [
+      "mars",
+      "mars",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/mars-sticker.svg",
+      "dark": "/catalog/mars-sticker.svg"
+    }
+  },
+  {
+    "slug": "meteor",
+    "component": "Meteor",
+    "name": "Meteor",
+    "description": "A cratered rock with a fiery trail",
+    "collection": "Playful Objects",
+    "tags": [
+      "meteorite",
+      "comet",
+      "impact",
+      "fast",
+      "space"
+    ],
+    "synonyms": [
+      "meteor",
+      "meteorite",
+      "comet"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/meteor-sticker.svg",
+      "dark": "/catalog/meteor-sticker.svg"
+    }
+  },
+  {
+    "slug": "monitor",
+    "component": "Monitor",
+    "name": "Monitor",
+    "description": "A desk monitor displaying a simplified code editor",
+    "collection": "Tech & Creative",
+    "tags": [
+      "display",
+      "screen",
+      "editor",
+      "coding",
+      "workspace"
+    ],
+    "synonyms": [
+      "monitor",
+      "display",
+      "screen"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/monitor-sticker.svg",
+      "dark": "/catalog/monitor-sticker.svg"
+    }
+  },
+  {
+    "slug": "new-badge",
+    "component": "NewBadge",
+    "name": "New Badge",
+    "description": "An orange starburst with hand-lettered New text",
+    "collection": "Flags & Badges",
+    "tags": [
+      "new",
+      "launch",
+      "announcement"
+    ],
+    "synonyms": [
+      "new badge",
+      "new",
+      "launch"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 160,
+    "preview": {
+      "light": "/catalog/new-badge-sticker.svg",
+      "dark": "/catalog/new-badge-sticker.svg"
+    }
+  },
+  {
+    "slug": "open-to-work-badge",
+    "component": "OpenToWorkBadge",
+    "name": "Open to Work Badge",
+    "description": "A hand-lettered green Open to Work badge",
+    "collection": "Flags & Badges",
+    "tags": [
+      "hiring",
+      "career",
+      "portfolio",
+      "available"
+    ],
+    "synonyms": [
+      "open to work badge",
+      "hiring",
+      "career"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 160,
+    "preview": {
+      "light": "/catalog/open-to-work-badge-sticker.svg",
+      "dark": "/catalog/open-to-work-badge-sticker.svg"
+    }
+  },
+  {
+    "slug": "plant",
+    "component": "Plant",
+    "name": "Plant",
+    "description": "A smiling potted plant",
+    "collection": "Playful Objects",
+    "tags": [
+      "plant",
+      "growth",
+      "nature"
+    ],
+    "synonyms": [
+      "potted plant",
+      "sprout"
+    ],
+    "useCases": [
+      "onboarding",
+      "progress"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/plant-sticker.svg",
+      "dark": "/catalog/plant-sticker.svg"
+    }
+  },
+  {
+    "slug": "pluto",
+    "component": "Pluto",
+    "name": "Pluto",
+    "description": "A small lavender dwarf planet with a heart-shaped marking",
+    "collection": "Playful Objects",
+    "tags": [
+      "dwarf planet",
+      "space",
+      "heart"
+    ],
+    "synonyms": [
+      "pluto",
+      "dwarf planet",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/pluto-sticker.svg",
+      "dark": "/catalog/pluto-sticker.svg"
+    }
+  },
+  {
+    "slug": "retro-flower",
+    "component": "RetroFlower",
+    "name": "Retro Flower",
+    "description": "A playful orange six-petaled groovy flower",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "retro",
+      "groovy",
+      "70s"
+    ],
+    "synonyms": [
+      "retro flower",
+      "flower",
+      "retro"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/retro-flower-sticker.svg",
+      "dark": "/catalog/retro-flower-sticker.svg"
+    }
+  },
+  {
+    "slug": "rose",
+    "component": "Rose",
+    "name": "Rose",
+    "description": "A red rose with a spiral bloom and leaves",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "love",
+      "thanks",
+      "garden"
+    ],
+    "synonyms": [
+      "rose",
+      "flower",
+      "love"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/rose-sticker.svg",
+      "dark": "/catalog/rose-sticker.svg"
+    }
+  },
+  {
+    "slug": "satellite",
+    "component": "Satellite",
+    "name": "Satellite",
+    "description": "A satellite with solar panels and signal marks",
+    "collection": "Tech & Creative",
+    "tags": [
+      "space",
+      "signal",
+      "network",
+      "data",
+      "communication"
+    ],
+    "synonyms": [
+      "satellite",
+      "space",
+      "signal"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "space & launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/satellite-sticker.svg",
+      "dark": "/catalog/satellite-sticker.svg"
+    }
+  },
+  {
+    "slug": "shipped-badge",
+    "component": "ShippedBadge",
+    "name": "Shipped Badge",
+    "description": "A lavender Shipped tag with a check mark",
+    "collection": "Flags & Badges",
+    "tags": [
+      "shipped",
+      "release",
+      "completed",
+      "launch"
+    ],
+    "synonyms": [
+      "shipped badge",
+      "shipped",
+      "release"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 160,
+    "preview": {
+      "light": "/catalog/shipped-badge-sticker.svg",
+      "dark": "/catalog/shipped-badge-sticker.svg"
+    }
+  },
+  {
+    "slug": "sparkles",
+    "component": "Sparkles",
+    "name": "Sparkles",
+    "description": "Three hand-drawn four-point sparkles",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "sparkles",
+      "stars",
+      "celebration"
+    ],
+    "synonyms": [
+      "twinkle",
+      "shine",
+      "magic"
+    ],
+    "useCases": [
+      "highlights",
+      "celebration",
+      "decorative accents"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/sparkles-sticker.svg",
+      "dark": "/catalog/sparkles-sticker.svg"
+    }
+  },
+  {
+    "slug": "speech-bubble",
+    "component": "SpeechBubble",
+    "name": "Speech Bubble",
+    "description": "A rounded speech bubble with three typing dots",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "speech bubble",
+      "message",
+      "comment"
+    ],
+    "synonyms": [
+      "chat",
+      "typing",
+      "conversation"
+    ],
+    "useCases": [
+      "annotations",
+      "feedback",
+      "communication"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      208
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 48,
+    "preview": {
+      "light": "/catalog/speech-bubble-sticker.svg",
+      "dark": "/catalog/speech-bubble-sticker.svg"
+    }
+  },
+  {
+    "slug": "sun",
+    "component": "Sun",
+    "name": "Sun",
+    "description": "A golden sun with uneven orange rays",
+    "collection": "Playful Objects",
+    "tags": [
+      "sun",
+      "light",
+      "day",
+      "weather"
+    ],
+    "synonyms": [
+      "sun",
+      "sun",
+      "light"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/sun-sticker.svg",
+      "dark": "/catalog/sun-sticker.svg"
+    }
+  },
+  {
+    "slug": "sunflower",
+    "component": "Sunflower",
+    "name": "Sunflower",
+    "description": "A golden sunflower with a patterned orange center",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "summer",
+      "sunny",
+      "nature"
+    ],
+    "synonyms": [
+      "sunflower",
+      "flower",
+      "summer"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/sunflower-sticker.svg",
+      "dark": "/catalog/sunflower-sticker.svg"
+    }
+  },
+  {
+    "slug": "terminal",
+    "component": "Terminal",
+    "name": "Terminal",
+    "description": "A playful computer terminal mascot",
+    "collection": "Tech & Creative",
+    "tags": [
+      "terminal",
+      "coding",
+      "command line"
+    ],
+    "synonyms": [
+      "console",
+      "shell",
+      "cli"
+    ],
+    "useCases": [
+      "developer tools",
+      "documentation"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/terminal-sticker.svg",
+      "dark": "/catalog/terminal-sticker.svg"
+    }
+  },
+  {
+    "slug": "thinking",
+    "component": "ThinkingStickman",
+    "name": "Thinking Stickman",
+    "description": "A stickman thinking with a hand near the chin",
+    "collection": "Stickmen",
+    "tags": [
+      "thinking",
+      "ideas",
+      "reflection"
+    ],
+    "synonyms": [
+      "pondering",
+      "question",
+      "considering"
+    ],
+    "useCases": [
+      "articles",
+      "empty states"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/thinking-plain-light.svg",
+      "dark": "/catalog/thinking-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "tulip",
+    "component": "Tulip",
+    "name": "Tulip",
+    "description": "A red tulip with a green stem and leaves",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "spring",
+      "bloom",
+      "nature"
+    ],
+    "synonyms": [
+      "tulip",
+      "flower",
+      "spring"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/tulip-sticker.svg",
+      "dark": "/catalog/tulip-sticker.svg"
+    }
+  },
+  {
+    "slug": "ufo",
+    "component": "Ufo",
+    "name": "UFO",
+    "description": "A flying saucer with an alien and a soft beam",
+    "collection": "Tech & Creative",
+    "tags": [
+      "alien",
+      "space",
+      "saucer",
+      "404"
+    ],
+    "synonyms": [
+      "ufo",
+      "alien",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "space & launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/ufo-sticker.svg",
+      "dark": "/catalog/ufo-sticker.svg"
+    }
+  },
+  {
+    "slug": "underline",
+    "component": "Underline",
+    "name": "Underline",
+    "description": "A hand-drawn underline with a colored highlight",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "underline",
+      "highlight",
+      "annotation"
+    ],
+    "synonyms": [
+      "emphasis",
+      "marker",
+      "stroke"
+    ],
+    "useCases": [
+      "headings",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      112
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "recommendedDisplayPx": 48,
+    "preview": {
+      "light": "/catalog/underline-plain-light.svg",
+      "dark": "/catalog/underline-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "vector-pen",
+    "component": "VectorPen",
+    "name": "Vector Pen",
+    "description": "A tilted vector pen nib with control handles",
+    "collection": "Tech & Creative",
+    "tags": [
+      "design",
+      "vector",
+      "pen"
+    ],
+    "synonyms": [
+      "bezier",
+      "pen tool",
+      "illustration"
+    ],
+    "useCases": [
+      "design tools",
+      "portfolios"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 96,
+    "preview": {
+      "light": "/catalog/vector-pen-sticker.svg",
+      "dark": "/catalog/vector-pen-sticker.svg"
+    }
+  },
+  {
+    "slug": "wip-badge",
+    "component": "WipBadge",
+    "name": "WIP Badge",
+    "description": "A yellow striped WIP badge",
+    "collection": "Flags & Badges",
+    "tags": [
+      "work in progress",
+      "development",
+      "ongoing"
+    ],
+    "synonyms": [
+      "wip badge",
+      "work in progress",
+      "development"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "recommendedDisplayPx": 160,
+    "preview": {
+      "light": "/catalog/wip-badge-sticker.svg",
+      "dark": "/catalog/wip-badge-sticker.svg"
+    }
+  }
+]
