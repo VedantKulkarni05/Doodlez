@@ -1,21 +1,29 @@
 # Doodlez
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/readme-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/media/readme-light.svg">
+    <img alt="Doodlez — coding stickman, headphones, coffee, curved arrow, pocket ghost and red flag" src="docs/media/readme-light.svg" width="1040">
+  </picture>
+</p>
+
 **A little more personality for the web.**
 
-Doodlez is an upcoming collection of original, customizable SVG stickers for developers, designers and creators. Think expressive stickmen, playful objects, little mascots and hand-drawn doodles that bring a human touch to digital projects.
+Original, customizable SVG stickers for developers, designers and creators. Add a human touch to portfolios, technical blogs, product interfaces and empty states.
 
-Use them to illustrate a technical blog, annotate a portfolio, brighten a product landing page or add character to an empty state.
+**52 illustrations · 6 collections · 284 generated SVG presets**
 
-> **In development.** The local generation engine and 52 eligible illustrations are implemented for review. The public npm package and sticker explorer are not available yet.
+> **In development.** The private React package and SVG generation engine are implemented. The website, explorer, customizer and developer documentation are implemented locally; the public npm package and website are not available yet. Code and artwork licensing are pending release review.
 
-## What's coming
+## What Doodlez offers
 
 - **Original illustrations** — a cohesive, hand-drawn visual style across six collections.
 - **React and TypeScript** — individually importable components with typed customization props.
 - **Lightweight SVGs** — scalable, crisp artwork designed for modern web projects.
 - **Flexible styling** — adjustable size, rotation, theme and supported accent colors, with plain and sticker variants where available.
 - **Optional motion** — subtle hover effects through a separate CSS-based integration.
-- **Sticker explorer** — browse, search and customize illustrations, copy JSX, and download transparent SVG and PNG files.
+- **Sticker explorer (local preview)** — browse, search and customize illustrations, copy JSX, and download transparent SVG and PNG files.
 
 ## Collections
 
@@ -26,7 +34,7 @@ Use them to illustrate a technical blog, annotate a portfolio, brighten a produc
 | Playful Objects | Coffee, plants and everyday objects with personality |
 | Doodles & Symbols | Arrows, underlines, highlights and hand-drawn shapes |
 | Mascots | Original little characters and friendly creatures |
-| Flags & Badges | Expressive badges and planned flag illustrations |
+| Flags & Badges | Expressive badges and pennants |
 
 ## Developer experience
 
@@ -84,14 +92,15 @@ The optional motion interface is designed for decorative children only, keeps st
 - [x] Brand identity and website design direction
 - [x] SVG-to-React pipeline and export proof of concept
 - [x] Local package foundation and build checks
-- [ ] Production package and sticker collection
-- [ ] Public sticker explorer and documentation
+- [x] Local 52-asset collection and package candidate
+- [x] Local landing page, sticker explorer, customizer and developer documentation
+- [ ] Website visual polish and browser QA
 - [ ] Compatibility, accessibility and release checks
 - [ ] First npm release
 
 ## Local development
 
-The private pnpm workspace exports 52 eligible illustrations (284 standalone SVG presets generated locally). Use Node.js 22, pnpm 12.29.0 and Python 3 (standard-library generator; no Python package dependencies for core checks).
+The private pnpm workspace exports 52 eligible illustrations (284 standalone SVG presets generated locally). Use Node.js 22.23.2, npm 10.9.8, pnpm 12.29.0 and Python 3 (standard-library generator; no Python package dependencies for core checks).
 
 ```bash
 pnpm install --frozen-lockfile
@@ -100,7 +109,19 @@ pnpm run generate
 pnpm run check
 ```
 
-The check validates generated file freshness, SVG-engine regression tests, strict TypeScript, React server rendering and the local package contents. Canonical artwork is under assets/; generated TSX, catalog and SVG presets are derived under packages/react/src/generated/. Do not edit those derived files manually. No npm publication is performed.
+Start the website from the repository root:
+
+```bash
+pnpm run web:dev
+```
+
+The website lives in `apps/web` and consumes the local `doodlez` workspace package. For website typechecking, linting and unit tests, run `pnpm run web:check`. For a static production build, run `pnpm run web:build`; its output goes to `apps/web/out`. Preview the production export locally with `pnpm --filter @doodlez/web preview`.
+
+The homepage showcases six featured stickers. The full explorer at `/stickers/` includes all 52 production stickers, name/tag/use-case search, collection filters, shareable filter URLs and individual sticker customizers with supported variant/color controls, size, rotation, React/SVG copy, SVG downloads and transparent 2× PNG downloads. When canonical SVGs change, regenerate and build the package, then run `python -B scripts/build_web_featured.py`, `python -B scripts/build_web_catalog.py` and `node scripts/build_web_customizer.mjs`. Website checks reject stale derived metadata, templates and SVGs; the production web build also audits exported sticker routes, exact preview assets, all documentation pages, local links/resources, metadata and the not-found page.
+
+The developer documentation lives at `/docs/` in the local website. It includes installation and compatibility, React and Next.js usage, all shared props, optional interactions, accessibility, SVG/PNG downloads and the current licensing status. Its displayed React examples are typechecked against the built package; npm installation commands remain a preview until release.
+
+The check validates generated file freshness, SVG-engine regression tests, strict TypeScript, React server rendering and the local package contents. Canonical artwork is under `assets/`; generated TSX, catalog and SVG presets are derived under `packages/react/src/generated/`. Do not edit those derived files manually. No npm publication is performed.
 
 For packed consumer compatibility and browser checks (registry and Chromium access required):
 
@@ -108,7 +129,19 @@ For packed consumer compatibility and browser checks (registry and Chromium acce
 bash examples/compatibility/run.sh --browser --vite
 ```
 
-This uses isolated consumer installs, not the workspace dependency graph.
+The compatibility run uses isolated consumer installs, not the workspace dependency graph.
+
+For website browser QA after a fresh `pnpm run web:build`, reuse the evidence directory printed by the compatibility command above:
+
+```bash
+compat=/absolute/path/to/doodlez-compat-evidence
+PLAYWRIGHT_MODULE="$compat/next/node_modules/playwright/index.mjs" \
+PLAYWRIGHT_BROWSERS_PATH="$compat/browsers" \
+pnpm run web:qa:browser
+```
+
+This starts a temporary local static preview and tests navigation, responsive layouts, search, customization, copying, downloads, documentation, motion preferences and layout stability. It does not install any additional dependencies.
+
 
 For artwork changes, also run the development-only contrast review (requires Pillow and `rsvg-convert`):
 

@@ -83,3 +83,9 @@ Thumbs.db
 # Disposable engine/build staging directories
 .doodlez-stage-*/
 build-stage-*/
+
+# Next.js generated ambient declarations
+/apps/web/next-env.d.ts
+
+# Local upstream font download archive (keep only web fonts and license notices)
+/apps/web/src/app/fonts/Bricolage_Grotesque.zip

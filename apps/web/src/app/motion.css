@@ -1,0 +1,40 @@
+/* Website-only motion. Functional content, theme changes, search, sliders and
+   navigation remain immediate. No JS, animation dependency or perpetual effects. */
+:root {
+  --motion-ease-out: cubic-bezier(.23, 1, .32, 1);
+  --motion-feedback: 160ms;
+}
+
+.featured-art, .explorer-card-art {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A brief settling gesture on decorative hero artwork, not the heading/CTA. */
+  .hero-art-rocket {
+    animation: hero-rocket-settle 240ms var(--motion-ease-out);
+  }
+  @keyframes hero-rocket-settle {
+    from { transform: translateY(5px); }
+    to { transform: translateY(0); }
+  }
+
+  /* Press feedback only on actionable buttons, not preview controls or filters. */
+  .button:not([aria-pressed]):not(:disabled):not([aria-disabled="true"]) {
+    transition: transform var(--motion-feedback) var(--motion-ease-out);
+  }
+  .button:not([aria-pressed]):not(:disabled):not([aria-disabled="true"]):active {
+    transform: scale(.97);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  /* Move the artwork, not the card's hit area. Reverses naturally on pointer exit. */
+  .featured-art .sticker-image, .explorer-card-art .sticker-image {
+    transition: transform var(--motion-feedback) var(--motion-ease-out);
+  }
+  .featured-card:hover .featured-art .sticker-image,
+  .explorer-card:hover .explorer-card-art .sticker-image {
+    transform: translateY(-2px) scale(1.035);
+  }
+}

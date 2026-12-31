@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "coding",
+    "component": "CodingStickman",
+    "name": "Coding stickman",
+    "collection": "Stickmen",
+    "tags": [
+      "coding",
+      "developer",
+      "work"
+    ],
+    "synonyms": [
+      "programming",
+      "computer"
+    ],
+    "description": "A stickman writing code at a desk",
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "exports": {
+      "plain-light": "coding-plain-light.svg",
+      "plain-dark": "coding-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "coffee",
+    "component": "Coffee",
+    "name": "Coffee",
+    "collection": "Playful Objects",
+    "tags": [
+      "coffee",
+      "drink",
+      "break"
+    ],
+    "synonyms": [
+      "mug",
+      "caffeine"
+    ],
+    "description": "A smiling coffee mug",
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "exports": {
+      "plain-light": "coffee-plain-light.svg",
+      "plain-dark": "coffee-plain-dark.svg",
+      "sticker": "coffee-sticker.svg"
+    }
+  },
+  {
+    "slug": "rocket",
+    "component": "Rocket",
+    "name": "Rocket",
+    "collection": "Tech & Creative",
+    "tags": [
+      "rocket",
+      "launch",
+      "space"
+    ],
+    "synonyms": [
+      "spaceship",
+      "liftoff"
+    ],
+    "description": "A small rocket taking off",
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "exports": {
+      "plain-light": "rocket-plain-light.svg",
+      "plain-dark": "rocket-plain-dark.svg",
+      "sticker": "rocket-sticker.svg"
+    }
+  },
+  {
+    "slug": "pocket-ghost",
+    "component": "PocketGhost",
+    "name": "Pocket ghost",
+    "collection": "Mascots",
+    "tags": [
+      "ghost",
+      "mascot",
+      "friendly"
+    ],
+    "synonyms": [
+      "spooky",
+      "character"
+    ],
+    "description": "A friendly ghost with a pocket",
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "exports": {
+      "plain-light": "pocket-ghost-plain-light.svg",
+      "plain-dark": "pocket-ghost-plain-dark.svg",
+      "sticker": "pocket-ghost-sticker.svg"
+    }
+  },
+  {
+    "slug": "curved-arrow",
+    "component": "CurvedArrow",
+    "name": "Curved arrow",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "arrow",
+      "annotation",
+      "direction"
+    ],
+    "synonyms": [
+      "pointer",
+      "curve"
+    ],
+    "description": "A hand-drawn curved arrow",
+    "viewBox": [
+      0,
+      0,
+      256,
+      176
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "exports": {
+      "plain-light": "curved-arrow-plain-light.svg",
+      "plain-dark": "curved-arrow-plain-dark.svg"
+    }
+  },
+  {
+    "slug": "red-flag",
+    "component": "RedFlag",
+    "name": "Red Flag",
+    "collection": "Flags & Badges",
+    "tags": [
+      "flag",
+      "warning",
+      "marker"
+    ],
+    "synonyms": [
+      "caution",
+      "alert",
+      "red pennant"
+    ],
+    "description": "A red flag on a pole",
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "exports": {
+      "plain-light": "red-flag-plain-light.svg",
+      "plain-dark": "red-flag-plain-dark.svg",
+      "sticker": "red-flag-sticker.svg"
+    }
+  }
+]
