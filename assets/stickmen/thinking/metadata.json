@@ -1,0 +1,47 @@
+{
+  "slug": "thinking",
+  "collection": "Stickmen",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain"
+  ],
+  "theme_roles": [
+    "fixed-ink",
+    "surface-blue",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": null,
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Separate hand slightly below chin; simplify finger mark and strengthen eyes.",
+    "Exposed body/hand ink changes on dark, fixed face/head ink.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged. Exposed cobalt strokes use lighter blue in dark plain."
+  ],
+  "recommended_display_px": 96,
+  "component": "ThinkingStickman",
+  "name": "Thinking Stickman",
+  "tags": [
+    "thinking",
+    "ideas",
+    "reflection"
+  ],
+  "synonyms": [
+    "pondering",
+    "question",
+    "considering"
+  ],
+  "use_cases": [
+    "articles",
+    "empty states"
+  ],
+  "description": "A stickman thinking with a hand near the chin",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

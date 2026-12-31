@@ -1,10 +1,14 @@
 import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
 import {createElement, version} from "react";
 import {renderToStaticMarkup} from "react-dom/server";
-import {Coffee, CodingStickman, CurvedArrow, PocketGhost} from "doodlez";
+import * as stickers from "doodlez";
+const {Coffee, CurvedArrow} = stickers;
 import {InteractiveSticker} from "doodlez/interactions";
-assert.equal(version, "18.3.1");
-for (const Sticker of [Coffee,CodingStickman,CurvedArrow,PocketGhost]) {
+assert.equal(version, process.argv[2] ?? "18.3.1");
+const catalog = JSON.parse(readFileSync(process.argv[3], "utf8"));
+assert.deepEqual(Object.keys(stickers).sort(), catalog.map(a => a.component).sort());
+for (const Sticker of Object.values(stickers)) {
   const html = renderToStaticMarkup(createElement(Sticker, {size:96, theme:"dark","aria-label":"Test sticker"}));
   assert.match(html, /^<svg /);
   assert.match(html, /role="img" aria-label="Test sticker"/);

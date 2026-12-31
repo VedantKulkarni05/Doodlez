@@ -1,5 +1,344 @@
 [
   {
+    "slug": "astronaut",
+    "component": "Astronaut",
+    "name": "Astronaut",
+    "description": "A waving astronaut in a spacesuit and visor",
+    "collection": "Tech & Creative",
+    "tags": [
+      "space",
+      "explorer",
+      "astronaut",
+      "hello"
+    ],
+    "synonyms": [
+      "astronaut",
+      "space",
+      "explorer"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "space & launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/astronaut-plain-light.svg",
+      "plain-dark": "svg/astronaut-plain-dark.svg",
+      "sticker": "svg/astronaut-sticker.svg",
+      "accent-light": "svg/astronaut-accent-light.svg",
+      "accent-dark": "svg/astronaut-accent-dark.svg",
+      "accent-sticker": "svg/astronaut-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "beta-badge",
+    "component": "BetaBadge",
+    "name": "Beta Badge",
+    "description": "A blue Beta badge with a laboratory flask",
+    "collection": "Flags & Badges",
+    "tags": [
+      "beta",
+      "testing",
+      "preview",
+      "experimental"
+    ],
+    "synonyms": [
+      "beta badge",
+      "beta",
+      "testing"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 160,
+    "exports": {
+      "plain-light": "svg/beta-badge-plain-light.svg",
+      "plain-dark": "svg/beta-badge-plain-dark.svg",
+      "sticker": "svg/beta-badge-sticker.svg",
+      "accent-light": "svg/beta-badge-accent-light.svg",
+      "accent-dark": "svg/beta-badge-accent-dark.svg",
+      "accent-sticker": "svg/beta-badge-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "burst",
+    "component": "Burst",
+    "name": "Burst",
+    "description": "An orange and yellow comic-style emphasis burst",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "burst",
+      "alert",
+      "emphasis",
+      "comic"
+    ],
+    "synonyms": [
+      "burst",
+      "burst",
+      "alert"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FF8652",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/burst-plain-light.svg",
+      "plain-dark": "svg/burst-plain-dark.svg",
+      "sticker": "svg/burst-sticker.svg",
+      "accent-light": "svg/burst-accent-light.svg",
+      "accent-dark": "svg/burst-accent-dark.svg",
+      "accent-sticker": "svg/burst-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "celebrating",
+    "component": "CelebratingStickman",
+    "name": "Celebrating Stickman",
+    "description": "A stickman raising both arms in celebration",
+    "collection": "Stickmen",
+    "tags": [
+      "celebration",
+      "success",
+      "joy"
+    ],
+    "synonyms": [
+      "cheering",
+      "victory",
+      "achievement"
+    ],
+    "useCases": [
+      "milestones",
+      "success states"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/celebrating-plain-light.svg",
+      "plain-dark": "svg/celebrating-plain-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "cherry-blossom",
+    "component": "CherryBlossom",
+    "name": "Cherry Blossom",
+    "description": "A five-petaled cherry blossom",
+    "collection": "Playful Objects",
+    "tags": [
+      "sakura",
+      "spring",
+      "flower",
+      "bloom"
+    ],
+    "synonyms": [
+      "cherry blossom",
+      "sakura",
+      "spring"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#FAF9F6",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/cherry-blossom-plain-light.svg",
+      "plain-dark": "svg/cherry-blossom-plain-dark.svg",
+      "sticker": "svg/cherry-blossom-sticker.svg",
+      "accent-light": "svg/cherry-blossom-accent-light.svg",
+      "accent-dark": "svg/cherry-blossom-accent-dark.svg",
+      "accent-sticker": "svg/cherry-blossom-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "cloud",
+    "component": "Cloud",
+    "name": "Cloud",
+    "description": "A cheerful cloud mascot with small limbs",
+    "collection": "Mascots",
+    "tags": [
+      "cloud",
+      "mascot",
+      "weather"
+    ],
+    "synonyms": [
+      "sky",
+      "fluffy"
+    ],
+    "useCases": [
+      "empty states",
+      "playful illustrations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#FFD65A",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/cloud-plain-light.svg",
+      "plain-dark": "svg/cloud-plain-dark.svg",
+      "sticker": "svg/cloud-sticker.svg",
+      "accent-light": "svg/cloud-accent-light.svg",
+      "accent-dark": "svg/cloud-accent-dark.svg",
+      "accent-sticker": "svg/cloud-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "code-brackets",
+    "component": "CodeBrackets",
+    "name": "Code Brackets",
+    "description": "Hand-drawn angle brackets and a forward slash",
+    "collection": "Tech & Creative",
+    "tags": [
+      "code",
+      "html",
+      "markup",
+      "developer",
+      "programming"
+    ],
+    "synonyms": [
+      "code brackets",
+      "code",
+      "html"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/code-brackets-plain-light.svg",
+      "plain-dark": "svg/code-brackets-plain-dark.svg",
+      "sticker": "svg/code-brackets-sticker.svg",
+      "accent-light": "svg/code-brackets-accent-light.svg",
+      "accent-dark": "svg/code-brackets-accent-dark.svg",
+      "accent-sticker": "svg/code-brackets-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
     "slug": "coding",
     "component": "CodingStickman",
     "name": "Coding stickman",
@@ -88,6 +427,107 @@
     "licenseStatus": "pending-review"
   },
   {
+    "slug": "color-palette",
+    "component": "ColorPalette",
+    "name": "Color Palette",
+    "description": "An artist palette with paint spots and a brush",
+    "collection": "Tech & Creative",
+    "tags": [
+      "paint",
+      "art",
+      "design",
+      "color",
+      "creative"
+    ],
+    "synonyms": [
+      "color palette",
+      "paint",
+      "art"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/color-palette-plain-light.svg",
+      "plain-dark": "svg/color-palette-plain-dark.svg",
+      "sticker": "svg/color-palette-sticker.svg",
+      "accent-light": "svg/color-palette-accent-light.svg",
+      "accent-dark": "svg/color-palette-accent-dark.svg",
+      "accent-sticker": "svg/color-palette-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "crescent-moon",
+    "component": "CrescentMoon",
+    "name": "Crescent Moon",
+    "description": "A golden crescent moon with craters and a star",
+    "collection": "Playful Objects",
+    "tags": [
+      "night",
+      "moon",
+      "dark mode",
+      "space"
+    ],
+    "synonyms": [
+      "crescent moon",
+      "night",
+      "moon"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/crescent-moon-plain-light.svg",
+      "plain-dark": "svg/crescent-moon-plain-dark.svg",
+      "sticker": "svg/crescent-moon-sticker.svg",
+      "accent-light": "svg/crescent-moon-accent-light.svg",
+      "accent-dark": "svg/crescent-moon-accent-dark.svg",
+      "accent-sticker": "svg/crescent-moon-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
     "slug": "curved-arrow",
     "component": "CurvedArrow",
     "name": "Curved arrow",
@@ -125,6 +565,979 @@
     "exports": {
       "plain-light": "svg/curved-arrow-plain-light.svg",
       "plain-dark": "svg/curved-arrow-plain-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "daisy",
+    "component": "Daisy",
+    "name": "Daisy",
+    "description": "A white-petaled daisy with a golden center",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "spring",
+      "bloom",
+      "nature"
+    ],
+    "synonyms": [
+      "daisy",
+      "flower",
+      "spring"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/daisy-plain-light.svg",
+      "plain-dark": "svg/daisy-plain-dark.svg",
+      "sticker": "svg/daisy-sticker.svg",
+      "accent-light": "svg/daisy-accent-light.svg",
+      "accent-dark": "svg/daisy-accent-dark.svg",
+      "accent-sticker": "svg/daisy-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "debugging-bug",
+    "component": "DebuggingBug",
+    "name": "Debugging Bug",
+    "description": "A beetle with two dot eyes, antennae and a split wing shell",
+    "collection": "Tech & Creative",
+    "tags": [
+      "debugging",
+      "bug",
+      "code",
+      "beetle"
+    ],
+    "synonyms": [
+      "issue",
+      "error",
+      "fix"
+    ],
+    "useCases": [
+      "developer documentation",
+      "bug reports"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/debugging-bug-plain-light.svg",
+      "plain-dark": "svg/debugging-bug-plain-dark.svg",
+      "sticker": "svg/debugging-bug-sticker.svg",
+      "accent-light": "svg/debugging-bug-accent-light.svg",
+      "accent-dark": "svg/debugging-bug-accent-dark.svg",
+      "accent-sticker": "svg/debugging-bug-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "earth",
+    "component": "Earth",
+    "name": "Earth",
+    "description": "A blue globe with green continents",
+    "collection": "Playful Objects",
+    "tags": [
+      "world",
+      "global",
+      "planet",
+      "geography"
+    ],
+    "synonyms": [
+      "earth",
+      "world",
+      "global"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/earth-plain-light.svg",
+      "plain-dark": "svg/earth-plain-dark.svg",
+      "sticker": "svg/earth-sticker.svg",
+      "accent-light": "svg/earth-accent-light.svg",
+      "accent-dark": "svg/earth-accent-dark.svg",
+      "accent-sticker": "svg/earth-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "explaining",
+    "component": "ExplainingStickman",
+    "name": "Explaining Stickman",
+    "description": "A stickman gesturing while explaining",
+    "collection": "Stickmen",
+    "tags": [
+      "explaining",
+      "teaching",
+      "gesture"
+    ],
+    "synonyms": [
+      "presenting",
+      "pointing",
+      "instruction"
+    ],
+    "useCases": [
+      "documentation",
+      "tutorials"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/explaining-plain-light.svg",
+      "plain-dark": "svg/explaining-plain-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "fantasy-planet",
+    "component": "FantasyPlanet",
+    "name": "Fantasy Planet",
+    "description": "An imaginary lavender world with green rings",
+    "collection": "Playful Objects",
+    "tags": [
+      "science fiction",
+      "imaginary",
+      "space",
+      "planet"
+    ],
+    "synonyms": [
+      "fantasy planet",
+      "science fiction",
+      "imaginary"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/fantasy-planet-plain-light.svg",
+      "plain-dark": "svg/fantasy-planet-plain-dark.svg",
+      "sticker": "svg/fantasy-planet-sticker.svg",
+      "accent-light": "svg/fantasy-planet-accent-light.svg",
+      "accent-dark": "svg/fantasy-planet-accent-dark.svg",
+      "accent-sticker": "svg/fantasy-planet-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "finish-flag",
+    "component": "FinishFlag",
+    "name": "Finish Flag",
+    "description": "A tilted checkered finish flag on a pole",
+    "collection": "Flags & Badges",
+    "tags": [
+      "finish",
+      "flag",
+      "checkered",
+      "race"
+    ],
+    "synonyms": [
+      "milestone",
+      "finish line",
+      "completion"
+    ],
+    "useCases": [
+      "milestones",
+      "completion",
+      "launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/finish-flag-plain-light.svg",
+      "plain-dark": "svg/finish-flag-plain-dark.svg",
+      "sticker": "svg/finish-flag-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "git-branch",
+    "component": "GitBranch",
+    "name": "Git Branch",
+    "description": "A hand-drawn branching version-control diagram with two completed nodes",
+    "collection": "Tech & Creative",
+    "tags": [
+      "git",
+      "branch",
+      "version control"
+    ],
+    "synonyms": [
+      "merge",
+      "commit",
+      "workflow"
+    ],
+    "useCases": [
+      "technical blogs",
+      "developer workflows"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#8AD6AE",
+    "accentTest": "#FFD65A",
+    "recommendedDisplayPx": 48,
+    "exports": {
+      "plain-light": "svg/git-branch-plain-light.svg",
+      "plain-dark": "svg/git-branch-plain-dark.svg",
+      "sticker": "svg/git-branch-sticker.svg",
+      "accent-light": "svg/git-branch-accent-light.svg",
+      "accent-dark": "svg/git-branch-accent-dark.svg",
+      "accent-sticker": "svg/git-branch-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "hand-drawn-circle",
+    "component": "HandDrawnCircle",
+    "name": "Hand-drawn Circle",
+    "description": "An imperfect red annotation circle",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "highlight",
+      "circle",
+      "annotation",
+      "emphasis"
+    ],
+    "synonyms": [
+      "hand-drawn circle",
+      "highlight",
+      "circle"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#F05252",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/hand-drawn-circle-plain-light.svg",
+      "plain-dark": "svg/hand-drawn-circle-plain-dark.svg",
+      "sticker": "svg/hand-drawn-circle-sticker.svg",
+      "accent-light": "svg/hand-drawn-circle-accent-light.svg",
+      "accent-dark": "svg/hand-drawn-circle-accent-dark.svg",
+      "accent-sticker": "svg/hand-drawn-circle-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "headphones",
+    "component": "Headphones",
+    "name": "Headphones",
+    "description": "Tilted over-ear headphones with a half note and an eighth note",
+    "collection": "Playful Objects",
+    "tags": [
+      "headphones",
+      "audio",
+      "music"
+    ],
+    "synonyms": [
+      "headset",
+      "listening",
+      "sound"
+    ],
+    "useCases": [
+      "creative portfolios",
+      "audio projects"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/headphones-plain-light.svg",
+      "plain-dark": "svg/headphones-plain-dark.svg",
+      "sticker": "svg/headphones-sticker.svg",
+      "accent-light": "svg/headphones-accent-light.svg",
+      "accent-dark": "svg/headphones-accent-dark.svg",
+      "accent-sticker": "svg/headphones-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "jupiter",
+    "component": "Jupiter",
+    "name": "Jupiter",
+    "description": "A striped gas giant with a red spot",
+    "collection": "Playful Objects",
+    "tags": [
+      "gas giant",
+      "planet",
+      "space"
+    ],
+    "synonyms": [
+      "jupiter",
+      "gas giant",
+      "planet"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FAF9F6",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/jupiter-plain-light.svg",
+      "plain-dark": "svg/jupiter-plain-dark.svg",
+      "sticker": "svg/jupiter-sticker.svg",
+      "accent-light": "svg/jupiter-accent-light.svg",
+      "accent-dark": "svg/jupiter-accent-dark.svg",
+      "accent-sticker": "svg/jupiter-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "keyboard",
+    "component": "Keyboard",
+    "name": "Keyboard",
+    "description": "A tilted compact mechanical keyboard with colored keycaps",
+    "collection": "Playful Objects",
+    "tags": [
+      "typing",
+      "mechanical",
+      "desk",
+      "workspace"
+    ],
+    "synonyms": [
+      "keyboard",
+      "typing",
+      "mechanical"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/keyboard-plain-light.svg",
+      "plain-dark": "svg/keyboard-plain-dark.svg",
+      "sticker": "svg/keyboard-sticker.svg",
+      "accent-light": "svg/keyboard-accent-light.svg",
+      "accent-dark": "svg/keyboard-accent-dark.svg",
+      "accent-sticker": "svg/keyboard-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "lavender",
+    "component": "Lavender",
+    "name": "Lavender",
+    "description": "Lavender sprigs tied together",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "herb",
+      "calm",
+      "garden"
+    ],
+    "synonyms": [
+      "lavender",
+      "flower",
+      "herb"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/lavender-plain-light.svg",
+      "plain-dark": "svg/lavender-plain-dark.svg",
+      "sticker": "svg/lavender-sticker.svg",
+      "accent-light": "svg/lavender-accent-light.svg",
+      "accent-dark": "svg/lavender-accent-dark.svg",
+      "accent-sticker": "svg/lavender-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "lotus",
+    "component": "Lotus",
+    "name": "Lotus",
+    "description": "A lavender lotus flower on rippling water",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "calm",
+      "focus",
+      "water"
+    ],
+    "synonyms": [
+      "lotus",
+      "flower",
+      "calm"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/lotus-plain-light.svg",
+      "plain-dark": "svg/lotus-plain-dark.svg",
+      "sticker": "svg/lotus-sticker.svg",
+      "accent-light": "svg/lotus-accent-light.svg",
+      "accent-dark": "svg/lotus-accent-dark.svg",
+      "accent-sticker": "svg/lotus-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "mars",
+    "component": "Mars",
+    "name": "Mars",
+    "description": "A warm red cratered planet",
+    "collection": "Playful Objects",
+    "tags": [
+      "mars",
+      "space",
+      "planet",
+      "exploration"
+    ],
+    "synonyms": [
+      "mars",
+      "mars",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FF8652",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/mars-plain-light.svg",
+      "plain-dark": "svg/mars-plain-dark.svg",
+      "sticker": "svg/mars-sticker.svg",
+      "accent-light": "svg/mars-accent-light.svg",
+      "accent-dark": "svg/mars-accent-dark.svg",
+      "accent-sticker": "svg/mars-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "meteor",
+    "component": "Meteor",
+    "name": "Meteor",
+    "description": "A cratered rock with a fiery trail",
+    "collection": "Playful Objects",
+    "tags": [
+      "meteorite",
+      "comet",
+      "impact",
+      "fast",
+      "space"
+    ],
+    "synonyms": [
+      "meteor",
+      "meteorite",
+      "comet"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/meteor-plain-light.svg",
+      "plain-dark": "svg/meteor-plain-dark.svg",
+      "sticker": "svg/meteor-sticker.svg",
+      "accent-light": "svg/meteor-accent-light.svg",
+      "accent-dark": "svg/meteor-accent-dark.svg",
+      "accent-sticker": "svg/meteor-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "monitor",
+    "component": "Monitor",
+    "name": "Monitor",
+    "description": "A desk monitor displaying a simplified code editor",
+    "collection": "Tech & Creative",
+    "tags": [
+      "display",
+      "screen",
+      "editor",
+      "coding",
+      "workspace"
+    ],
+    "synonyms": [
+      "monitor",
+      "display",
+      "screen"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "workspace & design"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/monitor-plain-light.svg",
+      "plain-dark": "svg/monitor-plain-dark.svg",
+      "sticker": "svg/monitor-sticker.svg",
+      "accent-light": "svg/monitor-accent-light.svg",
+      "accent-dark": "svg/monitor-accent-dark.svg",
+      "accent-sticker": "svg/monitor-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "new-badge",
+    "component": "NewBadge",
+    "name": "New Badge",
+    "description": "An orange starburst with hand-lettered New text",
+    "collection": "Flags & Badges",
+    "tags": [
+      "new",
+      "launch",
+      "announcement"
+    ],
+    "synonyms": [
+      "new badge",
+      "new",
+      "launch"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FF8652",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 160,
+    "exports": {
+      "plain-light": "svg/new-badge-plain-light.svg",
+      "plain-dark": "svg/new-badge-plain-dark.svg",
+      "sticker": "svg/new-badge-sticker.svg",
+      "accent-light": "svg/new-badge-accent-light.svg",
+      "accent-dark": "svg/new-badge-accent-dark.svg",
+      "accent-sticker": "svg/new-badge-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "open-to-work-badge",
+    "component": "OpenToWorkBadge",
+    "name": "Open to Work Badge",
+    "description": "A hand-lettered green Open to Work badge",
+    "collection": "Flags & Badges",
+    "tags": [
+      "hiring",
+      "career",
+      "portfolio",
+      "available"
+    ],
+    "synonyms": [
+      "open to work badge",
+      "hiring",
+      "career"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#8AD6AE",
+    "accentTest": "#B8A1FF",
+    "recommendedDisplayPx": 160,
+    "exports": {
+      "plain-light": "svg/open-to-work-badge-plain-light.svg",
+      "plain-dark": "svg/open-to-work-badge-plain-dark.svg",
+      "sticker": "svg/open-to-work-badge-sticker.svg",
+      "accent-light": "svg/open-to-work-badge-accent-light.svg",
+      "accent-dark": "svg/open-to-work-badge-accent-dark.svg",
+      "accent-sticker": "svg/open-to-work-badge-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "plant",
+    "component": "Plant",
+    "name": "Plant",
+    "description": "A smiling potted plant",
+    "collection": "Playful Objects",
+    "tags": [
+      "plant",
+      "growth",
+      "nature"
+    ],
+    "synonyms": [
+      "potted plant",
+      "sprout"
+    ],
+    "useCases": [
+      "onboarding",
+      "progress"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FF8652",
+    "accentTest": "#B8A1FF",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/plant-plain-light.svg",
+      "plain-dark": "svg/plant-plain-dark.svg",
+      "sticker": "svg/plant-sticker.svg",
+      "accent-light": "svg/plant-accent-light.svg",
+      "accent-dark": "svg/plant-accent-dark.svg",
+      "accent-sticker": "svg/plant-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "pluto",
+    "component": "Pluto",
+    "name": "Pluto",
+    "description": "A small lavender dwarf planet with a heart-shaped marking",
+    "collection": "Playful Objects",
+    "tags": [
+      "dwarf planet",
+      "space",
+      "heart"
+    ],
+    "synonyms": [
+      "pluto",
+      "dwarf planet",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/pluto-plain-light.svg",
+      "plain-dark": "svg/pluto-plain-dark.svg",
+      "sticker": "svg/pluto-sticker.svg",
+      "accent-light": "svg/pluto-accent-light.svg",
+      "accent-dark": "svg/pluto-accent-dark.svg",
+      "accent-sticker": "svg/pluto-accent-sticker.svg"
     },
     "licenseStatus": "pending-review"
   },
@@ -172,6 +1585,921 @@
       "accent-light": "svg/pocket-ghost-accent-light.svg",
       "accent-dark": "svg/pocket-ghost-accent-dark.svg",
       "accent-sticker": "svg/pocket-ghost-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "red-flag",
+    "component": "RedFlag",
+    "name": "Red Flag",
+    "description": "A red flag on a pole",
+    "collection": "Flags & Badges",
+    "tags": [
+      "flag",
+      "warning",
+      "marker"
+    ],
+    "synonyms": [
+      "caution",
+      "alert",
+      "red pennant"
+    ],
+    "useCases": [
+      "warnings",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 48,
+    "exports": {
+      "plain-light": "svg/red-flag-plain-light.svg",
+      "plain-dark": "svg/red-flag-plain-dark.svg",
+      "sticker": "svg/red-flag-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "retro-flower",
+    "component": "RetroFlower",
+    "name": "Retro Flower",
+    "description": "A playful orange six-petaled groovy flower",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "retro",
+      "groovy",
+      "70s"
+    ],
+    "synonyms": [
+      "retro flower",
+      "flower",
+      "retro"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FF8652",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/retro-flower-plain-light.svg",
+      "plain-dark": "svg/retro-flower-plain-dark.svg",
+      "sticker": "svg/retro-flower-sticker.svg",
+      "accent-light": "svg/retro-flower-accent-light.svg",
+      "accent-dark": "svg/retro-flower-accent-dark.svg",
+      "accent-sticker": "svg/retro-flower-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "rocket",
+    "component": "Rocket",
+    "name": "Rocket",
+    "description": "A small rocket taking off",
+    "collection": "Tech & Creative",
+    "tags": [
+      "rocket",
+      "launch",
+      "space"
+    ],
+    "synonyms": [
+      "spaceship",
+      "liftoff"
+    ],
+    "useCases": [
+      "product launches",
+      "onboarding"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#B8A1FF",
+    "recommendedDisplayPx": 48,
+    "exports": {
+      "plain-light": "svg/rocket-plain-light.svg",
+      "plain-dark": "svg/rocket-plain-dark.svg",
+      "sticker": "svg/rocket-sticker.svg",
+      "accent-light": "svg/rocket-accent-light.svg",
+      "accent-dark": "svg/rocket-accent-dark.svg",
+      "accent-sticker": "svg/rocket-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "rose",
+    "component": "Rose",
+    "name": "Rose",
+    "description": "A red rose with a spiral bloom and leaves",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "love",
+      "thanks",
+      "garden"
+    ],
+    "synonyms": [
+      "rose",
+      "flower",
+      "love"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#F05252",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/rose-plain-light.svg",
+      "plain-dark": "svg/rose-plain-dark.svg",
+      "sticker": "svg/rose-sticker.svg",
+      "accent-light": "svg/rose-accent-light.svg",
+      "accent-dark": "svg/rose-accent-dark.svg",
+      "accent-sticker": "svg/rose-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "satellite",
+    "component": "Satellite",
+    "name": "Satellite",
+    "description": "A satellite with solar panels and signal marks",
+    "collection": "Tech & Creative",
+    "tags": [
+      "space",
+      "signal",
+      "network",
+      "data",
+      "communication"
+    ],
+    "synonyms": [
+      "satellite",
+      "space",
+      "signal"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "space & launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/satellite-plain-light.svg",
+      "plain-dark": "svg/satellite-plain-dark.svg",
+      "sticker": "svg/satellite-sticker.svg",
+      "accent-light": "svg/satellite-accent-light.svg",
+      "accent-dark": "svg/satellite-accent-dark.svg",
+      "accent-sticker": "svg/satellite-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "saturn",
+    "component": "Saturn",
+    "name": "Saturn",
+    "description": "A golden planet with tilted rings",
+    "collection": "Playful Objects",
+    "tags": [
+      "ring",
+      "space",
+      "planet"
+    ],
+    "synonyms": [
+      "saturn",
+      "ring",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/saturn-plain-light.svg",
+      "plain-dark": "svg/saturn-plain-dark.svg",
+      "sticker": "svg/saturn-sticker.svg",
+      "accent-light": "svg/saturn-accent-light.svg",
+      "accent-dark": "svg/saturn-accent-dark.svg",
+      "accent-sticker": "svg/saturn-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "shipped-badge",
+    "component": "ShippedBadge",
+    "name": "Shipped Badge",
+    "description": "A lavender Shipped tag with a check mark",
+    "collection": "Flags & Badges",
+    "tags": [
+      "shipped",
+      "release",
+      "completed",
+      "launch"
+    ],
+    "synonyms": [
+      "shipped badge",
+      "shipped",
+      "release"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 160,
+    "exports": {
+      "plain-light": "svg/shipped-badge-plain-light.svg",
+      "plain-dark": "svg/shipped-badge-plain-dark.svg",
+      "sticker": "svg/shipped-badge-sticker.svg",
+      "accent-light": "svg/shipped-badge-accent-light.svg",
+      "accent-dark": "svg/shipped-badge-accent-dark.svg",
+      "accent-sticker": "svg/shipped-badge-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "sparkles",
+    "component": "Sparkles",
+    "name": "Sparkles",
+    "description": "Three hand-drawn four-point sparkles",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "sparkles",
+      "stars",
+      "celebration"
+    ],
+    "synonyms": [
+      "twinkle",
+      "shine",
+      "magic"
+    ],
+    "useCases": [
+      "highlights",
+      "celebration",
+      "decorative accents"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/sparkles-plain-light.svg",
+      "plain-dark": "svg/sparkles-plain-dark.svg",
+      "sticker": "svg/sparkles-sticker.svg",
+      "accent-light": "svg/sparkles-accent-light.svg",
+      "accent-dark": "svg/sparkles-accent-dark.svg",
+      "accent-sticker": "svg/sparkles-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "speech-bubble",
+    "component": "SpeechBubble",
+    "name": "Speech Bubble",
+    "description": "A rounded speech bubble with three typing dots",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "speech bubble",
+      "message",
+      "comment"
+    ],
+    "synonyms": [
+      "chat",
+      "typing",
+      "conversation"
+    ],
+    "useCases": [
+      "annotations",
+      "feedback",
+      "communication"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      208
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#B8A1FF",
+    "recommendedDisplayPx": 48,
+    "exports": {
+      "plain-light": "svg/speech-bubble-plain-light.svg",
+      "plain-dark": "svg/speech-bubble-plain-dark.svg",
+      "sticker": "svg/speech-bubble-sticker.svg",
+      "accent-light": "svg/speech-bubble-accent-light.svg",
+      "accent-dark": "svg/speech-bubble-accent-dark.svg",
+      "accent-sticker": "svg/speech-bubble-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "sun",
+    "component": "Sun",
+    "name": "Sun",
+    "description": "A golden sun with uneven orange rays",
+    "collection": "Playful Objects",
+    "tags": [
+      "sun",
+      "light",
+      "day",
+      "weather"
+    ],
+    "synonyms": [
+      "sun",
+      "sun",
+      "light"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "celestial bodies"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/sun-plain-light.svg",
+      "plain-dark": "svg/sun-plain-dark.svg",
+      "sticker": "svg/sun-sticker.svg",
+      "accent-light": "svg/sun-accent-light.svg",
+      "accent-dark": "svg/sun-accent-dark.svg",
+      "accent-sticker": "svg/sun-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "sunflower",
+    "component": "Sunflower",
+    "name": "Sunflower",
+    "description": "A golden sunflower with a patterned orange center",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "summer",
+      "sunny",
+      "nature"
+    ],
+    "synonyms": [
+      "sunflower",
+      "flower",
+      "summer"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/sunflower-plain-light.svg",
+      "plain-dark": "svg/sunflower-plain-dark.svg",
+      "sticker": "svg/sunflower-sticker.svg",
+      "accent-light": "svg/sunflower-accent-light.svg",
+      "accent-dark": "svg/sunflower-accent-dark.svg",
+      "accent-sticker": "svg/sunflower-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "terminal",
+    "component": "Terminal",
+    "name": "Terminal",
+    "description": "A playful computer terminal mascot",
+    "collection": "Tech & Creative",
+    "tags": [
+      "terminal",
+      "coding",
+      "command line"
+    ],
+    "synonyms": [
+      "console",
+      "shell",
+      "cli"
+    ],
+    "useCases": [
+      "developer tools",
+      "documentation"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#346BFF",
+    "accentTest": "#6B4CD9",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/terminal-plain-light.svg",
+      "plain-dark": "svg/terminal-plain-dark.svg",
+      "sticker": "svg/terminal-sticker.svg",
+      "accent-light": "svg/terminal-accent-light.svg",
+      "accent-dark": "svg/terminal-accent-dark.svg",
+      "accent-sticker": "svg/terminal-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "thinking",
+    "component": "ThinkingStickman",
+    "name": "Thinking Stickman",
+    "description": "A stickman thinking with a hand near the chin",
+    "collection": "Stickmen",
+    "tags": [
+      "thinking",
+      "ideas",
+      "reflection"
+    ],
+    "synonyms": [
+      "pondering",
+      "question",
+      "considering"
+    ],
+    "useCases": [
+      "articles",
+      "empty states"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "colorRoles": [
+      "surface-ink"
+    ],
+    "accentDefault": null,
+    "accentTest": null,
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/thinking-plain-light.svg",
+      "plain-dark": "svg/thinking-plain-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "tulip",
+    "component": "Tulip",
+    "name": "Tulip",
+    "description": "A red tulip with a green stem and leaves",
+    "collection": "Playful Objects",
+    "tags": [
+      "flower",
+      "spring",
+      "bloom",
+      "nature"
+    ],
+    "synonyms": [
+      "tulip",
+      "flower",
+      "spring"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "flowers"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#F05252",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/tulip-plain-light.svg",
+      "plain-dark": "svg/tulip-plain-dark.svg",
+      "sticker": "svg/tulip-sticker.svg",
+      "accent-light": "svg/tulip-accent-light.svg",
+      "accent-dark": "svg/tulip-accent-dark.svg",
+      "accent-sticker": "svg/tulip-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "ufo",
+    "component": "Ufo",
+    "name": "UFO",
+    "description": "A flying saucer with an alien and a soft beam",
+    "collection": "Tech & Creative",
+    "tags": [
+      "alien",
+      "space",
+      "saucer",
+      "404"
+    ],
+    "synonyms": [
+      "ufo",
+      "alien",
+      "space"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "space & launch"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#B8A1FF",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/ufo-plain-light.svg",
+      "plain-dark": "svg/ufo-plain-dark.svg",
+      "sticker": "svg/ufo-sticker.svg",
+      "accent-light": "svg/ufo-accent-light.svg",
+      "accent-dark": "svg/ufo-accent-dark.svg",
+      "accent-sticker": "svg/ufo-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "underline",
+    "component": "Underline",
+    "name": "Underline",
+    "description": "A hand-drawn underline with a colored highlight",
+    "collection": "Doodles & Symbols",
+    "tags": [
+      "underline",
+      "highlight",
+      "annotation"
+    ],
+    "synonyms": [
+      "emphasis",
+      "marker",
+      "stroke"
+    ],
+    "useCases": [
+      "headings",
+      "annotations"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      112
+    ],
+    "modes": [
+      "plain"
+    ],
+    "defaultMode": "plain",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 48,
+    "exports": {
+      "plain-light": "svg/underline-plain-light.svg",
+      "plain-dark": "svg/underline-plain-dark.svg",
+      "accent-light": "svg/underline-accent-light.svg",
+      "accent-dark": "svg/underline-accent-dark.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "vector-pen",
+    "component": "VectorPen",
+    "name": "Vector Pen",
+    "description": "A tilted vector pen nib with control handles",
+    "collection": "Tech & Creative",
+    "tags": [
+      "design",
+      "vector",
+      "pen"
+    ],
+    "synonyms": [
+      "bezier",
+      "pen tool",
+      "illustration"
+    ],
+    "useCases": [
+      "design tools",
+      "portfolios"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/vector-pen-plain-light.svg",
+      "plain-dark": "svg/vector-pen-plain-dark.svg",
+      "sticker": "svg/vector-pen-sticker.svg",
+      "accent-light": "svg/vector-pen-accent-light.svg",
+      "accent-dark": "svg/vector-pen-accent-dark.svg",
+      "accent-sticker": "svg/vector-pen-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "waving",
+    "component": "WavingStickman",
+    "name": "Waving Stickman",
+    "description": "A smiling stickman raising a hand in greeting",
+    "collection": "Stickmen",
+    "tags": [
+      "greeting",
+      "waving",
+      "hello"
+    ],
+    "synonyms": [
+      "welcome",
+      "hi",
+      "hand wave"
+    ],
+    "useCases": [
+      "portfolio introductions",
+      "onboarding"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent",
+      "surface-ink"
+    ],
+    "accentDefault": "#FF8652",
+    "accentTest": "#346BFF",
+    "recommendedDisplayPx": 96,
+    "exports": {
+      "plain-light": "svg/waving-plain-light.svg",
+      "plain-dark": "svg/waving-plain-dark.svg",
+      "sticker": "svg/waving-sticker.svg",
+      "accent-light": "svg/waving-accent-light.svg",
+      "accent-dark": "svg/waving-accent-dark.svg",
+      "accent-sticker": "svg/waving-accent-sticker.svg"
+    },
+    "licenseStatus": "pending-review"
+  },
+  {
+    "slug": "wip-badge",
+    "component": "WipBadge",
+    "name": "WIP Badge",
+    "description": "A yellow striped WIP badge",
+    "collection": "Flags & Badges",
+    "tags": [
+      "work in progress",
+      "development",
+      "ongoing"
+    ],
+    "synonyms": [
+      "wip badge",
+      "work in progress",
+      "development"
+    ],
+    "useCases": [
+      "creative websites",
+      "developer portfolios",
+      "status badges"
+    ],
+    "viewBox": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "modes": [
+      "plain",
+      "sticker"
+    ],
+    "defaultMode": "sticker",
+    "colorRoles": [
+      "accent"
+    ],
+    "accentDefault": "#FFD65A",
+    "accentTest": "#8AD6AE",
+    "recommendedDisplayPx": 160,
+    "exports": {
+      "plain-light": "svg/wip-badge-plain-light.svg",
+      "plain-dark": "svg/wip-badge-plain-dark.svg",
+      "sticker": "svg/wip-badge-sticker.svg",
+      "accent-light": "svg/wip-badge-accent-light.svg",
+      "accent-dark": "svg/wip-badge-accent-dark.svg",
+      "accent-sticker": "svg/wip-badge-accent-sticker.svg"
     },
     "licenseStatus": "pending-review"
   }

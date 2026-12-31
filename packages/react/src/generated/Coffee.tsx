@@ -18,6 +18,17 @@ export function Coffee(props: StickerProps) {
           </g>
         </>
       )}
+      {resolved.darkPlain && (
+        <>
+          <g transform={"translate(12 12) scale(0.90625)"}>
+            <g transform={"rotate(-6 128 128)"}>
+              <path d={"M170 90 Q215 84 218 117 Q221 151 177 157 L172 139 Q197 139 198 119 Q197 106 175 110 Z"} fill={"none"} stroke={"#9B9B9B"} strokeWidth={"15"} strokeLinecap={"round"} strokeLinejoin={"round"} />
+              <path d={"M47 85 Q112 72 177 85 L168 165 Q165 190 112 193 Q59 192 53 167 Z"} fill={"none"} stroke={"#9B9B9B"} strokeWidth={"15.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
+              <ellipse cx={"112"} cy={"85"} rx={"65"} ry={"14"} fill={"none"} stroke={"#9B9B9B"} strokeWidth={"14.5"} />
+            </g>
+          </g>
+        </>
+      )}
       <g transform={"translate(12 12) scale(0.90625)"}>
         <g transform={"rotate(-6 128 128)"}>
           <path d={"M170 90 Q215 84 218 117 Q221 151 177 157 L172 139 Q197 139 198 119 Q197 106 175 110 Z"} fill={resolved.accent} stroke={"#191919"} strokeWidth={"7"} strokeLinecap={"round"} strokeLinejoin={"round"} />

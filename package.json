@@ -11,6 +11,7 @@
     "validate": "python -B -m scripts.svg_engine.generate --validate",
     "generate": "python -B -m scripts.svg_engine.generate",
     "generate:check": "python -B -m scripts.svg_engine.generate --check",
-    "test:engine": "python -B -m unittest discover -s scripts/svg_engine -p \"test_*.py\" -v"
+    "test:engine": "python -B -m unittest discover -s scripts/svg_engine -p \"test_*.py\" -v",
+    "review:contrast": "pnpm run generate:check && python -B -m scripts.svg_engine.review_contrast"
   }
 }

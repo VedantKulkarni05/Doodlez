@@ -1,0 +1,48 @@
+{
+  "slug": "cloud",
+  "collection": "Mascots",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": "#B8A1FF",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Existing authored contour plus margin inset; exposed limbs change ink in plain dark.",
+    "Cloud body accent only.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
+  ],
+  "recommended_display_px": 96,
+  "accent_test": "#FFD65A",
+  "component": "Cloud",
+  "name": "Cloud",
+  "tags": [
+    "cloud",
+    "mascot",
+    "weather"
+  ],
+  "synonyms": [
+    "sky",
+    "fluffy"
+  ],
+  "use_cases": [
+    "empty states",
+    "playful illustrations"
+  ],
+  "description": "A cheerful cloud mascot with small limbs",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

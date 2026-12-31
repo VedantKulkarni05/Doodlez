@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json
 import xml.etree.ElementTree as ET
-from .svg import HEX, INK, PAPER, NS
+from .svg import HEX, INK, PAPER, NS, BLUE, DARK_BLUE, dark_edge_tree
 from .assets import Asset
 
 def resolve_svg(asset: Asset, *, sticker=False, dark=False, accent=None, ink=None) -> ET.Element:
@@ -10,26 +10,29 @@ def resolve_svg(asset: Asset, *, sticker=False, dark=False, accent=None, ink=Non
     surface = ink if isinstance(ink, str) and HEX.fullmatch(ink) else (PAPER if dark and not sticker else INK)
     accent = accent if isinstance(accent, str) and HEX.fullmatch(accent) else asset.accent
     result = ET.Element(f"{{{NS}}}svg", asset.art.attrib)
+    dark_plain = dark and not sticker
+    if dark_plain and (edge := dark_edge_tree(asset.art)) is not None:
+        result.extend(edge)
     for base in ([asset.contour, asset.art] if sticker else [asset.art]):
         for child in base:
-            result.append(resolve_node(child, surface, accent))
+            result.append(resolve_node(child, surface, accent, dark_plain))
     return result
 
 
-def resolve_node(node, ink, accent):
+def resolve_node(node, ink, accent, dark_plain):
     attrs = {}
     for key, value in node.attrib.items():
         if key == "id" or key.startswith("data-"):
             continue
         role = node.get(f"data-{key}-role")
-        attrs[key] = ink if role == "surface-ink" else accent if role == "accent" else value
+        attrs[key] = ink if role == "surface-ink" else accent if role == "accent" else (DARK_BLUE if dark_plain else BLUE) if role == "surface-blue" else value
     out = ET.Element(node.tag, attrs)
     for child in node:
-        out.append(resolve_node(child, ink, accent))
+        out.append(resolve_node(child, ink, accent, dark_plain))
     return out
 
 
-CAMEL = {"stroke-width": "strokeWidth", "stroke-linecap": "strokeLinecap", "stroke-linejoin": "strokeLinejoin"}
+CAMEL = {"fill-opacity": "fillOpacity", "stroke-width": "strokeWidth", "stroke-linecap": "strokeLinecap", "stroke-linejoin": "strokeLinejoin"}
 
 
 def jsx(node: ET.Element, level: int) -> str:
@@ -39,7 +42,7 @@ def jsx(node: ET.Element, level: int) -> str:
         if key == "id" or key.startswith("data-"):
             continue
         role = node.get(f"data-{key}-role")
-        expression = "resolved.ink" if role == "surface-ink" else "resolved.accent" if role == "accent" else json.dumps(value)
+        expression = "resolved.ink" if role == "surface-ink" else "resolved.accent" if role == "accent" else "resolved.surfaceBlue" if role == "surface-blue" else json.dumps(value)
         attrs.append(f"{CAMEL.get(key, key)}={{{expression}}}")
     start = "  "*level + "<" + tag + (" " + " ".join(attrs) if attrs else "")
     if not len(node):
@@ -60,6 +63,10 @@ def component(asset: Asset) -> str:
     if asset.contour is not None:
         source.extend(['      {resolved.mode === "sticker" && (', '        <>'])
         source.extend(jsx(child, 5) for child in asset.contour)
+        source.extend(['        </>', '      )}'])
+    if (edge := dark_edge_tree(asset.art)) is not None:
+        source.extend(['      {resolved.darkPlain && (', '        <>'])
+        source.extend(jsx(child, 5) for child in edge)
         source.extend(['        </>', '      )}'])
     source.extend(jsx(child, 3) for child in asset.art)
     source.extend(['    </svg>', '  );', '}', ''])

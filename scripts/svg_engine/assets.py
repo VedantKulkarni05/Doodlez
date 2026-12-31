@@ -5,7 +5,7 @@ from pathlib import Path
 import json
 import re
 import xml.etree.ElementTree as ET
-from .svg import HEX, inspect_svg, read_bounded
+from .svg import HEX, INK, inspect_svg, read_bounded
 
 COLLECTIONS = {"stickmen": "Stickmen", "tech": "Tech & Creative", "objects": "Playful Objects",
                "doodles": "Doodles & Symbols", "mascots": "Mascots", "flags": "Flags & Badges"}
@@ -90,6 +90,8 @@ def load_asset(folder: Path, category: str) -> Asset:
     for node in art.iter():
         for paint in ("fill","stroke"):
             role=node.get(f"data-{paint}-role")
+            if node.get(paint) == INK and role is None:
+                raise ValueError("Unclassified ink: choose surface-ink, surface-edge or fixed-ink")
             if role: roles.add(role)
             if role=="accent": accents.add(node.attrib[paint])
     accent,accent_test=m["accent_default"],m.get("accent_test")

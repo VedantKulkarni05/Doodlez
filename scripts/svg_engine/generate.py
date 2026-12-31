@@ -43,7 +43,7 @@ def generate_files(root: Path) -> dict[str,bytes]:
             "description":m["description"],"collection":asset.collection,"tags":m["tags"],
             "synonyms":m["synonyms"],"useCases":m["use_cases"],"viewBox":[0,0,asset.width,asset.height],
             "modes":m["modes"],"defaultMode":"sticker" if asset.contour is not None else "plain",
-            "colorRoles":list(asset.roles),"accentDefault":asset.accent,"accentTest":asset.accent_test,
+            "colorRoles":[role for role in asset.roles if role in {"surface-ink", "accent"}],"accentDefault":asset.accent,"accentTest":asset.accent_test,
             "recommendedDisplayPx":asset.recommended_size,"exports":exports,"licenseStatus":m["license_status"]})
     write("index.ts","\n".join(index)+"\n")
     write("catalog.json",json.dumps(catalog,indent=2,ensure_ascii=False)+"\n")

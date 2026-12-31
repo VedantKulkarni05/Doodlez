@@ -8,6 +8,8 @@
   ],
   "theme_roles": [
     "accent",
+    "fixed-ink",
+    "surface-edge",
     "surface-ink"
   ],
   "accent_default": "#FFD65A",
@@ -20,7 +22,8 @@
   "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
   "changes": [
     "Authored cup body, open handle, detached steam and underline backing; uniform inset.",
-    "Steam ink adapts in dark plain; cup and handle share the accent role."
+    "Steam ink adapts in dark plain; cup and handle share the accent role.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
   ],
   "accent_test": "#B8A1FF",
   "recommended_display_px": 96,

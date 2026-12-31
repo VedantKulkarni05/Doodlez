@@ -1,0 +1,46 @@
+{
+  "slug": "headphones",
+  "collection": "Playful Objects",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "surface-edge"
+  ],
+  "accent_default": "#346BFF",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "changes": [
+    "Refine own Phase 2 headphone concept with filled arched band.",
+    "Accent alters both earcups; authored white backing preserves center hole. Replace abstract sound marks with an original half note and eighth note per owner feedback."
+  ],
+  "accent_test": "#8AD6AE",
+  "recommended_display_px": 96,
+  "component": "Headphones",
+  "name": "Headphones",
+  "tags": [
+    "headphones",
+    "audio",
+    "music"
+  ],
+  "synonyms": [
+    "headset",
+    "listening",
+    "sound"
+  ],
+  "use_cases": [
+    "creative portfolios",
+    "audio projects"
+  ],
+  "description": "Tilted over-ear headphones with a half note and an eighth note",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

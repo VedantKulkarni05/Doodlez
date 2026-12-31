@@ -1,0 +1,46 @@
+{
+  "slug": "red-flag",
+  "collection": "Flags & Badges",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": null,
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "changes": [
+    "Existing expressive flag contour and inset; pole ink changes in dark plain.",
+    "Meaningful red field fixed.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
+  ],
+  "recommended_display_px": 48,
+  "component": "RedFlag",
+  "name": "Red Flag",
+  "tags": [
+    "flag",
+    "warning",
+    "marker"
+  ],
+  "synonyms": [
+    "caution",
+    "alert",
+    "red pennant"
+  ],
+  "use_cases": [
+    "warnings",
+    "annotations"
+  ],
+  "description": "A red flag on a pole",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

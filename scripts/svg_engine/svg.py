@@ -11,9 +11,30 @@ ET.register_namespace("", NS)
 HEX = re.compile(r"#[0-9a-fA-F]{6}")
 NUM = re.compile(NUMBER)
 TRANSFORM = re.compile(r"(translate|scale|rotate)\(([^()]*)\)")
-PAINT = {"fill", "stroke", "stroke-width", "stroke-linecap", "stroke-linejoin", "data-fill-role", "data-stroke-role"}
+PAINT = {"fill-opacity", "fill", "stroke", "stroke-width", "stroke-linecap", "stroke-linejoin", "data-fill-role", "data-stroke-role"}
 GEOMETRY = {"path": {"d"}, "circle": {"cx", "cy", "r"}, "ellipse": {"cx", "cy", "rx", "ry"}}
 INK, PAPER = "#191919", "#FAF9F6"
+BLUE, DARK_BLUE, DARK_EDGE = "#346BFF", "#8BAEFF", "#9B9B9B"
+EDGE_EXPANSION = 8
+ROLES = {"surface-ink", "accent", "fixed-ink", "surface-edge", "surface-blue"}
+
+
+def dark_edge_tree(node: ET.Element) -> ET.Element | None:
+    """Copy only explicitly marked outlines, retaining their transform hierarchy."""
+    if node.tag in {f"{{{NS}}}svg", f"{{{NS}}}g"}:
+        attrs = {k: v for k, v in node.attrib.items() if k in {"width", "height", "viewBox", "transform"}}
+        result = ET.Element(node.tag, attrs)
+        for child in node:
+            edge = dark_edge_tree(child)
+            if edge is not None:
+                result.append(edge)
+        return result if len(result) else None
+    if node.get("data-stroke-role") != "surface-edge":
+        return None
+    attrs = {k: v for k, v in node.attrib.items() if k != "id" and not k.startswith("data-")}
+    attrs.update(fill="none", stroke=DARK_EDGE,
+                 **{"stroke-width": f'{float(node.attrib["stroke-width"]) + EDGE_EXPANSION:g}'})
+    return ET.Element(node.tag, attrs)
 
 
 def fail(message: str):
@@ -40,6 +61,8 @@ def numeric(value: str) -> float:
 
 
 def validate_transform(value: str):
+    if not value.isascii():
+        fail("Non-ASCII transform syntax")
     end = 0
     for match in TRANSFORM.finditer(value):
         if value[end:match.start()].strip():
@@ -93,9 +116,11 @@ def inspect_svg(text: str, *, contour=False) -> ET.Element:
                         fail("Nonpositive radius")
                 if tag == "path":
                     validate_path(node.attrib["d"])
+                if "fill-opacity" in node.attrib and (not 0 <= numeric(node.attrib["fill-opacity"]) <= 1 or contour and numeric(node.attrib["fill-opacity"]) != 1):
+                    fail("Invalid fill opacity")
                 if numeric(node.attrib["stroke-width"]) < 0:
                     fail("Negative stroke width")
-                if node.attrib["fill"] == "none" and (node.attrib["stroke"] == "none" or numeric(node.attrib["stroke-width"]) == 0):
+                if (node.attrib["fill"] == "none" or numeric(node.get("fill-opacity", "1")) == 0) and (node.attrib["stroke"] == "none" or numeric(node.attrib["stroke-width"]) == 0):
                     fail("Invisible geometry")
                 for paint in ("fill", "stroke"):
                     color = node.attrib[paint]
@@ -104,10 +129,14 @@ def inspect_svg(text: str, *, contour=False) -> ET.Element:
                     role = node.get(f"data-{paint}-role")
                     if contour and (role is not None or color not in {"none", "#FFFFFF"}):
                         fail("Contour paint must be fixed white")
-                    if role is not None and (role not in {"surface-ink", "accent"} or not HEX.fullmatch(color)):
+                    if role is not None and (role not in ROLES or not HEX.fullmatch(color)):
                         fail("Invalid semantic color role")
-                    if role == "surface-ink" and color != INK:
-                        fail("Surface ink differs from baseline")
+                    if role in {"surface-ink", "fixed-ink", "surface-edge"} and color != INK:
+                        fail("Ink role differs from baseline")
+                    if role == "surface-edge" and (paint != "stroke" or node.attrib["fill"] == "none" or numeric(node.attrib["stroke-width"]) <= 0):
+                        fail("Surface edge requires a visible filled outline")
+                    if role == "surface-blue" and (paint != "stroke" or color != BLUE or numeric(node.attrib["stroke-width"]) <= 0):
+                        fail("Surface blue requires a visible cobalt stroke")
                 for key, values in (("stroke-linecap", {"round", "butt", "square"}),
                                     ("stroke-linejoin", {"round", "miter", "bevel"})):
                     if key in node.attrib and node.attrib[key] not in values:
@@ -127,4 +156,6 @@ def inspect_svg(text: str, *, contour=False) -> ET.Element:
     if count < 2:
         fail("Empty SVG")
     validate_bounds(root)
+    if (edges := dark_edge_tree(root)) is not None:
+        validate_bounds(edges)
     return root

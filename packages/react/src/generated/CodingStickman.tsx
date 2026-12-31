@@ -6,6 +6,16 @@ export function CodingStickman(props: StickerProps) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"
       {...resolved.svgProps}>
+      {resolved.darkPlain && (
+        <>
+          <g transform={"translate(96 82) rotate(11)"}>
+            <path d={"M-27 -24 Q-14 -37 9 -33 Q26 -32 33 -16 Q39 0 29 17 Q22 32 0 33 Q-21 33 -31 18 Q-39 3 -34 -11 Q-32 -19 -27 -24 Z"} fill={"none"} stroke={"#9B9B9B"} strokeWidth={"14.4"} strokeLinecap={"round"} strokeLinejoin={"round"} />
+          </g>
+          <g>
+            <path d={"M140 150 L194 150 L207 115 L154 115 Z"} fill={"none"} stroke={"#9B9B9B"} strokeWidth={"13.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
+          </g>
+        </>
+      )}
       <g>
         <path d={"M51 118 L62 164 L98 164 M64 164 L57 213"} fill={"none"} stroke={resolved.ink} strokeWidth={"5.3"} strokeLinecap={"round"} strokeLinejoin={"round"} />
       </g>

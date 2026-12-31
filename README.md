@@ -6,7 +6,7 @@ Doodlez is an upcoming collection of original, customizable SVG stickers for dev
 
 Use them to illustrate a technical blog, annotate a portfolio, brighten a product landing page or add character to an empty state.
 
-> **In development.** The initial four-sticker local package and generation engine are implemented for review. The public npm package and sticker explorer are not available yet.
+> **In development.** The local generation engine and 52 eligible illustrations are implemented for review. The public npm package and sticker explorer are not available yet.
 
 ## What's coming
 
@@ -30,7 +30,7 @@ Use them to illustrate a technical blog, annotate a portfolio, brighten a produc
 
 ## Developer experience
 
-The following examples work with the local private four-sticker package. The API may change before the first release.
+The following examples work with the local private pilot package. The API may change before the first release.
 
 ### Installation
 
@@ -56,7 +56,7 @@ export function ProjectIntro() {
 }
 ```
 
-Each illustration can be imported by name. The private four-asset package passed tree-shaking, React 18.3.1 and 19.3.1 server rendering and Next.js 16.5.3 Server Components. The candidate peer range is ^18.3.1 || ^19.3.1; full collection and release compatibility checks are still ahead.
+Each illustration can be imported by name. The 52-asset candidate passed packed React 18.3.1 and 19.3.1 server rendering, TypeScript consumer declarations, Next.js 16.5.3 and Vite 8.4.1 production builds. The candidate peer range is ^18.3.1 || ^19.3.1; exact tested versions are recorded, not every version in the range.
 
 ### Bring stickers to life
 
@@ -74,7 +74,9 @@ export function AnimatedCoffee() {
 }
 ```
 
-The optional motion interface is designed to keep static stickers lightweight and respect reduced-motion preferences. The four-asset pilot passed Chromium hydration, keyboard and motion tests including reduced-motion and touch emulation. Broader browser and release testing remains planned.
+For dark backgrounds, pass `theme="dark"` and, for a transparent unbacked illustration, `variant="plain"`. Selected outer outlines receive a subtle contrast edge while the original interior ink and details stay intact. The authored white sticker backing remains unchanged. Custom colors and arbitrary backgrounds need a visual check.
+
+The optional motion interface is designed for decorative children only, keeps static stickers lightweight and respects reduced-motion preferences. The 52-asset package passed the representative Chromium consumer fixture: hydration, keyboard, responsive sizing, hover interruption, reduced motion and touch emulation. Broader browser and release testing remains planned.
 
 ## Project progress
 
@@ -89,7 +91,7 @@ The optional motion interface is designed to keep static stickers lightweight an
 
 ## Local development
 
-The private pnpm workspace exports four pilot stickers. Use Node.js 22, pnpm 12.29.0 and Python 3 (standard-library generator; no Python package dependencies for core checks).
+The private pnpm workspace exports 52 eligible illustrations (284 standalone SVG presets generated locally). Use Node.js 22, pnpm 12.29.0 and Python 3 (standard-library generator; no Python package dependencies for core checks).
 
 ```bash
 pnpm install --frozen-lockfile
@@ -99,6 +101,22 @@ pnpm run check
 ```
 
 The check validates generated file freshness, SVG-engine regression tests, strict TypeScript, React server rendering and the local package contents. Canonical artwork is under assets/; generated TSX, catalog and SVG presets are derived under packages/react/src/generated/. Do not edit those derived files manually. No npm publication is performed.
+
+For packed consumer compatibility and browser checks (registry and Chromium access required):
+
+```bash
+bash examples/compatibility/run.sh --browser --vite
+```
+
+This uses isolated consumer installs, not the workspace dependency graph.
+
+For artwork changes, also run the development-only contrast review (requires Pillow and `rsvg-convert`):
+
+```bash
+pnpm run review:contrast --sheets /tmp/doodlez-review
+```
+
+It checks dark preset perimeter contrast on two reference backgrounds and generates 48px/96px sheets for visual inspection. This is a screening heuristic, not an accessibility certification.
 
 ## Contributing
 

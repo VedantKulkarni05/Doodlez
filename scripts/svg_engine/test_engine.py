@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from scripts.svg_engine.assets import discover
 from scripts.svg_engine.generate import ASSETS, OUTPUT, generate_files, replace_generated, snapshot
-from scripts.svg_engine.svg import inspect_svg
+from scripts.svg_engine.svg import inspect_svg, dark_edge_tree, DARK_EDGE
 
 
 def svg(d: str, extra: str="") -> str:
@@ -18,7 +18,13 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(files,generate_files(ASSETS))
         self.assertEqual(files,snapshot(OUTPUT))
         catalog=json.loads(files["catalog.json"])
-        self.assertTrue({"coding","coffee","curved-arrow","pocket-ghost"} <= {a["slug"] for a in catalog})
+        eligible = {"celebrating", "cloud", "coding", "coffee", "curved-arrow",
+                    "explaining", "plant", "pocket-ghost", "red-flag", "rocket",
+                    "terminal", "thinking", "underline", "vector-pen"}
+        slugs = {a["slug"] for a in catalog}
+        self.assertTrue(eligible <= slugs)
+        self.assertNotIn("india-badge", slugs)
+        self.assertEqual(sum(len(a["exports"]) for a in catalog if a["slug"] in eligible), 59)
         self.assertEqual(sum(len(a["exports"]) for a in catalog),sum(p.endswith(".svg") for p in files))
         for a in catalog:
             for path in a["exports"].values(): self.assertIn(path,files)
@@ -35,6 +41,43 @@ class EngineTests(unittest.TestCase):
         with self.assertRaises(ValueError): inspect_svg(svg("M 10 10 L 20 20",'transform="scale(9999)"'))
         with self.assertRaises(ValueError): inspect_svg(svg("M 10 10 L 20 20").replace('stroke="none" stroke-width="0"','stroke="#191919" stroke-width="30"'))
 
+    def test_renderer_invisible_and_non_ascii_inputs(self):
+        # These inputs previously passed validation but rendered empty in librsvg.
+        for invalid in (
+            svg("M10 10 L40\u00a040").replace('fill="#191919" stroke="none" stroke-width="0"', 'fill="none" stroke="#191919" stroke-width="4"'),
+            svg("M١٠ 10 L40 40 L40 50 Z"),
+            svg("M10 10 L50 10 L50 50 Z", 'fill-opacity="0"'),
+            svg("M10 10 L50 10 L50 50 Z", 'transform="translate(100 100) scale(1e-200) scale(1e-200)"'),
+            svg("M10 10 L50 10 L50 50 Z", 'transform="translate(10\u00a010)"'),
+        ):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                inspect_svg(invalid)
+        inspect_svg(svg("M10 10 L50 10 L50 50 Z", 'fill-opacity="0"').replace('stroke="none" stroke-width="0"', 'stroke="#191919" stroke-width="4"'))
+
+    def test_arc_smooth_quadratic_and_opacity(self):
+        from scripts.svg_engine.geometry import path_points, IDENTITY
+        points = path_points("M 30 60 A 30 20 0 0 1 90 60", IDENTITY)
+        self.assertAlmostEqual(min(y for x,y in points), 40)
+        self.assertAlmostEqual(max(y for x,y in points), 60)
+        self.assertAlmostEqual(min(x for x,y in points), 30)
+        self.assertAlmostEqual(max(x for x,y in points), 90)
+        q = path_points("M 30 60 Q 50 20 70 60 T 110 60", IDENTITY)
+        self.assertAlmostEqual(max(y for x,y in q), 80)
+        self.assertAlmostEqual(min(y for x,y in q), 40)
+        for d in ("M30 60 a30 20 0 0 1 60 0", "M30 60 Q50 20 70 60 t40 0",
+                  "M60 80 A30 20 35 1 1 110 90", "M40 40 A0 20 0 0 1 60 60"):
+            inspect_svg(svg(d, 'fill-opacity=".2"'))
+        for d in ("M30 60 A30 20 0 2 1 90 60","M30 60 A-30 20 0 0 1 90 60",
+                  "M30 10 A30 80 0 0 1 90 10", "M30 60 A30 20 0 0.0 1 90 60",
+                  "M30 60 A.0000000001 20 0 0 1 90 60"):
+            with self.subTest(d=d), self.assertRaises(ValueError):
+                inspect_svg(svg(d))
+        for value in ("-0.1","1.01","NaN","url(x)","1e999"):
+            with self.assertRaises(ValueError):
+                inspect_svg(svg("M30 30 L70 70",f'fill-opacity="{value}"'))
+        with self.assertRaises(ValueError):
+            inspect_svg(svg("M30 30 L70 70",'fill-opacity=".4"').replace("#191919","#FFFFFF"),contour=True)
+
     def test_reject_xml_and_active_content(self):
         base=svg("M 10 10 L 20 20")
         for value in ('<!DOCTYPE svg>'+base,'<?xml-stylesheet href="x"?>'+base,
@@ -49,6 +92,27 @@ class EngineTests(unittest.TestCase):
                       base.replace("</svg>","<use/></svg>"),
                       base+" "*65536):
             with self.subTest(value=value[:80]), self.assertRaises(ValueError): inspect_svg(value)
+
+    def test_contrast_edge_roles_and_bounds(self):
+        valid = svg("M 30 30 L 70 30 L 70 70 Z").replace(
+            'stroke="none" stroke-width="0"', 'stroke="#191919" stroke-width="6" stroke-linejoin="round" data-stroke-role="surface-edge"')
+        root = inspect_svg(valid)
+        edge = dark_edge_tree(root)
+        self.assertIsNotNone(edge)
+        self.assertEqual(edge[0].attrib["stroke"], DARK_EDGE)
+        self.assertEqual(edge[0].attrib["stroke-width"], "14")
+        self.assertEqual(edge[0].attrib["fill"], "none")
+        for bad in (
+            valid.replace('fill="#191919"', 'fill="none"'),
+            valid.replace('stroke="#191919"', 'stroke="#346BFF"'),
+            valid.replace('data-stroke-role="surface-edge"', 'data-fill-role="surface-edge"'),
+            valid.replace("M 30 30 L 70 30 L 70 70 Z", "M 6 6 L 70 6 L 70 70 Z"),
+            valid.replace("surface-edge", "surface-blue"),
+        ):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                inspect_svg(bad)
+        blue = valid.replace('stroke="#191919"', 'stroke="#346BFF"').replace("surface-edge", "surface-blue")
+        self.assertIsNone(dark_edge_tree(inspect_svg(blue)))
 
     def test_metadata_discovery_and_containment(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -65,6 +129,12 @@ class EngineTests(unittest.TestCase):
             meta.write_text(original[:-2]+',"slug":"coffee"}')
             with self.assertRaises(ValueError): discover(root)
             meta.write_text(original)
+            artwork=coffee/"art.svg"
+            original_art=artwork.read_text()
+            artwork.write_text(original_art.replace(' data-stroke-role="surface-edge"', '', 1))
+            with self.assertRaisesRegex(ValueError,"Unclassified ink"):
+                discover(root)
+            artwork.write_text(original_art)
             outside=Path(temp)/"outside.svg"
             shutil.copyfile(coffee/"art.svg",outside)
             (coffee/"art.svg").unlink()

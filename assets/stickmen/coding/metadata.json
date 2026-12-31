@@ -6,6 +6,8 @@
     "plain"
   ],
   "theme_roles": [
+    "fixed-ink",
+    "surface-edge",
     "surface-ink"
   ],
   "accent_default": null,
@@ -18,7 +20,8 @@
   "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
   "changes": [
     "Raised eye/hand and chair line weight for small-size recognition.",
-    "Exposed body, desk and chair ink adapts on dark; facial and laptop details stay fixed."
+    "Exposed body, desk and chair ink adapts on dark; facial and laptop details stay fixed.",
+    "Phase 6.3 contrast refinement: classify fixed ink; dark plain adds a restrained contrast edge behind exposed outlines; original light and backed art unchanged."
   ],
   "recommended_display_px": 96,
   "component": "CodingStickman",

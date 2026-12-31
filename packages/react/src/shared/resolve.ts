@@ -43,6 +43,11 @@ function accessibleText(value: unknown): string | undefined {
   return typeof value === "string" ? value.trim() || undefined : undefined;
 }
 
+// JavaScript callers may bypass TypeScript's Booleanish restriction.
+function booleanish(value: unknown): boolean | "true" | "false" | undefined {
+  return value === true || value === false || value === "true" || value === "false" ? value : undefined;
+}
+
 export function resolveSticker(props: StickerProps, config: AssetConfig) {
   const mode = config.sticker && props.variant !== "plain" ? "sticker" : "plain";
   const size = dimension(props.size) ?? 120;
@@ -55,7 +60,8 @@ export function resolveSticker(props: StickerProps, config: AssetConfig) {
     size * (config.height / longest));
   const label = accessibleText(props["aria-label"]);
   const labelledBy = accessibleText(props["aria-labelledby"]);
-  const hidden = props["aria-hidden"] ?? !(label || labelledBy);
+  const explicitHidden = booleanish(props["aria-hidden"]);
+  const hidden = explicitHidden ?? !(label || labelledBy);
   const isHidden = hidden === true || hidden === "true";
   const style: CSSProperties = {
     aspectRatio: config.width + " / " + config.height,
@@ -66,13 +72,14 @@ export function resolveSticker(props: StickerProps, config: AssetConfig) {
       {rotate: props.rotate + "deg", transformOrigin: "center"} : {}),
     ...props.style,
   };
-  const inkDefault = mode === "plain" && props.theme === "dark" ? "#FAF9F6" : "#191919";
+  const darkPlain = mode === "plain" && props.theme === "dark";
+  const inkDefault = darkPlain ? "#FAF9F6" : "#191919";
   const ink = color(props.ink) ?? (mode === "plain" && props.theme === undefined ?
     "var(--doodlez-ink, #191919)" : inkDefault);
   const accent = config.accent === null ? undefined : color(props.accent) ??
     (props.theme === undefined ? "var(--doodlez-accent, " + config.accent + ")" : config.accent);
   return {
-    mode, ink, accent,
+    mode, ink, accent, darkPlain, surfaceBlue: darkPlain ? "#8BAEFF" : "#346BFF",
     svgProps: {
       width: typeof width === "number" ? width : undefined,
       height: typeof height === "number" ? height : undefined,
@@ -80,9 +87,9 @@ export function resolveSticker(props: StickerProps, config: AssetConfig) {
       role: isHidden ? undefined : props.role ?? (label || labelledBy ? "img" : undefined),
       "aria-label": isHidden ? undefined : label,
       "aria-labelledby": isHidden ? undefined : labelledBy,
-      "aria-describedby": isHidden ? undefined : props["aria-describedby"],
-      "aria-hidden": hidden ? hidden : props["aria-hidden"],
-      focusable: isHidden ? false : props.focusable ?? false,
+      "aria-describedby": isHidden ? undefined : accessibleText(props["aria-describedby"]),
+      "aria-hidden": hidden ? hidden : explicitHidden,
+      focusable: isHidden ? false : booleanish(props.focusable) ?? false,
     },
   };
 }

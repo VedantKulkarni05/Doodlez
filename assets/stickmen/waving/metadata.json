@@ -1,0 +1,48 @@
+{
+  "slug": "waving",
+  "collection": "Stickmen",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge",
+    "surface-ink"
+  ],
+  "accent_default": "#FF8652",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "changes": [
+    "Retain signature head proportions; gesture and open hand redesigned.",
+    "Authored waving silhouette and motion accent; dark perimeter role on filled head."
+  ],
+  "accent_test": "#346BFF",
+  "recommended_display_px": 96,
+  "component": "WavingStickman",
+  "name": "Waving Stickman",
+  "tags": [
+    "greeting",
+    "waving",
+    "hello"
+  ],
+  "synonyms": [
+    "welcome",
+    "hi",
+    "hand wave"
+  ],
+  "use_cases": [
+    "portfolio introductions",
+    "onboarding"
+  ],
+  "description": "A smiling stickman raising a hand in greeting",
+  "license_status": "pending-review",
+  "schema_version": 1
+}

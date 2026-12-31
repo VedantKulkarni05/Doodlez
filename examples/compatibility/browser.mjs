@@ -39,14 +39,18 @@ try {
   const box=await responsive.boundingBox();
   near(box.width,176);near(box.height,121);
   assert.equal(await page.getByRole("img",{name:"Server coffee"}).count(),1);
+  assert.equal(await page.getByRole("img",{name:"लांब वर्णन असलेला बाण — Aleksandra Wiśniewska-Kowalczyk"}).count(),1);
   assert.equal(await page.getByTestId("server").locator('svg[aria-hidden="true"][focusable="false"]').count(),2);
   assert.equal(await page.locator("svg[id],svg [id]").count(),0);
   assert.equal(await page.getByTestId("theme").locator("path").first().evaluate(el=>getComputedStyle(el).stroke),"rgb(250, 249, 246)");
   const motion=page.locator('[data-doodlez-effect="pop"]');
   const art=motion.locator(".doodlez-art");
+  const anchor=await motion.boundingBox();
   await motion.hover();
   await page.waitForTimeout(300);
   assert.notEqual(await art.evaluate(el=>getComputedStyle(el).transform),"none");
+  const hovered=await motion.boundingBox();
+  for (const key of ["x","y","width","height"]) near(hovered[key],anchor[key]);
   await page.mouse.move(1,1);
   await page.waitForTimeout(60);
   await motion.hover(); // interrupt the return

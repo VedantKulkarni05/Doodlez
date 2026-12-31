@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <g transform="translate(10 10) scale(.92)">
+    <g transform="rotate(-4 128 128)">
+      <path d="M79 77 Q58 101 35 125 Q56 148 76 178" fill="none" stroke="#191919" stroke-width="31" stroke-linecap="round" stroke-linejoin="round" data-stroke-role="surface-ink" />
+      <path d="M79 77 Q58 101 35 125 Q56 148 76 178" fill="none" stroke="#346BFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" data-stroke-role="accent" />
+      <path d="M151 58 Q129 126 106 197" fill="none" stroke="#191919" stroke-width="31" stroke-linecap="round" stroke-linejoin="round" data-stroke-role="surface-ink" />
+      <path d="M151 58 Q129 126 106 197" fill="none" stroke="#FFD65A" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M177 75 Q200 101 222 128 Q201 152 180 176" fill="none" stroke="#191919" stroke-width="31" stroke-linecap="round" stroke-linejoin="round" data-stroke-role="surface-ink" />
+      <path d="M177 75 Q200 101 222 128 Q201 152 180 176" fill="none" stroke="#346BFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" data-stroke-role="accent" />
+    </g>
+    <path d="M194 48 l8 -13 M208 58 l14 -7" fill="none" stroke="#FF8652" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

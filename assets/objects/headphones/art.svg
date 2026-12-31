@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <g transform="rotate(-8 128 128)">
+    <path d="M55 137 L55 111 Q55 45 126 45 Q201 45 201 112 L201 137 L182 137 L182 113 Q182 65 126 65 Q75 66 75 112 L75 137 Z" fill="#B8A1FF" stroke="#191919" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" data-stroke-role="surface-edge" />
+    <path d="M43 117 Q35 116 34 128 L35 174 Q37 188 49 190 L65 190 Q77 187 77 176 L76 127 Q75 117 65 117 Z" fill="#346BFF" stroke="#191919" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" data-fill-role="accent" data-stroke-role="surface-edge" />
+    <path d="M183 117 Q174 117 174 128 L175 177 Q177 190 189 190 L204 190 Q217 187 219 175 L218 128 Q216 118 205 117 Z" fill="#346BFF" stroke="#191919" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" data-fill-role="accent" data-stroke-role="surface-edge" />
+    <path d="M52 132 L53 175 M195 132 L196 175" fill="none" stroke="#FAF9F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M94 157 Q90 151 99 146 Q108 142 112 148 Q116 154 107 159 Q98 164 94 157 Z" fill="none" stroke="#FF8652" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M112 149 L112 119" fill="none" stroke="#FF8652" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M127 169 Q123 163 132 158 Q141 154 145 160 Q149 166 140 171 Q131 176 127 169 Z" fill="#FF8652" stroke="#FF8652" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M145 160 L145 129 Q151 137 157 141" fill="none" stroke="#FF8652" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

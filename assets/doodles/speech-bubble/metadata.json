@@ -1,0 +1,48 @@
+{
+  "slug": "speech-bubble",
+  "collection": "Doodles & Symbols",
+  "status": "pilot-visual-approved",
+  "modes": [
+    "plain",
+    "sticker"
+  ],
+  "theme_roles": [
+    "accent",
+    "fixed-ink",
+    "surface-edge"
+  ],
+  "accent_default": "#FFD65A",
+  "review_sizes": [
+    48,
+    96,
+    160,
+    256
+  ],
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "changes": [
+    "Standalone filled message badge with a recognizable speech tail.",
+    "Three fixed ink dots retain readability across accent alternatives."
+  ],
+  "accent_test": "#B8A1FF",
+  "recommended_display_px": 48,
+  "component": "SpeechBubble",
+  "name": "Speech Bubble",
+  "tags": [
+    "speech bubble",
+    "message",
+    "comment"
+  ],
+  "synonyms": [
+    "chat",
+    "typing",
+    "conversation"
+  ],
+  "use_cases": [
+    "annotations",
+    "feedback",
+    "communication"
+  ],
+  "description": "A rounded speech bubble with three typing dots",
+  "license_status": "pending-review",
+  "schema_version": 1
+}
