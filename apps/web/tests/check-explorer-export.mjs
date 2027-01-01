@@ -5,6 +5,11 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 const relative = (path) => new globalThis.URL(path, import.meta.url);
 const manifest = JSON.parse(readFileSync(relative("../src/lib/explorer-catalog.json"), "utf8"));
 const explorer = readFileSync(relative("../out/stickers/index.html"), "utf8");
+const soundToggle = explorer.match(/<button\b[^>]*class="[^"]*\bexplorer-sound\b[^"]*"[^>]*>([\s\S]*?)<\/button>/);
+assert.ok(soundToggle, "Hover sound toggle is present in the static export");
+assert.match(soundToggle[0], /aria-pressed="true"/, "Sound is enabled by default");
+assert.doesNotMatch(soundToggle[0], /aria-label=/, "Use the visible text as the accessible name");
+assert.equal(soundToggle[1].replace(/<[^>]*>/g, "").trim(), "Hover sound");
 const cards = [...explorer.matchAll(/<a\b[^>]*class="explorer-card"[^>]*>/g)];
 assert.equal(cards.length, manifest.length, "Every catalog asset is present in static explorer markup");
 const actualRoutes = readdirSync(relative("../out/stickers/"), { withFileTypes: true })

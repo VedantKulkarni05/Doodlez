@@ -61,7 +61,7 @@ function SelectedSticker({ item }: { item: FeaturedSticker }) {
             </div>}
           </div>
         </div>
-        <p className="caption">Preview · public release pending.</p>
+        <p className="caption">Published on npm as doodlez-bits@1.0.0.</p>
       </div>
     </div>
   );

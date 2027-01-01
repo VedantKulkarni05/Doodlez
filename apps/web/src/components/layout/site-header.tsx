@@ -19,7 +19,7 @@ export function SiteHeader() {
           <Link className="button button--primary header-install" href="/docs/installation/">Install guide</Link>
         </nav>
         <div className="mobile-header-actions">
-          <Link className="nav-link" href="/docs/installation/" aria-label="npm installation preview">npm</Link>
+          <Link className="nav-link" href="/docs/installation/" aria-label="npm installation instructions">npm</Link>
           <MobileNavigation />
         </div>
       </Container>

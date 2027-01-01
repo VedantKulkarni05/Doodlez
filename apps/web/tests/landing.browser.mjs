@@ -6,6 +6,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { watchBrowserErrors } from "./browser-errors.mjs";
 
 const env = globalThis.process.env;
 if (!env.PLAYWRIGHT_MODULE) throw new Error("Set PLAYWRIGHT_MODULE to the absolute path of Playwright's index.mjs.");
@@ -15,8 +16,16 @@ const browser = await chromium.launch({ headless: true });
 const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, colorScheme: "light", acceptDownloads: true });
 const page = await context.newPage();
 const errors = [];
-page.on("pageerror", (error) => errors.push(error.message));
-page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });
+watchBrowserErrors(page, errors);
+
+async function checkAppearanceSpacing(appearance) {
+  const style = await appearance.evaluate((element) => {
+    const select = globalThis.getComputedStyle(element);
+    const chevron = globalThis.getComputedStyle(element.parentElement, "::after");
+    return { appearance: select.appearance, padding: select.paddingRight, inset: chevron.insetInlineEnd, pointerEvents: chevron.pointerEvents };
+  });
+  assert.deepEqual(style, { appearance: "none", padding: "34px", inset: "14px", pointerEvents: "none" });
+}
 
 try {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
@@ -24,6 +33,8 @@ try {
   await page.getByRole("heading", { name: "Explore the stickers" }).waitFor();
   await page.getByRole("heading", { name: "Made for the things you build" }).waitFor();
   await page.getByRole("heading", { name: "Add Doodlez Bits to your project" }).waitFor();
+  assert.equal(await page.locator(".footer-privacy").count(), 0);
+  assert.equal(await page.locator('footer a[href*="analytics/privacy-policy"]').count(), 0);
   assert.equal(await page.locator(".featured-card").count(), 6);
   await page.getByRole("button", { name: "Stickmen", exact: true }).click();
   assert.equal(await page.locator(".featured-card").count(), 1);
@@ -41,6 +52,11 @@ try {
   assert.equal(await page.locator(".featured-card").count(), 6);
   await page.getByRole("button", { name: "Plain", exact: true }).click();
   const appearance = page.getByRole("combobox", { name: "Appearance", exact: true });
+  await checkAppearanceSpacing(appearance);
+  await page.emulateMedia({ forcedColors: "active" });
+  assert.equal(await appearance.evaluate((element) => globalThis.getComputedStyle(element).appearance), "auto");
+  assert.equal(await appearance.evaluate((element) => globalThis.getComputedStyle(element.parentElement, "::after").display), "none");
+  await page.emulateMedia({ forcedColors: "none" });
   await appearance.selectOption("dark");
   const download = page.getByRole("link", { name: "Download SVG", exact: true });
   assert.equal(await download.getAttribute("href"), "/featured/coffee-plain-dark.svg");
@@ -72,6 +88,10 @@ try {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByText("Menu", { exact: true }).click();
   await page.getByRole("navigation", { name: "Mobile navigation" }).waitFor();
+  await checkAppearanceSpacing(appearance);
+  await appearance.selectOption("light");
+  assert.equal(await appearance.inputValue(), "light");
+  await appearance.selectOption("system");
   await page.keyboard.press("Escape");
   assert.equal(await page.locator(".mobile-navigation").getAttribute("open"), null);
   await page.emulateMedia({ reducedMotion: "reduce" });

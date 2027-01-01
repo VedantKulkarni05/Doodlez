@@ -18,7 +18,7 @@ export function Hero() {
               <CopyCommand command="npm install doodlez-bits" />
             </div>
             <p id="hero-availability" className="hero-availability">
-              Preview · npm release coming soon.
+              Published on npm as doodlez-bits@1.0.0.
             </p>
           </div>
         </div>

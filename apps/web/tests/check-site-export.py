@@ -150,7 +150,11 @@ def main():
     assert pages[(OUT / "index.html").resolve()].title == "Doodlez Bits — SVG stickers for developers and designers"
     assert 'class="stable-label"' in (OUT / "index.html").read_text()
     assert 'class="stable-label"' in (OUT / "stickers/coffee/index.html").read_text()
-    assert any("hero-rocket-settle" in css.read_text() for css in css_files), "Website motion stylesheet not emitted"
+    emitted_css = "\n".join(css.read_text() for css in css_files)
+    for animation in ("hero-lead-in", "hero-sticker-place", "hero-support-in", "sticker-scroll-reveal"):
+        assert re.search(r"@keyframes\s+" + re.escape(animation) + r"\s*\{", emitted_css), (
+            f"Website animation not emitted: {animation}"
+        )
     # Check CSS resources (including local font files) using the emitted CSS paths.
     for css in css_files:
         base = ORIGIN + "/" + str(css.relative_to(OUT))

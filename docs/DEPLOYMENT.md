@@ -14,11 +14,11 @@ Serve the contents of `apps/web/out` at the site's root. The host must support d
 
 ## Optional Vercel configuration
 
-The root `vercel.json` is the verified static-host configuration. Use the repository root as the project root, Other framework preset, Node 22.x, and `ENABLE_EXPERIMENTAL_COREPACK=1` to use the pinned pnpm version. The configuration specifies the frozen install, complete web build and output directory. Verify that the build image exposes both `python` and `python3` (the workspace uses Python for SVG validation), and that pnpm matches the root manifest. The protected preview and protected production builds have passed on Vercel.
+The root `vercel.json` is the verified static-host configuration. Use the repository root as the project root, Other framework preset, Node 22.x, and `ENABLE_EXPERIMENTAL_COREPACK=1` to use the pinned pnpm version. The configuration specifies the frozen install, complete web build and output directory. Verify that the build image exposes both `python` and `python3` (the workspace uses Python for SVG validation), and that pnpm matches the root manifest. Vercel preview and production builds have passed.
 
 Keep staging and preview deployments protected with the provider's access controls. A robots policy is not authentication, nor does a disallow guarantee that an externally linked URL will never appear in search. Connecting a repository can trigger deployment; do not connect until the maintainer has authorized it.
 
-The assigned production origin is `https://doodlez-bits.vercel.app`. Until a public website launch is separately approved, retain Vercel Authentication for all deployments and leave the indexing variables unset. The production environment name does not imply public access.
+The production origin is `https://doodlez-bits.vercel.app`, and the website is publicly accessible. Keep preview and staging deployments protected. Production indexing is controlled by the approved `DOODLEZ_INDEXABLE` and `DOODLEZ_SITE_URL` build-time settings; a production environment name alone does not imply public access or indexability.
 
 ### Vercel Web Analytics
 

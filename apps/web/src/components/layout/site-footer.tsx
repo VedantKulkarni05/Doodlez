@@ -40,13 +40,12 @@ export function SiteFooter() {
           </nav>
           <nav aria-label="Project resources" className="footer-links">
             <h3>Project</h3>
-            <a href={repo}>GitHub (private)</a>
+            <a href={repo}>GitHub</a>
             <a href={`${repo}/blob/main/CONTRIBUTING.md`}>Contributing</a>
             <Link href="/docs/license/">License</Link>
-            <Link href="/docs/license/#privacy">Privacy &amp; analytics</Link>
           </nav>
         </div>
-        <p className="footer-status">Doodlez Bits · Project in development</p>
+        <p className="footer-status">52 original SVG stickers · doodlez-bits@1.0.0</p>
       </Container>
     </footer>
   );

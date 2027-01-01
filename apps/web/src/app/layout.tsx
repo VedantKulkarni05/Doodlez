@@ -3,10 +3,12 @@ import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { SmoothScroll } from "@/components/layout/smooth-scroll";
 import { SITE_TITLE, SITE_DESCRIPTION } from "@/lib/site-seo";
 import { themeBootstrap } from "@/lib/theme";
 import "./globals.css";
 import "./motion.css";
+import "lenis/dist/lenis.css";
 
 const inter = localFont({
   src: "./fonts/inter-variable.woff2",
@@ -44,6 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
       </head>
       <body>
+        <SmoothScroll />
         <a className="skip-link" href="#main-content">Skip to content</a>
         <SiteHeader />
         <main id="main-content" tabIndex={-1}>{children}</main>
