@@ -16,9 +16,31 @@ def require(condition, message):
 def inspect(archive):
     manifest = json.loads((ROOT / "package.json").read_text())
     catalog = json.loads((ROOT / "src/generated/catalog.json").read_text())
-    require(manifest["private"] is True, "Candidate must remain private")
+    require("private" not in manifest, "Publishable package must not be private")
+    require(manifest["name"] == "doodlez-bits", "Unexpected package name")
+    require(manifest["version"] == "1.0.0", "Unexpected release version")
     require(manifest["license"] == "MIT", "Expected MIT license metadata")
+    require(manifest["author"] == "Vedant Kulkarni", "Unexpected package author")
+    require(manifest["homepage"] == "https://doodlez-bits.vercel.app", "Unexpected package homepage")
+    require(manifest["repository"] == {
+        "type": "git",
+        "url": "git+https://github.com/VedantKulkarni05/Doodlez-Bits.git",
+        "directory": "packages/react",
+    }, "Unexpected package repository metadata")
     require(manifest["type"] == "module", "Expected ESM package")
+    require(manifest["exports"] == {
+        ".": {"types": "./dist/index.d.ts", "import": "./dist/index.js"},
+        "./interactions": {"types": "./dist/interactions/index.d.ts", "import": "./dist/interactions/index.js"},
+        "./interactions.css": "./dist/interactions/interactions.css",
+    }, "Unexpected public export map")
+    require(manifest["peerDependencies"] == {"react": "^18.3.1 || ^19.3.1"},
+            "Unexpected React peer dependency range")
+    require(manifest["files"] == ["dist", "README.md", "LICENSE", "CHANGELOG.md"],
+            "Unexpected published-file allowlist")
+    workspace_manifest = json.loads((ROOT.parents[1] / "package.json").read_text())
+    website_manifest = json.loads((ROOT.parents[1] / "apps/web/package.json").read_text())
+    require(workspace_manifest.get("private") is True, "Workspace root must remain private")
+    require(website_manifest.get("private") is True, "Website package must remain private")
     require(not manifest.get("dependencies") and not manifest.get("bundledDependencies")
             and not manifest.get("bundleDependencies") and not manifest.get("optionalDependencies"),
             "Unexpected runtime or bundled dependencies")
@@ -45,7 +67,7 @@ def inspect(archive):
             with bundle.extractfile(member) as file:
                 require(file.read() == source, f"Archive content differs: {member.name}")
     require(seen == expected, f"Missing archive entries: {sorted(expected - seen)}")
-    print(f"Packed private candidate {manifest['version']}: {archive.stat().st_size:,} bytes, {len(seen)} files; archive allowlist and exact contents passed.")
+    print(f"Packed {manifest['name']}@{manifest['version']}: {archive.stat().st_size:,} bytes, {len(seen)} files; public metadata, archive allowlist and exact contents passed.")
     print(f"SHA-256: {hashlib.sha256(archive.read_bytes()).hexdigest()}")
 
 

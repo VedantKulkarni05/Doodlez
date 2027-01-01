@@ -14,7 +14,7 @@ Original, customizable SVG stickers for developers, designers and creators. Add 
 
 **52 illustrations · 6 collections · 284 generated SVG presets**
 
-> **Release preparation.** The private 1.0.0 React package and SVG generation engine are implemented. The website, explorer, customizer and developer documentation are implemented locally; the public npm package and website are not available yet. MIT is the selected license for rights held by Doodlez Bits; public release checks remain pending.
+> **Release status.** The `doodlez-bits@1.0.0` npm package is prepared but has not yet been published. The website is at [doodlez-bits.vercel.app](https://doodlez-bits.vercel.app) and currently requires Vercel Authentication.
 
 ## What Doodlez Bits offers
 
@@ -23,7 +23,7 @@ Original, customizable SVG stickers for developers, designers and creators. Add 
 - **Lightweight SVGs** — scalable, crisp artwork designed for modern web projects.
 - **Flexible styling** — adjustable size, rotation, theme and supported accent colors, with plain and sticker variants where available.
 - **Optional motion** — subtle hover effects through a separate CSS-based integration.
-- **Sticker explorer (local preview)** — browse, search and customize illustrations, copy JSX, and download transparent SVG and PNG files.
+- **Sticker explorer** — browse, search and customize illustrations, copy JSX, and download transparent SVG and PNG files.
 
 ## Collections
 
@@ -38,11 +38,11 @@ Original, customizable SVG stickers for developers, designers and creators. Add 
 
 ## Developer experience
 
-The following examples work with the private release candidate. The API may change before the first release.
+The examples below target `doodlez-bits@1.0.0`. The install command will work after the first npm publication.
 
 ### Installation
 
-The intended installation command, once the package is published under its proposed name, is:
+Install v1.0.0 from npm:
 
 ```bash
 npm install doodlez-bits
@@ -96,9 +96,9 @@ The optional motion interface is designed for decorative children only, keeps st
 - [x] Local landing page, sticker explorer, customizer and developer documentation
 - [x] Website visual polish and browser QA
 - [x] Private React 18/19, Next.js and Vite compatibility verification
-- [x] Artwork provenance, license notices and private release candidate
-- [x] Private release candidate security, accessibility and compatibility verification
-- [ ] Public release clearance, remote CI and final archive verification
+- [x] Artwork provenance, license notices and v1.0.0 release preparation
+- [x] Release-candidate security, accessibility and compatibility verification
+- [x] Remote CI and final npm archive verification
 - [ ] First npm release
 
 ## Local development
@@ -122,7 +122,7 @@ The website lives in `apps/web` and consumes the local `doodlez-bits` workspace 
 
 The homepage showcases six featured stickers. The full explorer at `/stickers/` includes all 52 production stickers, name/tag/use-case search, collection filters, shareable filter URLs and individual sticker customizers with supported variant/color controls, size, rotation, React/SVG copy, SVG downloads and transparent 2× PNG downloads. When canonical SVGs change, regenerate and build the package, then run `python -B scripts/build_web_featured.py`, `python -B scripts/build_web_catalog.py` and `node scripts/build_web_customizer.mjs`. Website checks reject stale derived metadata, templates and SVGs; the production web build also audits exported sticker routes, exact preview assets, all documentation pages, local links/resources, metadata and the not-found page.
 
-The developer documentation lives at `/docs/` in the local website. It includes installation and compatibility, React and Next.js usage, all shared props, optional interactions, accessibility, SVG/PNG downloads and the current licensing status. Its displayed React examples are typechecked against the built package; npm installation commands remain a preview until release.
+The developer documentation lives at `/docs/` on the website. It includes installation and compatibility, React and Next.js usage, all shared props, optional interactions, accessibility, SVG/PNG downloads and the current licensing status. Its displayed React examples are typechecked against the built package.
 
 The check validates generated file freshness, SVG-engine regression tests, strict TypeScript, React server rendering and the local package contents. Canonical artwork is under `assets/`; generated TSX, catalog and SVG presets are derived under `packages/react/src/generated/`. Do not edit those derived files manually. No npm publication is performed.
 
@@ -176,7 +176,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the proposed contribution workflow.
 
 ## License
 
-Doodlez Bits uses the [MIT License](LICENSE) for its code and artwork to the extent that we hold rights to license them. This does not grant trademark rights or override third-party licenses. The owner has reviewed the provenance of all 52 current illustrations (21 Doodlez-originated and 31 Claude-assisted) and authorized MIT licensing to the extent of rights held. This is not independent legal certification. The package remains private and unpublished until final release checks pass. See the [package changelog](packages/react/CHANGELOG.md).
+Doodlez Bits uses the [MIT License](LICENSE) for its code and artwork to the extent that we hold rights to license them. This does not grant trademark rights or override third-party licenses. The owner has reviewed the provenance of all 52 current illustrations (21 Doodlez-originated and 31 Claude-assisted) and authorized MIT licensing to the extent of rights held. This is not independent legal certification. The `doodlez-bits@1.0.0` package is prepared but not yet published. See the [package changelog](packages/react/CHANGELOG.md).
 
 ### Typography
 

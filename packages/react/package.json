@@ -1,14 +1,15 @@
 {
   "name": "doodlez-bits",
   "version": "1.0.0",
-  "private": true,
   "description": "Customizable SVG stickers for React and TypeScript.",
+  "author": "Vedant Kulkarni",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/VedantKulkarni05/Doodlez-Bits.git",
     "directory": "packages/react"
   },
+  "homepage": "https://doodlez-bits.vercel.app",
   "bugs": {
     "url": "https://github.com/VedantKulkarni05/Doodlez-Bits/issues"
   },

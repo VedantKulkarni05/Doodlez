@@ -63,9 +63,13 @@ test("all nine advertised React and Next examples and the documented prop keys t
   assert.equal(documented.length, 16);
 });
 
-test("installation commands use the actual private package identifier and optional CSS entry", () => {
+test("installation commands use the public package identifier and optional CSS entry", () => {
   const manifest = JSON.parse(readFileSync(path.join(here, "../../../packages/react/package.json"), "utf8"));
-  assert.equal(manifest.private, true, "Update release copy when the package becomes public");
+  const workspaceManifest = JSON.parse(readFileSync(path.join(here, "../../../package.json"), "utf8"));
+  const webManifest = JSON.parse(readFileSync(path.join(here, "../package.json"), "utf8"));
+  assert.equal(manifest.private, undefined, "The publishable React package must not be private");
+  assert.equal(workspaceManifest.private, true, "The workspace root must remain private");
+  assert.equal(webManifest.private, true, "The website package must remain private");
   assert.deepEqual(INSTALL_COMMANDS.map(({ command }) => command), [
     `npm install ${manifest.name}`, `pnpm add ${manifest.name}`, `yarn add ${manifest.name}`,
   ]);
