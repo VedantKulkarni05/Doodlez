@@ -15,7 +15,7 @@ export function Hero() {
           <div id="install" className="hero-install" tabIndex={-1}>
             <div className="hero-actions">
               <Link href="/stickers/" className="button button--primary hero-browse">Browse stickers</Link>
-              <CopyCommand command="npm install doodlez" />
+              <CopyCommand command="npm install doodlez-bits" />
             </div>
             <p id="hero-availability" className="hero-availability">
               Preview · npm release coming soon.

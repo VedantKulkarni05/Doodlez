@@ -50,6 +50,14 @@ def generate_files(root: Path) -> dict[str,bytes]:
     return files
 
 
+def check_release_licenses(files: dict[str,bytes]) -> None:
+    """Require explicit owner approval for every canonical asset before release."""
+    pending = [asset["slug"] for asset in json.loads(files["catalog.json"])
+               if asset["licenseStatus"] != "mit-owner-approved"]
+    if pending:
+        raise ValueError("Asset license approval pending: " + ", ".join(pending))
+
+
 def snapshot(path: Path) -> dict[str,bytes]:
     if path.is_symlink(): raise ValueError("Generated directory must not be a symbolic link")
     if not path.exists(): return {}
@@ -91,10 +99,13 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check",action="store_true",help="fail if outputs would change")
     parser.add_argument("--validate",action="store_true",help="validate sources and budgets only")
+    parser.add_argument("--release-check", action="store_true", help="require owner license approvals and current outputs (does not publish)")
     args=parser.parse_args()
     try:
         files=generate_files(ASSETS)
-        if args.check:
+        if args.release_check:
+            check_release_licenses(files)
+        if args.check or args.release_check:
             existing=snapshot(OUTPUT)
             if existing!=files:
                 changed=sorted(p for p in existing.keys()|files.keys() if existing.get(p)!=files.get(p))

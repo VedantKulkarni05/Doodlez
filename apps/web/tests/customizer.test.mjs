@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import * as components from "doodlez";
+import * as components from "doodlez-bits";
 import { customSvg, customJsx, initialSettings, normalizeSettings, MAX_SIZE, weakInkContrast } from "../src/lib/customizer.ts";
 
 const json = (path) => JSON.parse(readFileSync(new globalThis.URL(path, import.meta.url), "utf8"));
@@ -76,7 +76,7 @@ test("JSX uses supported public props and excludes unsupported color overrides",
     const template = templates[item.slug];
     const settings = { ...initialSettings(item, "dark"), size: 150, rotation: -30, ink: "#123456", accent: "#ABCDEF" };
     const code = customJsx(item, template, settings);
-    assert.ok(code.includes(`import { ${item.component} } from "doodlez";`));
+    assert.ok(code.includes(`import { ${item.component} } from "doodlez-bits";`));
     assert.ok(code.includes('size={150}') && code.includes('rotate={-30}') && code.includes('theme="dark"'));
     assert.equal(code.includes('ink="#123456"'), template.hasInk);
     assert.equal(code.includes('accent="#ABCDEF"'), !!template.accentDefault);

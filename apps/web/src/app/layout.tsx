@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { SITE_TITLE, SITE_DESCRIPTION } from "@/lib/site-seo";
 import { themeBootstrap } from "@/lib/theme";
 import "./globals.css";
 import "./motion.css";
@@ -29,8 +30,9 @@ const mono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Doodlez — SVG stickers for developers and designers",
-  description: "Original customizable SVG stickers for developers, designers and creators.",
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

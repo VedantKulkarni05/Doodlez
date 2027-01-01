@@ -190,7 +190,7 @@ importers:
 
   apps/web:
     dependencies:
-      doodlez:
+      doodlez-bits:
         specifier: workspace:*
         version: link:../../packages/react
       next:

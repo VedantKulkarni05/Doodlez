@@ -18,7 +18,7 @@
     160,
     256
   ],
-  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Authored body, fins, exhaust, flame and motion-mark contours.",
     "Window accent only; preserve red nose, paper body and fixed outline.",
@@ -42,6 +42,6 @@
     "onboarding"
   ],
   "description": "A small rocket taking off",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

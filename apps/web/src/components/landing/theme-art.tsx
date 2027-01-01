@@ -1,5 +1,5 @@
 import type { ComponentType } from "react";
-import type { StickerProps } from "doodlez";
+import type { StickerProps } from "doodlez-bits";
 
 /** Static artwork respects the page theme without hydrating a React component. */
 export function ThemeArt({ art: Art, size, variant = "plain", className = "" }: {

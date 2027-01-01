@@ -19,7 +19,7 @@
     160,
     256
   ],
-  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "New original debugging mascot; broad shell accent, two dot eyes only per owner feedback.",
     "Authored contour follows legs, antennae and shell."
@@ -44,6 +44,6 @@
     "bug reports"
   ],
   "description": "A beetle with two dot eyes, antennae and a split wing shell",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

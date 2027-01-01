@@ -1,6 +1,6 @@
 "use client";
 import {useState,useEffect} from "react";
-import {Coffee} from "doodlez";
+import {Coffee} from "doodlez-bits";
 export default function ClientFixture() {
   const [large,setLarge]=useState(false);
   const [hydrated,setHydrated]=useState(false);

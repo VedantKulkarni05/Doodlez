@@ -6,7 +6,7 @@ export function NavigationLinks() {
       <Link className="nav-link" href="/stickers/">Stickers</Link>
       <Link className="nav-link" href="/docs/">Docs</Link>
       <Link className="nav-link" href="/docs/installation/" aria-label="npm installation preview">npm</Link>
-      <a className="nav-link" href="https://github.com/VedantKulkarni05/Doodlez">GitHub</a>
+      <a className="nav-link" href="https://github.com/VedantKulkarni05/Doodlez-Bits">GitHub</a>
     </>
   );
 }

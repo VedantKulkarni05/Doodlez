@@ -4,7 +4,7 @@ import shutil
 import tempfile
 import unittest
 from scripts.svg_engine.assets import discover
-from scripts.svg_engine.generate import ASSETS, OUTPUT, generate_files, replace_generated, snapshot
+from scripts.svg_engine.generate import ASSETS, OUTPUT, check_release_licenses, generate_files, replace_generated, snapshot
 from scripts.svg_engine.svg import inspect_svg, dark_edge_tree, DARK_EDGE
 
 
@@ -30,6 +30,27 @@ class EngineTests(unittest.TestCase):
             for path in a["exports"].values(): self.assertIn(path,files)
             self.assertIn(a["component"]+".tsx",files)
         self.assertNotIn(b"catalog",files["index.ts"])
+
+    def test_release_license_gate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)/"assets"
+            shutil.copytree(ASSETS, root)
+            for path in root.rglob("metadata.json"):
+                approved = json.loads(path.read_text()) | {"license_status":"mit-owner-approved"}
+                path.write_text(json.dumps(approved))
+            files = generate_files(root)
+            check_release_licenses(files)
+            metadata = root/"objects/coffee/metadata.json"
+            original = json.loads(metadata.read_text())
+            metadata.write_text(json.dumps(original | {"license_status":"pending-review"}))
+            pending = generate_files(root)
+            self.assertEqual({path for path in files if files[path] != pending[path]}, {"catalog.json"})
+            with self.assertRaisesRegex(ValueError, "Asset license approval pending: coffee"):
+                check_release_licenses(pending)
+            for invalid in ("approved", "unknown", None, []):
+                metadata.write_text(json.dumps(original | {"license_status":invalid}))
+                with self.assertRaisesRegex(ValueError, "Invalid license state"):
+                    generate_files(root)
 
     def test_strict_paths_bounds_and_transforms(self):
         for d in ("M 1","M 0 0 L","M 0 0 A 10 10 0 3 4 30 30","M 5000 5000 L 6000 6000",

@@ -73,7 +73,7 @@ export function StickerCustomizer({ item, template }: { item: CatalogSticker; te
     try {
       const blob = format === "svg" ? new Blob([output.svg], { type: "image/svg+xml;charset=utf-8" }) :
         await rasterizeSvg(output.svg, output.pngWidth, output.pngHeight, output.width * PNG_SCALE, output.height * PNG_SCALE);
-      downloadBlob(blob, `doodlez-${item.slug}${format === "png" ? "-2x" : ""}.${format}`);
+      downloadBlob(blob, `doodlez-bits-${item.slug}${format === "png" ? "-2x" : ""}.${format}`);
       setStatus(`${format.toUpperCase()} download started.`);
     } catch {
       setStatus(`Could not download ${format.toUpperCase()}. Try again or copy the SVG instead.`);
@@ -140,7 +140,7 @@ export function StickerCustomizer({ item, template }: { item: CatalogSticker; te
         </div>
         <p className="caption">Transparent exports · PNG {output.pngWidth} × {output.pngHeight} px. Rotation expands the canvas.</p>
         <p role="status" className="customizer-status">{status}</p>
-        <p className="caption">Preview · npm release and licensing pending.</p>
+        <p className="caption">Preview · npm release pending.</p>
       </div>
       <pre className="customizer-code"><code>{jsx}</code></pre>
     </section>

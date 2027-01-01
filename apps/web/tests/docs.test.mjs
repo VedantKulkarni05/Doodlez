@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import ts from "typescript";
@@ -22,11 +22,28 @@ test("documentation has seven static topic routes plus the index and unique acce
   assert.equal(findDoc("does-not-exist"), undefined);
 });
 
+test("documentation complementary landmarks have distinct accessible names", () => {
+  const filename = path.join(here, "../src/components/docs/documentation-page.tsx");
+  const source = ts.createSourceFile(filename, readFileSync(filename, "utf8"), ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+  const names = [];
+  const visit = (node) => {
+    if (ts.isJsxOpeningElement(node) && node.tagName.getText(source) === "aside") {
+      const label = node.attributes.properties.find((prop) => ts.isJsxAttribute(prop) && prop.name.getText(source) === "aria-label");
+      assert.ok(label && label.initializer && ts.isStringLiteral(label.initializer), "Complementary landmark must have a name");
+      names.push(label.initializer.text.trim());
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(source);
+  assert.deepEqual(names, ["Documentation sidebar", "Page contents sidebar"]);
+  assert.equal(new Set(names).size, names.length);
+});
+
 test("all nine advertised React and Next examples and the documented prop keys typecheck against the real built package", () => {
   const files = new Map(Object.entries(DOC_EXAMPLES).map(([name, text]) => [path.join(here, `docs-example-${name}.tsx`), text]));
   const documented = DOC_PROPS.flatMap(([name]) => name.split(" / "));
   assert.equal(new Set(documented).size, documented.length);
-  files.set(path.join(here, "docs-prop-coverage.ts"), `import type { StickerProps } from "doodlez";
+  files.set(path.join(here, "docs-prop-coverage.ts"), `import type { StickerProps } from "doodlez-bits";
     const props: Record<keyof StickerProps, true> = ${JSON.stringify(Object.fromEntries(documented.map((name) => [name, true])))};
     export { props };`);
   const options = {
@@ -54,4 +71,29 @@ test("installation commands use the actual private package identifier and option
   ]);
   assert.ok(manifest.exports["./interactions"]);
   assert.ok(existsSync(path.join(here, "../../../packages/react", manifest.exports["./interactions.css"])));
+});
+
+
+test("website font credits are documented in the README and complete notices remain distributable", () => {
+  const readme = readFileSync(path.join(here, "../../../README.md"), "utf8");
+  const content = readFileSync(path.join(here, "../src/components/docs/docs-content.tsx"), "utf8");
+  assert.deepEqual(findDoc("license").sections.map(({ id }) => id), ["status", "contributing"]);
+  for (const name of ["BricolageGrotesque-OFL.txt", "Inter-OFL.txt", "JetBrainsMono-OFL.txt"]) {
+    assert.ok(readme.includes(`apps/web/public/licenses/${name}`));
+    assert.ok(!content.includes(`/licenses/${name}`));
+    const notice = readFileSync(path.join(here, "../public/licenses", name), "utf8");
+    assert.match(notice, /Copyright/i);
+    assert.match(notice, /SIL OPEN FONT LICENSE/i);
+  }
+  assert.deepEqual(readFileSync(path.join(here, "../public/licenses/Doodlez-Bits-MIT.txt")), readFileSync(path.join(here, "../../../LICENSE")));
+  assert.ok(content.includes('/licenses/Doodlez-Bits-MIT.txt'));
+  const notices = readFileSync(path.join(here, "../public/licenses/Third-party-notices.txt"), "utf8");
+  const nextPackageDir = realpathSync(path.join(here, "../node_modules/next"));
+  const swcLicense = readFileSync(path.join(nextPackageDir, "../@swc/helpers/LICENSE"), "utf8").trim();
+  assert.ok(notices.includes(swcLicense), "Missing complete SWC helpers notice");
+  assert.match(notices, /core-js 3\.38\.1 \(Next\.js legacy browser polyfill\)/);
+  assert.match(notices, /Copyright \(c\) 2014-2024 Denis Pushkarev/);
+  for (const source of ["next/license.md", "react/LICENSE", "react-dom/LICENSE", "next/dist/compiled/react/LICENSE", "next/dist/compiled/react-dom/LICENSE", "next/dist/compiled/react-server-dom-turbopack/LICENSE", "next/dist/compiled/scheduler/LICENSE", "next/dist/compiled/process/LICENSE", "tailwindcss/LICENSE"]) {
+    assert.ok(notices.includes(readFileSync(path.join(here, "../node_modules", source), "utf8").trim()), `Missing complete notice: ${source}`);
+  }
 });

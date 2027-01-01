@@ -1,0 +1,54 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      consumer_matrix:
+        description: Run fresh React, Next, Chromium and Vite consumer checks
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: '22.23.2'
+          package-manager-cache: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+      - name: Install pinned workspace tools
+        run: |
+          npm install --global pnpm@12.29.0 --ignore-scripts
+          pnpm install --frozen-lockfile
+      - name: Validate package and release records
+        run: |
+          pnpm run validate
+          python -B -m scripts.svg_engine.generate --release-check
+          pnpm run check
+      - name: Validate website
+        run: |
+          pnpm run web:check
+          pnpm run web:build
+      - name: Dependency and generated-file checks
+        run: |
+          pnpm peers check
+          pnpm audit
+          git diff --exit-code
+      - name: Optional fresh consumer matrix
+        if: github.event_name == 'workflow_dispatch' && inputs.consumer_matrix
+        run: bash examples/compatibility/run.sh --browser --vite

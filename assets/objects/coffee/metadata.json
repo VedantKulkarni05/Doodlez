@@ -19,7 +19,7 @@
     160,
     256
   ],
-  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Authored cup body, open handle, detached steam and underline backing; uniform inset.",
     "Steam ink adapts in dark plain; cup and handle share the accent role.",
@@ -43,6 +43,6 @@
     "productivity"
   ],
   "description": "A smiling coffee mug",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

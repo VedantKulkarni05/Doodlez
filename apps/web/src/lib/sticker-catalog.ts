@@ -64,7 +64,7 @@ export function presetFile(item: FeaturedSticker, variant: Variant, theme: Resol
 }
 
 export function jsxSnippet(item: FeaturedSticker, variant: Variant, theme: ResolvedTheme): string {
-  return `import { ${item.component} } from "doodlez";\n\n<${item.component} size={120} variant="${getVariant(item, variant)}" theme="${theme}" />`;
+  return `import { ${item.component} } from "doodlez-bits";\n\n<${item.component} size={120} variant="${getVariant(item, variant)}" theme="${theme}" />`;
 }
 
 

@@ -9,7 +9,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Container className="header-inner">
-        <Link href="/" className="brand-link" aria-label="Doodlez home">
+        <Link href="/" className="brand-link" aria-label="Doodlez Bits home">
           <Image className="light-only" src="/brand/signature-ink.svg" width={140} height={45} alt="" unoptimized />
           <Image className="dark-only" src="/brand/signature-paper.svg" width={140} height={45} alt="" unoptimized />
         </Link>

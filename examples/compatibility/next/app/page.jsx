@@ -1,9 +1,9 @@
-import {Coffee, CodingStickman, CurvedArrow, PocketGhost} from "doodlez";
-import {InteractiveSticker} from "doodlez/interactions";
+import {Coffee, CodingStickman, CurvedArrow, PocketGhost} from "doodlez-bits";
+import {InteractiveSticker} from "doodlez-bits/interactions";
 import ClientFixture from "./client";
 export default function Page() {
   return <main>
-    <h1>Doodlez compatibility fixture</h1>
+    <h1>Doodlez Bits compatibility fixture</h1>
     <section data-testid="server" style={{display:"flex",flexWrap:"wrap",gap:12}}>
       <Coffee size={96} aria-label="Server coffee"/>
       <CodingStickman size={96}/>

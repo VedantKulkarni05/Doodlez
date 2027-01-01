@@ -19,7 +19,7 @@
     160,
     256
   ],
-  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Existing authored contour plus margin inset; exposed limbs change ink in plain dark.",
     "Cloud body accent only.",
@@ -43,6 +43,6 @@
     "playful illustrations"
   ],
   "description": "A cheerful cloud mascot with small limbs",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

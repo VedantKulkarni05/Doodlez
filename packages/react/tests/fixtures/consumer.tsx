@@ -1,5 +1,5 @@
-import { Coffee, CodingStickman, CurvedArrow, PocketGhost, type StickerProps } from "doodlez";
-import { InteractiveSticker } from "doodlez/interactions";
+import { Coffee, CodingStickman, CurvedArrow, PocketGhost, type StickerProps } from "doodlez-bits";
+import { InteractiveSticker } from "doodlez-bits/interactions";
 const props: StickerProps = {size:"100%", theme:"dark", variant:"plain", "aria-label":"Coffee"};
 export const example = <InteractiveSticker effect="pop"><Coffee {...props}/><CodingStickman/><CurvedArrow/><PocketGhost/></InteractiveSticker>;
 // @ts-expect-error viewBox is deliberately controlled by the asset

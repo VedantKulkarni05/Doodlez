@@ -27,7 +27,7 @@ try {
   await page.getByRole("heading", { name: "Getting started", exact: true }).waitFor();
   const pm = page.getByRole("group", { name: "Package manager" });
   assert.equal(await pm.getByRole("button", { name: "npm", exact: true }).getAttribute("aria-pressed"), "true");
-  for (const [manager, command] of [["pnpm", "pnpm add doodlez"], ["yarn", "yarn add doodlez"], ["npm", "npm install doodlez"]]) {
+  for (const [manager, command] of [["pnpm", "pnpm add doodlez-bits"], ["yarn", "yarn add doodlez-bits"], ["npm", "npm install doodlez-bits"]]) {
     await pm.getByRole("button", { name: manager, exact: true }).click();
     assert.equal(await pm.getByRole("button", { name: manager, exact: true }).getAttribute("aria-pressed"), "true");
     assert.equal(await page.locator(".docs-install-panel pre").innerText(), command);
@@ -47,6 +47,8 @@ try {
     }
     for (const width of [1440, 1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });
+      assert.equal(await page.getByRole("complementary", { name: "Documentation sidebar", exact: true }).count(), width > 760 ? 1 : 0);
+      assert.equal(await page.getByRole("complementary", { name: "Page contents sidebar", exact: true }).count(), width > 1080 ? 1 : 0);
       assert.ok(await page.evaluate(() => globalThis.document.documentElement.scrollWidth <= globalThis.innerWidth + 1), `Overflow: ${name} at ${width}px`);
     }
     await page.setViewportSize({ width: 1440, height: 900 });
@@ -66,7 +68,7 @@ try {
   await page.evaluate(() => Object.defineProperty(globalThis.navigator, "clipboard", { configurable: true, value: { writeText: () => Promise.reject(new Error("denied")) } }));
   await page.getByRole("button", { name: "Copy npm install command", exact: true }).click();
   await page.getByText("Clipboard unavailable. Select and copy the code manually.").waitFor();
-  assert.equal(await page.locator(".docs-install-panel pre").innerText(), "npm install doodlez");
+  assert.equal(await page.locator(".docs-install-panel pre").innerText(), "npm install doodlez-bits");
   assert.deepEqual(errors, []);
   globalThis.console.log("PASS documentation topics, links, clipboard commands/fallback, responsive layout, motion preview and mobile disclosure");
 } finally {

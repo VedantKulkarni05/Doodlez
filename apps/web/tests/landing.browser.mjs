@@ -23,7 +23,7 @@ try {
   await page.goto(url, { waitUntil: "networkidle" });
   await page.getByRole("heading", { name: "Explore the stickers" }).waitFor();
   await page.getByRole("heading", { name: "Made for the things you build" }).waitFor();
-  await page.getByRole("heading", { name: "Add Doodlez to your project" }).waitFor();
+  await page.getByRole("heading", { name: "Add Doodlez Bits to your project" }).waitFor();
   assert.equal(await page.locator(".featured-card").count(), 6);
   await page.getByRole("button", { name: "Stickmen", exact: true }).click();
   assert.equal(await page.locator(".featured-card").count(), 1);

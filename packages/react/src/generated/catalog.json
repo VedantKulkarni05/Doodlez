@@ -47,7 +47,7 @@
       "accent-dark": "svg/astronaut-accent-dark.svg",
       "accent-sticker": "svg/astronaut-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "beta-badge",
@@ -97,7 +97,7 @@
       "accent-dark": "svg/beta-badge-accent-dark.svg",
       "accent-sticker": "svg/beta-badge-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "burst",
@@ -147,7 +147,7 @@
       "accent-dark": "svg/burst-accent-dark.svg",
       "accent-sticker": "svg/burst-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "celebrating",
@@ -189,7 +189,7 @@
       "plain-light": "svg/celebrating-plain-light.svg",
       "plain-dark": "svg/celebrating-plain-dark.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "cherry-blossom",
@@ -238,7 +238,7 @@
       "accent-dark": "svg/cherry-blossom-accent-dark.svg",
       "accent-sticker": "svg/cherry-blossom-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "cloud",
@@ -285,7 +285,7 @@
       "accent-dark": "svg/cloud-accent-dark.svg",
       "accent-sticker": "svg/cloud-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "code-brackets",
@@ -336,7 +336,7 @@
       "accent-dark": "svg/code-brackets-accent-dark.svg",
       "accent-sticker": "svg/code-brackets-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "coding",
@@ -377,7 +377,7 @@
       "plain-light": "svg/coding-plain-light.svg",
       "plain-dark": "svg/coding-plain-dark.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "coffee",
@@ -424,7 +424,7 @@
       "accent-dark": "svg/coffee-accent-dark.svg",
       "accent-sticker": "svg/coffee-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "color-palette",
@@ -475,7 +475,7 @@
       "accent-dark": "svg/color-palette-accent-dark.svg",
       "accent-sticker": "svg/color-palette-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "crescent-moon",
@@ -525,7 +525,7 @@
       "accent-dark": "svg/crescent-moon-accent-dark.svg",
       "accent-sticker": "svg/crescent-moon-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "curved-arrow",
@@ -566,7 +566,7 @@
       "plain-light": "svg/curved-arrow-plain-light.svg",
       "plain-dark": "svg/curved-arrow-plain-dark.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "daisy",
@@ -616,7 +616,7 @@
       "accent-dark": "svg/daisy-accent-dark.svg",
       "accent-sticker": "svg/daisy-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "debugging-bug",
@@ -665,7 +665,7 @@
       "accent-dark": "svg/debugging-bug-accent-dark.svg",
       "accent-sticker": "svg/debugging-bug-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "earth",
@@ -715,7 +715,7 @@
       "accent-dark": "svg/earth-accent-dark.svg",
       "accent-sticker": "svg/earth-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "explaining",
@@ -757,7 +757,7 @@
       "plain-light": "svg/explaining-plain-light.svg",
       "plain-dark": "svg/explaining-plain-dark.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "fantasy-planet",
@@ -807,7 +807,7 @@
       "accent-dark": "svg/fantasy-planet-accent-dark.svg",
       "accent-sticker": "svg/fantasy-planet-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "finish-flag",
@@ -853,7 +853,7 @@
       "plain-dark": "svg/finish-flag-plain-dark.svg",
       "sticker": "svg/finish-flag-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "git-branch",
@@ -901,7 +901,7 @@
       "accent-dark": "svg/git-branch-accent-dark.svg",
       "accent-sticker": "svg/git-branch-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "hand-drawn-circle",
@@ -950,7 +950,7 @@
       "accent-dark": "svg/hand-drawn-circle-accent-dark.svg",
       "accent-sticker": "svg/hand-drawn-circle-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "headphones",
@@ -997,7 +997,7 @@
       "accent-dark": "svg/headphones-accent-dark.svg",
       "accent-sticker": "svg/headphones-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "jupiter",
@@ -1046,7 +1046,7 @@
       "accent-dark": "svg/jupiter-accent-dark.svg",
       "accent-sticker": "svg/jupiter-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "keyboard",
@@ -1095,7 +1095,7 @@
       "accent-dark": "svg/keyboard-accent-dark.svg",
       "accent-sticker": "svg/keyboard-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "lavender",
@@ -1145,7 +1145,7 @@
       "accent-dark": "svg/lavender-accent-dark.svg",
       "accent-sticker": "svg/lavender-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "lotus",
@@ -1194,7 +1194,7 @@
       "accent-dark": "svg/lotus-accent-dark.svg",
       "accent-sticker": "svg/lotus-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "mars",
@@ -1244,7 +1244,7 @@
       "accent-dark": "svg/mars-accent-dark.svg",
       "accent-sticker": "svg/mars-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "meteor",
@@ -1295,7 +1295,7 @@
       "accent-dark": "svg/meteor-accent-dark.svg",
       "accent-sticker": "svg/meteor-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "monitor",
@@ -1345,7 +1345,7 @@
       "accent-dark": "svg/monitor-accent-dark.svg",
       "accent-sticker": "svg/monitor-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "new-badge",
@@ -1394,7 +1394,7 @@
       "accent-dark": "svg/new-badge-accent-dark.svg",
       "accent-sticker": "svg/new-badge-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "open-to-work-badge",
@@ -1443,7 +1443,7 @@
       "accent-dark": "svg/open-to-work-badge-accent-dark.svg",
       "accent-sticker": "svg/open-to-work-badge-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "plant",
@@ -1490,7 +1490,7 @@
       "accent-dark": "svg/plant-accent-dark.svg",
       "accent-sticker": "svg/plant-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "pluto",
@@ -1539,7 +1539,7 @@
       "accent-dark": "svg/pluto-accent-dark.svg",
       "accent-sticker": "svg/pluto-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "pocket-ghost",
@@ -1586,7 +1586,7 @@
       "accent-dark": "svg/pocket-ghost-accent-dark.svg",
       "accent-sticker": "svg/pocket-ghost-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "red-flag",
@@ -1630,7 +1630,7 @@
       "plain-dark": "svg/red-flag-plain-dark.svg",
       "sticker": "svg/red-flag-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "retro-flower",
@@ -1680,7 +1680,7 @@
       "accent-dark": "svg/retro-flower-accent-dark.svg",
       "accent-sticker": "svg/retro-flower-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "rocket",
@@ -1726,7 +1726,7 @@
       "accent-dark": "svg/rocket-accent-dark.svg",
       "accent-sticker": "svg/rocket-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "rose",
@@ -1776,7 +1776,7 @@
       "accent-dark": "svg/rose-accent-dark.svg",
       "accent-sticker": "svg/rose-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "satellite",
@@ -1827,7 +1827,7 @@
       "accent-dark": "svg/satellite-accent-dark.svg",
       "accent-sticker": "svg/satellite-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "saturn",
@@ -1876,7 +1876,7 @@
       "accent-dark": "svg/saturn-accent-dark.svg",
       "accent-sticker": "svg/saturn-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "shipped-badge",
@@ -1926,7 +1926,7 @@
       "accent-dark": "svg/shipped-badge-accent-dark.svg",
       "accent-sticker": "svg/shipped-badge-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "sparkles",
@@ -1975,7 +1975,7 @@
       "accent-dark": "svg/sparkles-accent-dark.svg",
       "accent-sticker": "svg/sparkles-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "speech-bubble",
@@ -2023,7 +2023,7 @@
       "accent-dark": "svg/speech-bubble-accent-dark.svg",
       "accent-sticker": "svg/speech-bubble-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "sun",
@@ -2073,7 +2073,7 @@
       "accent-dark": "svg/sun-accent-dark.svg",
       "accent-sticker": "svg/sun-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "sunflower",
@@ -2123,7 +2123,7 @@
       "accent-dark": "svg/sunflower-accent-dark.svg",
       "accent-sticker": "svg/sunflower-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "terminal",
@@ -2171,7 +2171,7 @@
       "accent-dark": "svg/terminal-accent-dark.svg",
       "accent-sticker": "svg/terminal-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "thinking",
@@ -2213,7 +2213,7 @@
       "plain-light": "svg/thinking-plain-light.svg",
       "plain-dark": "svg/thinking-plain-dark.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "tulip",
@@ -2263,7 +2263,7 @@
       "accent-dark": "svg/tulip-accent-dark.svg",
       "accent-sticker": "svg/tulip-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "ufo",
@@ -2313,7 +2313,7 @@
       "accent-dark": "svg/ufo-accent-dark.svg",
       "accent-sticker": "svg/ufo-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "underline",
@@ -2358,7 +2358,7 @@
       "accent-light": "svg/underline-accent-light.svg",
       "accent-dark": "svg/underline-accent-dark.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "vector-pen",
@@ -2405,7 +2405,7 @@
       "accent-dark": "svg/vector-pen-accent-dark.svg",
       "accent-sticker": "svg/vector-pen-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "waving",
@@ -2453,7 +2453,7 @@
       "accent-dark": "svg/waving-accent-dark.svg",
       "accent-sticker": "svg/waving-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   },
   {
     "slug": "wip-badge",
@@ -2501,6 +2501,6 @@
       "accent-dark": "svg/wip-badge-accent-dark.svg",
       "accent-sticker": "svg/wip-badge-accent-sticker.svg"
     },
-    "licenseStatus": "pending-review"
+    "licenseStatus": "mit-owner-approved"
   }
 ]
