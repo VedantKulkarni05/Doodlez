@@ -1,6 +1,6 @@
 # Contributing to Doodlez Bits
 
-Doodlez Bits is in private development. These are proposed standards for contributors. Public contributions will be enabled once artwork and quality standards are stable. Review the public project README and any available asset guidelines before beginning.
+Doodlez Bits uses original artwork and a consistent design language. Review the project README and asset guidelines before proposing changes.
 
 ## Asset workflow
 
@@ -35,8 +35,8 @@ A code or artwork change should explain its purpose, affected assets or API, vis
 
 ## Feedback
 
-When the repository becomes public, use issues for reproducible bugs, asset requests and feature suggestions. Include examples, expected behavior and relevant environment versions. For a proposed new feature, describe the real user problem, the intended scope and whether existing functionality already solves it.
+Use GitHub issues, when available, for reproducible bugs, asset requests and feature suggestions. Include examples, expected behavior and relevant environment versions. For a proposed new feature, describe the real user problem, the intended scope and whether existing functionality already solves it.
 
 ## License
 
-The selected project license is [MIT](LICENSE) for code and artwork that Doodlez Bits has permission to license. Before public contributions open, confirm that contributors have permission to submit their work under the project license and record any applicable third-party terms. New assets stay at `pending-review` until the owner records explicit authorization as `mit-owner-approved`. Before release, run `python -B -m scripts.svg_engine.generate --release-check`; it checks approval records and generated freshness, not legal rights independently. The `doodlez-bits@1.0.0` package is published on npm; public contributions remain closed.
+The project license is [MIT](LICENSE) for code and artwork that Doodlez Bits has permission to license. Contributors must have permission to submit their work under the project license and record any applicable third-party terms. New assets stay at `pending-review` until the owner records explicit authorization as `mit-owner-approved`. Before each package release, run `python -B -m scripts.svg_engine.generate --release-check`; it checks approval records and generated freshness, not legal rights independently. Discuss substantial changes with the maintainer before submitting them.

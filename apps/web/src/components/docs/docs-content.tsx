@@ -47,7 +47,7 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
           <p>These tests cover particular versions, not every version in the peer range. The static components require no animation library or stylesheet. Motion CSS is opt-in.</p>
         </Section>
         <Section id="local-development">
-          <p>For contributors with access to the private repository, run these commands from the repository root using the pinned pnpm version and tested Node.js 22.23.2.</p>
+          <p>For contributors, run these commands from the repository root using the pinned pnpm version and tested Node.js 22.23.2.</p>
           <CodeExample code={"pnpm install --frozen-lockfile\npnpm run build\npnpm run web:dev"} name="local setup commands" />
           <p>The web app uses <code>doodlez-bits</code> as a local workspace dependency. Follow the root README for package checks and artwork generation.</p>
           <Link className="docs-text-link" href="/docs/usage/">Use your first sticker</Link>
@@ -192,13 +192,8 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
           <a className="docs-text-link" href="/licenses/Doodlez-Bits-MIT.txt">Read the MIT license</a>
         </Section>
         <Section id="contributing">
-          <p>The repository is currently private. Contributors with authorized access can review the contribution guidelines. Public contributions are not open yet.</p>
-          <a className="docs-text-link" href="https://github.com/VedantKulkarni05/Doodlez-Bits/blob/main/CONTRIBUTING.md">Contribution guidelines (private repository)</a>
-        </Section>
-        <Section id="privacy">
-          <p>This website uses Vercel Web Analytics to understand visits and page usage. Vercel provides aggregate statistics about pages, referrers, approximate location, and device and browser information, without analytics cookies. Do not include personal or sensitive information in search queries or URLs.</p>
-          <p>Sticker customization, downloads and clipboard actions run locally in your browser. The website saves your theme preference locally.</p>
-          <a className="docs-text-link" href="https://vercel.com/docs/analytics/privacy-policy">How Vercel Web Analytics handles data</a>
+          <p>Review the contribution guidelines before proposing changes to the artwork, package or website.</p>
+          <a className="docs-text-link" href="https://github.com/VedantKulkarni05/Doodlez-Bits/blob/main/CONTRIBUTING.md">Contribution guidelines</a>
         </Section>
       </>;
   }

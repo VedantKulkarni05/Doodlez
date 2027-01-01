@@ -140,7 +140,7 @@ export function StickerCustomizer({ item, template }: { item: CatalogSticker; te
         </div>
         <p className="caption">Transparent exports · PNG {output.pngWidth} × {output.pngHeight} px. Rotation expands the canvas.</p>
         <p role="status" className="customizer-status">{status}</p>
-        <p className="caption">Preview · npm release pending.</p>
+        <p className="caption">Customization and export run in your browser.</p>
       </div>
       <pre className="customizer-code"><code>{jsx}</code></pre>
     </section>

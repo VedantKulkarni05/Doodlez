@@ -4,7 +4,7 @@
 
 52 customizable SVG illustrations across six collections, delivered as named React components with TypeScript declarations. Optional decorative motion is available separately.
 
-[Website](https://doodlez-bits.vercel.app) (currently access-protected) · [Source repository](https://github.com/VedantKulkarni05/Doodlez-Bits)
+[Website](https://doodlez-bits.vercel.app) · [Source repository](https://github.com/VedantKulkarni05/Doodlez-Bits)
 
 ## Installation
 

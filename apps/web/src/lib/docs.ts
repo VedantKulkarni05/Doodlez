@@ -23,9 +23,8 @@ export const DOC_TOPICS = [
   { slug: "svg-png", title: "SVG & PNG", description: "Use the same artwork in HTML, design tools, blogs and other frameworks.", sections: [
     { id: "export", title: "Export a sticker" }, { id: "formats", title: "Choose a format" }, { id: "html", title: "Use in HTML" }, { id: "dimensions", title: "Export dimensions" },
   ] },
-  { slug: "license", title: "License", description: "Understand the current release and licensing status.", sections: [
-    { id: "status", title: "Before the public release" }, { id: "contributing", title: "Contributing" },
-    { id: "privacy", title: "Privacy & analytics" },
+  { slug: "license", title: "License", description: "License and attribution details for the published package.", sections: [
+    { id: "status", title: "License status" }, { id: "contributing", title: "Contributing" },
   ] },
 ] as const;
 

@@ -33,7 +33,7 @@ const interactions = readFileSync(relative("../out/docs/interactions/index.html"
 const styles = [...interactions.matchAll(/<link\b[^>]*href="([^"]+\.css)"[^>]*>/g)].map(([, href]) => readFileSync(relative(`../out${href}`), "utf8"));
 assert.ok(styles.some((css) => css.includes(".doodlez-motion") && css.includes("prefers-reduced-motion")), "The live interaction example includes the package stylesheet");
 const home = readFileSync(relative("../out/index.html"), "utf8");
-assert.doesNotMatch(home, /package not yet published|after release/i);
+assert.doesNotMatch(home, /package not yet published|after release|npm release coming soon|release pending|Project in development/i);
 for (const slug of ["", "installation", "usage", "svg-png", "license"]) {
   assert.ok(hasLink(home, docsHref(slug)), `Homepage missing documentation link: ${slug}`);
 }
@@ -45,8 +45,12 @@ assert.match(quickstart, /<svg\b[^>]*width="120"/);
 const licensePage = readFileSync(relative("../out/docs/license/index.html"), "utf8");
 const readme = readFileSync(relative("../../../README.md"), "utf8");
 assert.match(licensePage, /MIT applies to Doodlez Bits code and artwork/);
-assert.ok(licensePage.includes("https://vercel.com/docs/analytics/privacy-policy"));
-assert.ok(home.includes('/docs/license/#privacy'), "Missing site-wide privacy disclosure link");
+assert.doesNotMatch(licensePage, /Privacy &amp; analytics|id="privacy"/);
+assert.doesNotMatch(home, /footer-privacy|Vercel Web Analytics reports|https:\/\/vercel\.com\/docs\/analytics\/privacy-policy/);
+assert.ok(readme.includes("https://vercel.com/docs/analytics/privacy-policy"), "Missing repository analytics disclosure");
+assert.doesNotMatch(home, /GitHub \(private\)|>Analytics privacy</);
+assert.doesNotMatch(licensePage, /private repository|repository is currently private|Public contributions are not open yet/i);
+assert.doesNotMatch(home, /href="\/docs\/license\/#privacy"/);
 assert.doesNotMatch(licensePage, /id="third-party"/);
 for (const name of ["BricolageGrotesque-OFL.txt", "Inter-OFL.txt", "JetBrainsMono-OFL.txt"]) {
   assert.ok(!licensePage.includes(`/licenses/${name}`), `Font notices should not appear in the website docs: ${name}`);

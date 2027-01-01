@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { watchBrowserErrors } from "./browser-errors.mjs";
 
 const env = globalThis.process.env;
 if (!env.PLAYWRIGHT_MODULE) throw new Error("Set PLAYWRIGHT_MODULE to Playwright's absolute index.mjs path.");
@@ -11,8 +12,7 @@ const browser = await chromium.launch({ headless: true });
 const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, colorScheme: "light", acceptDownloads: true });
 const page = await context.newPage();
 const errors = [];
-page.on("pageerror", (error) => errors.push(error.message));
-page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });
+watchBrowserErrors(page, errors);
 
 try {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);

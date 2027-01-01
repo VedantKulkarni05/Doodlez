@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
 import { StickerArtwork } from "@/components/ui/sticker-artwork";
+import { useHoverSound } from "./use-hover-sound";
 import {
   type CatalogSticker, type ExplorerFilters, type CollectionFilter, collectionCounts,
   EMPTY_FILTERS, explorerSearch, filterStickers, COLLECTION_FILTERS, MAX_QUERY_LENGTH, parseExplorerFilters,
@@ -35,6 +36,7 @@ function RouterLocationObserver() {
 
 export function StickerExplorer({ items, emptyArt }: { items: readonly CatalogSticker[]; emptyArt: CatalogSticker }) {
   const searchRef = useRef<HTMLInputElement>(null);
+  const hoverSound = useHoverSound();
   const search = useSyncExternalStore(subscribe, getSearch, getServerSearch);
   // Keep the controls usable if a browser policy denies history writes.
   const [local, setLocal] = useState<ExplorerFilters | null>(null);
@@ -48,6 +50,7 @@ export function StickerExplorer({ items, emptyArt }: { items: readonly CatalogSt
   }, []);
 
   function update(next: ExplorerFilters, push = false) {
+    hoverSound.cancel();
     try {
       const nextSearch = explorerSearch(window.location.search, next);
       if (nextSearch !== window.location.search) {
@@ -103,12 +106,19 @@ export function StickerExplorer({ items, emptyArt }: { items: readonly CatalogSt
           </div>
         </div>
       </div>
-      <p className="explorer-count" role="status">{results.length} {results.length === 1 ? "sticker" : "stickers"}</p>
+      <div className="explorer-results-bar">
+        <p className="explorer-count" role="status">{results.length} {results.length === 1 ? "sticker" : "stickers"}</p>
+        <Button variant="secondary" className="explorer-sound" aria-pressed={hoverSound.enabled} onClick={hoverSound.toggle}>
+          Hover sound <span className="explorer-sound-indicator" aria-hidden="true" />
+        </Button>
+      </div>
       {results.length ? (
         <ul className="explorer-grid" aria-label="Matching stickers">
           {results.map((item) => (
             <li key={item.slug}>
-              <Link href={`/stickers/${item.slug}/`} className="explorer-card" prefetch={false}>
+              <Link href={`/stickers/${item.slug}/`} className="explorer-card" prefetch={false}
+                onPointerEnter={hoverSound.enter} onPointerLeave={hoverSound.cancel}
+                onPointerDown={hoverSound.cancel} onClick={hoverSound.cancel}>
                 <span className="explorer-card-art" aria-hidden="true">
                   <StickerArtwork viewBox={item.viewBox} light={item.preview.light} dark={item.preview.dark} size={100} />
                 </span>

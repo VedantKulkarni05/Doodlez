@@ -70,6 +70,9 @@ test("installation commands use the public package identifier and optional CSS e
   assert.equal(manifest.private, undefined, "The publishable React package must not be private");
   assert.equal(workspaceManifest.private, true, "The workspace root must remain private");
   assert.equal(webManifest.private, true, "The website package must remain private");
+  assert.equal(webManifest.dependencies.lenis, "1.3.32", "Lenis must remain scoped to the website package");
+  assert.equal(webManifest.dependencies.sonics, "0.3.0", "Sonics must remain scoped to the website package");
+  assert.ok(!manifest.dependencies?.sonics && !workspaceManifest.dependencies?.sonics);
   assert.deepEqual(INSTALL_COMMANDS.map(({ command }) => command), [
     `npm install ${manifest.name}`, `pnpm add ${manifest.name}`, `yarn add ${manifest.name}`,
   ]);
@@ -81,7 +84,15 @@ test("installation commands use the public package identifier and optional CSS e
 test("website font credits are documented in the README and complete notices remain distributable", () => {
   const readme = readFileSync(path.join(here, "../../../README.md"), "utf8");
   const content = readFileSync(path.join(here, "../src/components/docs/docs-content.tsx"), "utf8");
-  assert.deepEqual(findDoc("license").sections.map(({ id }) => id), ["status", "contributing", "privacy"]);
+  const footer = readFileSync(path.join(here, "../src/components/layout/site-footer.tsx"), "utf8");
+  assert.deepEqual(findDoc("license").sections.map(({ id }) => id), ["status", "contributing"]);
+  assert.doesNotMatch(content, /Privacy & analytics|id="privacy"|vercel\.com\/docs\/analytics\/privacy-policy/);
+  assert.doesNotMatch(footer, /footer-privacy|Vercel Web Analytics|analytics\/privacy-policy/);
+  assert.match(readme, /Vercel Web Analytics/);
+  assert.match(readme, /without analytics cookies/);
+  assert.ok(readme.includes("https://vercel.com/docs/analytics/privacy-policy"));
+  assert.doesNotMatch(footer, /GitHub \(private\)|>Analytics privacy</);
+  assert.doesNotMatch(content, /private repository|repository is currently private|Public contributions are not open yet/i);
   for (const name of ["BricolageGrotesque-OFL.txt", "Inter-OFL.txt", "JetBrainsMono-OFL.txt"]) {
     assert.ok(readme.includes(`apps/web/public/licenses/${name}`));
     assert.ok(!content.includes(`/licenses/${name}`));
@@ -93,9 +104,16 @@ test("website font credits are documented in the README and complete notices rem
   assert.ok(content.includes('/licenses/Doodlez-Bits-MIT.txt'));
   const notices = readFileSync(path.join(here, "../public/licenses/Third-party-notices.txt"), "utf8");
   const analyticsLicense = readFileSync(path.join(here, "../node_modules/@vercel/analytics/LICENSE"), "utf8").trim();
+  const lenisLicense = readFileSync(path.join(here, "../node_modules/lenis/LICENSE"), "utf8").trim();
+  const sonicsLicense = readFileSync(path.join(here, "../node_modules/sonics/LICENSE"), "utf8").trim();
   assert.match(notices, /@vercel\/analytics 2\.0\.1/);
   assert.ok(notices.includes(analyticsLicense), "Missing complete Vercel Analytics notice");
-  assert.ok(content.includes("https://vercel.com/docs/analytics/privacy-policy"), "Missing analytics privacy disclosure link");
+  assert.match(notices, /Lenis 1\.3\.32/);
+  assert.ok(notices.includes(lenisLicense), "Missing complete Lenis notice");
+  assert.match(notices, /Sonics 0\.3\.0/);
+  assert.ok(notices.includes(sonicsLicense), "Missing complete Sonics notice");
+  assert.ok(notices.includes(sonicsLicense.replace("2026 Philip Poloczek", "2026 Daniel Belyi")), "Missing Cuelume notice");
+  assert.ok(notices.includes(sonicsLicense.replace("2026 Philip Poloczek", "2025 Lochie Axon")), "Missing web-haptics notice");
   const nextPackageDir = realpathSync(path.join(here, "../node_modules/next"));
   const swcLicense = readFileSync(path.join(nextPackageDir, "../@swc/helpers/LICENSE"), "utf8").trim();
   assert.ok(notices.includes(swcLicense), "Missing complete SWC helpers notice");

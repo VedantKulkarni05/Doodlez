@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { watchBrowserErrors } from "./browser-errors.mjs";
 
 const env = globalThis.process.env;
 const { chromium } = await import(pathToFileURL(env.PLAYWRIGHT_MODULE).href);
@@ -11,14 +12,14 @@ const evidence = env.DOODLEZ_QA_EVIDENCE;
 const items = JSON.parse(readFileSync(new globalThis.URL("../src/lib/explorer-catalog.json", import.meta.url)));
 const routes = ["", "stickers/", ...items.map(({ slug }) => `stickers/${slug}/`), "docs/",
   ...["installation", "usage", "customization", "interactions", "accessibility", "svg-png", "license"].map((slug) => `docs/${slug}/`)];
+assert.equal(routes.length, 62, "The public route sweep must include all 62 routes");
 const samples = ["", "stickers/", "stickers/coffee/", "docs/interactions/"];
 const coldRoutes = env.DOODLEZ_SLOW_QA === "1" ? routes : samples;
 const browser = await chromium.launch({ headless: true });
 const errors = [];
 const report = [];
 const watch = (page) => {
-  page.on("pageerror", (error) => errors.push(error.message));
-  page.on("console", (message) => { if (message.type() === "error") errors.push(message.text()); });
+  watchBrowserErrors(page, errors);
 };
 
 async function measurePage(page, route, width) {
@@ -33,9 +34,9 @@ async function measurePage(page, route, width) {
 }
 
 try {
-  // Every page at mobile dark and desktop light. Existing flow tests exercise
-  // all intermediate breakpoints and explicit theme selection.
-  for (const [width, colorScheme] of [[320, "dark"], [1440, "light"]]) {
+  // Every route at the requested responsive widths, alternating OS themes.
+  for (const [index, width] of [320, 375, 768, 1024, 1440].entries()) {
+    const colorScheme = index % 2 === 0 ? "dark" : "light";
     const context = await browser.newContext({ viewport: { width, height: 900 }, colorScheme, reducedMotion: "reduce" });
     const page = await context.newPage();
     watch(page);
@@ -49,9 +50,9 @@ try {
 
   // Cold-cache, throttled loads at both widths. CLS is a session-window score,
   // not a field Core Web Vitals claim. Optional full slow sweep via env flag.
-  for (const width of [390, 1440]) {
+  for (const width of [375, 1440]) {
     for (const route of coldRoutes) {
-      const context = await browser.newContext({ viewport: { width, height: 900 }, colorScheme: width === 390 ? "light" : "dark", reducedMotion: "reduce" });
+      const context = await browser.newContext({ viewport: { width, height: 900 }, colorScheme: width === 375 ? "light" : "dark", reducedMotion: "reduce" });
       const page = await context.newPage();
       watch(page);
       await page.addInitScript(() => {

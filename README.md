@@ -14,7 +14,7 @@ Original, customizable SVG stickers for developers, designers and creators. Add 
 
 **52 illustrations · 6 collections · 284 generated SVG presets**
 
-> **Release status.** The [`doodlez-bits@1.0.0`](https://www.npmjs.com/package/doodlez-bits) npm package is published. The website is at [doodlez-bits.vercel.app](https://doodlez-bits.vercel.app) and currently requires Vercel Authentication.
+> **Release status.** The [`doodlez-bits@1.0.0`](https://www.npmjs.com/package/doodlez-bits) npm package is published. Explore the website at [doodlez-bits.vercel.app](https://doodlez-bits.vercel.app).
 
 ## What Doodlez Bits offers
 
@@ -84,7 +84,7 @@ export function AnimatedCoffee() {
 
 For dark backgrounds, pass `theme="dark"` and, for a transparent unbacked illustration, `variant="plain"`. Selected outer outlines receive a subtle contrast edge while the original interior ink and details stay intact. The authored white sticker backing remains unchanged. Custom colors and arbitrary backgrounds need a visual check.
 
-The optional motion interface is designed for decorative children only, keeps static stickers lightweight and respects reduced-motion preferences. The 52-asset package passed the representative Chromium consumer fixture: hydration, keyboard, responsive sizing, hover interruption, reduced motion and touch emulation. Broader browser and release testing remains planned.
+The optional motion interface is designed for decorative children only, keeps static stickers lightweight and respects reduced-motion preferences. The 52-asset package passed the representative Chromium consumer fixture: hydration, keyboard, responsive sizing, hover interruption, reduced motion and touch emulation. The website browser suite below covers static routes, search, customization, downloads, documentation, motion preferences and layout stability.
 
 ## Project progress
 
@@ -92,10 +92,10 @@ The optional motion interface is designed for decorative children only, keeps st
 - [x] Brand identity and website design direction
 - [x] SVG-to-React pipeline and export proof of concept
 - [x] Local package foundation and build checks
-- [x] Local 52-asset collection and package candidate
-- [x] Local landing page, sticker explorer, customizer and developer documentation
+- [x] 52-asset collection and React package
+- [x] Landing page, sticker explorer, customizer and developer documentation
 - [x] Website visual polish and browser QA
-- [x] Private React 18/19, Next.js and Vite compatibility verification
+- [x] React 18/19, Next.js and Vite compatibility verification
 - [x] Artwork provenance, license notices and v1.0.0 release preparation
 - [x] Release-candidate security, accessibility and compatibility verification
 - [x] Remote CI and final npm archive verification
@@ -103,7 +103,7 @@ The optional motion interface is designed for decorative children only, keeps st
 
 ## Local development
 
-The private pnpm workspace exports 52 eligible illustrations (284 standalone SVG presets generated locally). Use Node.js 22.23.2, npm 10.9.8, pnpm 12.29.0 and Python 3 (standard-library generator; no Python package dependencies for core checks).
+The pnpm workspace exports 52 approved illustrations (284 standalone SVG presets generated locally). Use Node.js 22.23.2, npm 10.9.8, pnpm 12.29.0 and Python 3 (standard-library generator; no Python package dependencies for core checks).
 
 ```bash
 pnpm install --frozen-lockfile
@@ -123,6 +123,8 @@ The website lives in `apps/web` and consumes the local `doodlez-bits` workspace 
 The homepage showcases six featured stickers. The full explorer at `/stickers/` includes all 52 production stickers, name/tag/use-case search, collection filters, shareable filter URLs and individual sticker customizers with supported variant/color controls, size, rotation, React/SVG copy, SVG downloads and transparent 2× PNG downloads. When canonical SVGs change, regenerate and build the package, then run `python -B scripts/build_web_featured.py`, `python -B scripts/build_web_catalog.py` and `node scripts/build_web_customizer.mjs`. Website checks reject stale derived metadata, templates and SVGs; the production web build also audits exported sticker routes, exact preview assets, all documentation pages, local links/resources, metadata and the not-found page.
 
 The developer documentation lives at `/docs/` on the website. It includes installation and compatibility, React and Next.js usage, all shared props, optional interactions, accessibility, SVG/PNG downloads and the current licensing status. Its displayed React examples are typechecked against the built package.
+
+The sticker explorer includes mouse-hover sound feedback using [Sonics](https://github.com/peetzweg/sonics) and Cuelume's Bloom preset. Sound is enabled initially and can be muted from the explorer; playback starts only once the browser permits audio after a user gesture. It uses a 50 ms hover dwell and a 60% playback multiplier, with a 175 ms minimum interval between sound onsets. Touch, keyboard focus and the published React package do not trigger it. See the distributed third-party notices for attribution.
 
 The check validates generated file freshness, SVG-engine regression tests, strict TypeScript, React server rendering and the local package contents. Canonical artwork is under `assets/`; generated TSX, catalog and SVG presets are derived under `packages/react/src/generated/`. Do not edit those derived files manually. No npm publication is performed.
 
@@ -166,11 +168,15 @@ pnpm run review:contrast --sheets /tmp/doodlez-review
 
 It checks dark preset perimeter contrast on two reference backgrounds and generates 48px/96px sheets for visual inspection. This is a screening heuristic, not an accessibility certification.
 
-For static hosting, indexing configuration and pre-launch checks, see [Deployment](docs/DEPLOYMENT.md). CI validates pull requests and main without publishing or deploying.
+For static hosting, indexing configuration and production-host checks, see [Deployment](docs/DEPLOYMENT.md). CI validates pull requests and main without publishing or deploying.
+
+### Website analytics and privacy
+
+The hosted website uses Vercel Web Analytics for aggregate page, referrer, approximate-location and device/browser information without analytics cookies. Keep sensitive information out of search queries and URLs. Sticker customization, downloads and clipboard actions stay in your browser; your theme preference is stored locally. See the [Vercel Analytics privacy policy](https://vercel.com/docs/analytics/privacy-policy).
 
 ## Contributing
 
-Doodlez Bits is being built with original artwork and a consistent design language. Public contributions will open once the asset guidelines and project tooling are ready.
+Doodlez Bits uses original artwork and a consistent design language.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the proposed contribution workflow.
 

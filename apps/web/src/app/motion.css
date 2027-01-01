@@ -1,5 +1,6 @@
 /* Website-only motion. Functional content, theme changes, search, sliders and
-   navigation remain immediate. No JS, animation dependency or perpetual effects. */
+   navigation remain immediate. One-shot and scroll-linked decorative motion;
+   no extra JS, animation dependency or perpetual effects. */
 :root {
   --motion-ease-out: cubic-bezier(.23, 1, .32, 1);
   --motion-feedback: 160ms;
@@ -10,13 +11,40 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  /* A brief settling gesture on decorative hero artwork, not the heading/CTA. */
-  .hero-art-rocket {
-    animation: hero-rocket-settle 240ms var(--motion-ease-out);
+  /* The CTA stays immediately available while the hero copy settles in. */
+  .hero-heading {
+    animation: hero-lead-in 520ms var(--motion-ease-out) both;
   }
-  @keyframes hero-rocket-settle {
-    from { transform: translateY(5px); }
-    to { transform: translateY(0); }
+  .hero-description {
+    animation: hero-support-in 440ms var(--motion-ease-out) 80ms both;
+  }
+  @keyframes hero-lead-in {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes hero-support-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* The collage arrives like stickers being placed on paper. The lead artwork
+     arrives first; the smaller pieces overlap with progressively shorter gaps.
+     Keep the Butter panel, install command and browse link stationary. */
+  .hero-art-piece {
+    --sticker-in: translateY(16%) rotate(-7deg) scale(.93);
+    animation: hero-sticker-place 600ms var(--motion-ease-out) backwards;
+    transform-origin: center 75%;
+  }
+  .hero-art-coding { animation-delay: 100ms; }
+  .hero-art-celebrating { --sticker-in: translateY(-12%) rotate(8deg) scale(.93); animation-delay: 250ms; }
+  .hero-art-rocket { --sticker-in: translate(-12%, 18%) rotate(-10deg) scale(.92); animation-delay: 370ms; }
+  .hero-art-ghost { --sticker-in: translateY(18%) rotate(7deg) scale(.93); animation-delay: 460ms; }
+  .hero-art-coffee { --sticker-in: translateY(12%) rotate(-8deg) scale(.95); animation-delay: 520ms; }
+  .hero-art-arrow { --sticker-in: translateX(-10%) rotate(-6deg) scale(.95); animation-delay: 560ms; }
+  @keyframes hero-sticker-place {
+    0% { opacity: 0; transform: var(--sticker-in); }
+    72% { opacity: 1; transform: translateY(-2%) rotate(1deg) scale(1.025); }
+    100% { opacity: 1; transform: none; }
   }
 
   /* Press feedback only on actionable buttons, not preview controls or filters. */
@@ -28,13 +56,47 @@
   }
 }
 
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* Reveal only the decorative illustrations, not the cards, text or links.
+       Native view timelines work in either scroll direction, without observers. */
+    .example-scene .theme-art,
+    .svg-sample .theme-art,
+    .closing-art > svg {
+      animation-name: sticker-scroll-reveal;
+      animation-duration: auto;
+      animation-timing-function: var(--motion-ease-out);
+      animation-fill-mode: both;
+      animation-timeline: view(block);
+      animation-range: entry 0% entry 100%;
+    }
+
+    @keyframes sticker-scroll-reveal {
+      from { opacity: .35; transform: translateY(18%) rotate(-8deg) scale(.92); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
   /* Move the artwork, not the card's hit area. Reverses naturally on pointer exit. */
   .featured-art .sticker-image, .explorer-card-art .sticker-image {
     transition: transform var(--motion-feedback) var(--motion-ease-out);
   }
-  .featured-card:hover .featured-art .sticker-image,
-  .explorer-card:hover .explorer-card-art .sticker-image {
-    transform: translateY(-2px) scale(1.035);
+  .featured-card:hover .featured-art .sticker-image {
+    transform: translateY(-3px) rotate(-3deg) scale(1.07);
   }
+  .explorer-card:hover .explorer-card-art .sticker-image {
+    transform: translateY(-4px) rotate(-3deg) scale(1.07);
+  }
+
+  /* Hover the original hero stickers for a little character. Animate the SVG
+     inside its fixed slot so this can interrupt independently of the entrance. */
+  .hero-art-piece > svg {
+    transition: transform 240ms var(--motion-ease-out);
+    transform-origin: center 75%;
+  }
+  .hero-art-piece:hover > svg { transform: translateY(-4%) rotate(-5deg) scale(1.045); }
+  .hero-art-rocket:hover > svg { transform: translate(3%, -7%) rotate(6deg) scale(1.045); }
+  .hero-art-ghost:hover > svg { transform: translateY(-6%) rotate(5deg) scale(1.045); }
 }
