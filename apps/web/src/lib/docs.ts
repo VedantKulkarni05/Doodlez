@@ -25,6 +25,7 @@ export const DOC_TOPICS = [
   ] },
   { slug: "license", title: "License", description: "Understand the current release and licensing status.", sections: [
     { id: "status", title: "Before the public release" }, { id: "contributing", title: "Contributing" },
+    { id: "privacy", title: "Privacy & analytics" },
   ] },
 ] as const;
 

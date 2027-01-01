@@ -77,7 +77,7 @@ test("installation commands use the actual private package identifier and option
 test("website font credits are documented in the README and complete notices remain distributable", () => {
   const readme = readFileSync(path.join(here, "../../../README.md"), "utf8");
   const content = readFileSync(path.join(here, "../src/components/docs/docs-content.tsx"), "utf8");
-  assert.deepEqual(findDoc("license").sections.map(({ id }) => id), ["status", "contributing"]);
+  assert.deepEqual(findDoc("license").sections.map(({ id }) => id), ["status", "contributing", "privacy"]);
   for (const name of ["BricolageGrotesque-OFL.txt", "Inter-OFL.txt", "JetBrainsMono-OFL.txt"]) {
     assert.ok(readme.includes(`apps/web/public/licenses/${name}`));
     assert.ok(!content.includes(`/licenses/${name}`));
@@ -88,6 +88,10 @@ test("website font credits are documented in the README and complete notices rem
   assert.deepEqual(readFileSync(path.join(here, "../public/licenses/Doodlez-Bits-MIT.txt")), readFileSync(path.join(here, "../../../LICENSE")));
   assert.ok(content.includes('/licenses/Doodlez-Bits-MIT.txt'));
   const notices = readFileSync(path.join(here, "../public/licenses/Third-party-notices.txt"), "utf8");
+  const analyticsLicense = readFileSync(path.join(here, "../node_modules/@vercel/analytics/LICENSE"), "utf8").trim();
+  assert.match(notices, /@vercel\/analytics 2\.0\.1/);
+  assert.ok(notices.includes(analyticsLicense), "Missing complete Vercel Analytics notice");
+  assert.ok(content.includes("https://vercel.com/docs/analytics/privacy-policy"), "Missing analytics privacy disclosure link");
   const nextPackageDir = realpathSync(path.join(here, "../node_modules/next"));
   const swcLicense = readFileSync(path.join(nextPackageDir, "../@swc/helpers/LICENSE"), "utf8").trim();
   assert.ok(notices.includes(swcLicense), "Missing complete SWC helpers notice");
