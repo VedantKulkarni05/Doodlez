@@ -20,7 +20,7 @@ export function IntegrationGuide() {
               <div><h4>Install</h4><CopyCode code="npm install doodlez-bits" name="install command" /></div>
               <div><h4>Import &amp; render</h4><CopyCode code={reactExample} name="React example" /></div>
             </div>
-            <p className="caption">Installation preview · package not yet published.</p>
+            <p className="caption">Published on npm as doodlez-bits@1.0.0.</p>
           </article>
           <article className="integration-card" id="svg-usage">
             <h3 className="section-heading">For any project</h3>
@@ -31,7 +31,7 @@ export function IntegrationGuide() {
               <ThemeArt art={CurvedArrow} size={95} className="svg-sample-arrow" />
             </div>
             <Link href="/stickers/" className="button button--primary">Browse stickers</Link>
-            <p className="caption">Use in your site, design file or blog after release.</p>
+            <p className="caption">Use in your site, design file or blog.</p>
           </article>
         </div>
       </Container>

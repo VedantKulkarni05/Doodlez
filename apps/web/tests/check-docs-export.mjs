@@ -33,16 +33,18 @@ const interactions = readFileSync(relative("../out/docs/interactions/index.html"
 const styles = [...interactions.matchAll(/<link\b[^>]*href="([^"]+\.css)"[^>]*>/g)].map(([, href]) => readFileSync(relative(`../out${href}`), "utf8"));
 assert.ok(styles.some((css) => css.includes(".doodlez-motion") && css.includes("prefers-reduced-motion")), "The live interaction example includes the package stylesheet");
 const home = readFileSync(relative("../out/index.html"), "utf8");
+assert.doesNotMatch(home, /package not yet published|after release/i);
 for (const slug of ["", "installation", "usage", "svg-png", "license"]) {
   assert.ok(hasLink(home, docsHref(slug)), `Homepage missing documentation link: ${slug}`);
 }
 const quickstart = readFileSync(relative("../out/docs/index.html"), "utf8");
 assert.match(quickstart, /npm install doodlez-bits/);
-assert.match(quickstart, /private release candidate/);
+assert.match(quickstart, /Install Doodlez Bits from npm/);
+assert.doesNotMatch(quickstart, /private release candidate|package not yet published/i);
 assert.match(quickstart, /<svg\b[^>]*width="120"/);
 const licensePage = readFileSync(relative("../out/docs/license/index.html"), "utf8");
 const readme = readFileSync(relative("../../../README.md"), "utf8");
-assert.match(licensePage, /MIT is the selected license/);
+assert.match(licensePage, /MIT applies to Doodlez Bits code and artwork/);
 assert.ok(licensePage.includes("https://vercel.com/docs/analytics/privacy-policy"));
 assert.ok(home.includes('/docs/license/#privacy'), "Missing site-wide privacy disclosure link");
 assert.doesNotMatch(licensePage, /id="third-party"/);
