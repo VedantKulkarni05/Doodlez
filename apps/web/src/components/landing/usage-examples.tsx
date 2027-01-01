@@ -1,4 +1,4 @@
-import { CodingStickman, CurvedArrow, Plant, PocketGhost, Terminal } from "doodlez";
+import { CodingStickman, CurvedArrow, Plant, PocketGhost, Terminal } from "doodlez-bits";
 import { Container } from "@/components/ui/container";
 import { ThemeArt } from "./theme-art";
 

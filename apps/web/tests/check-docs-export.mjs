@@ -16,6 +16,8 @@ const unescape = (str) => str.replace(/&(?:amp|lt|gt|quot|#x27);/g, (entity) => 
 for (const topic of DOC_TOPICS) {
   const html = readFileSync(relative(`../out${docsHref(topic.slug)}index.html`), "utf8");
   assert.match(html, /id="docs-title"/);
+  assert.match(html, /<aside class="docs-sidebar" aria-label="Documentation sidebar">/);
+  assert.match(html, /<aside class="docs-toc" aria-label="Page contents sidebar">/);
   for (const match of html.matchAll(/<pre><code>([\s\S]*?)<\/code><\/pre>/g)) snippets.add(unescape(match[1]));
   for (const other of DOC_TOPICS) assert.ok(hasLink(html, docsHref(other.slug)), `Missing topic link ${other.slug} from ${topic.slug}`);
   for (const { id } of topic.sections) {
@@ -35,10 +37,20 @@ for (const slug of ["", "installation", "usage", "svg-png", "license"]) {
   assert.ok(hasLink(home, docsHref(slug)), `Homepage missing documentation link: ${slug}`);
 }
 const quickstart = readFileSync(relative("../out/docs/index.html"), "utf8");
-assert.match(quickstart, /npm install doodlez/);
+assert.match(quickstart, /npm install doodlez-bits/);
 assert.match(quickstart, /private release candidate/);
 assert.match(quickstart, /<svg\b[^>]*width="120"/);
+const licensePage = readFileSync(relative("../out/docs/license/index.html"), "utf8");
+const readme = readFileSync(relative("../../../README.md"), "utf8");
+assert.match(licensePage, /MIT is the selected license/);
+assert.doesNotMatch(licensePage, /id="third-party"/);
 for (const name of ["BricolageGrotesque-OFL.txt", "Inter-OFL.txt", "JetBrainsMono-OFL.txt"]) {
+  assert.ok(!licensePage.includes(`/licenses/${name}`), `Font notices should not appear in the website docs: ${name}`);
+  assert.ok(readme.includes(`apps/web/public/licenses/${name}`), `Missing README font credit: ${name}`);
   assert.deepEqual(readFileSync(relative(`../out/licenses/${name}`)), readFileSync(relative(`../public/licenses/${name}`)));
 }
-globalThis.console.log(`Static documentation export: ${DOC_TOPICS.length} pages, all topic links, section anchors, selected route, install preview and font notices verified.`);
+assert.ok(licensePage.includes('/licenses/Doodlez-Bits-MIT.txt'));
+assert.deepEqual(readFileSync(relative("../out/licenses/Doodlez-Bits-MIT.txt")), readFileSync(relative("../../../LICENSE")));
+const thirdParty = "Third-party-notices.txt";
+assert.deepEqual(readFileSync(relative(`../out/licenses/${thirdParty}`)), readFileSync(relative(`../public/licenses/${thirdParty}`)));
+globalThis.console.log(`Static documentation export: ${DOC_TOPICS.length} pages, all topic links, section anchors, selected route, install preview, README font credits and distributed notices verified.`);

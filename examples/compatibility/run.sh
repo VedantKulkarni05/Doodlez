@@ -42,7 +42,12 @@ fi
 cd "$root"
 pnpm run build
 (cd packages/react && npm pack --ignore-scripts --json --pack-destination "$work" > "$work/pack.json")
-archive="$work/doodlez-0.0.0.tgz"
+archives=("$work"/*.tgz)
+if [[ ${#archives[@]} -ne 1 || ! -f "${archives[0]}" ]]; then
+  echo "Expected exactly one package archive" >&2; exit 1
+fi
+archive="${archives[0]}"
+python -B "$root/packages/react/tests/check-pack.py" "$archive"
 # Verify the declared candidate peer range with normal strict resolution.
 mkdir "$work/react18"
 cd "$work/react18"

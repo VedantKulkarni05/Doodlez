@@ -1,0 +1,17 @@
+name: Feature or sticker request
+description: Suggest a new illustration or improvement.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Use case
+      description: What problem would this solve, and where would you use it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Include the collection, subject or behavior. Do not attach artwork you lack permission to share.
+    validations:
+      required: true

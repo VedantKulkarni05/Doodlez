@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Coffee, CodingStickman, CurvedArrow, PocketGhost, ThinkingStickman } from "doodlez";
-import { InteractiveSticker } from "doodlez/interactions";
+import { Coffee, CodingStickman, CurvedArrow, PocketGhost, ThinkingStickman } from "doodlez-bits";
+import { InteractiveSticker } from "doodlez-bits/interactions";
 import { DOC_EXAMPLES, DOC_PROPS, HTML_EXAMPLE, THEME_CSS, type DocTopic } from "@/lib/docs";
 import { DocSection } from "./documentation-page";
 import { CodeExample } from "./code-example";
@@ -16,7 +16,7 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
     case "":
       return <>
         <Section id="installation">
-          <p>Install the package when it is published. Doodlez is currently a private release candidate.</p>
+          <p>Install the package when it is published. Doodlez Bits is currently a private release candidate.</p>
           <InstallCommand />
           <Link className="docs-text-link" href="/docs/installation/">Compatibility and local setup</Link>
         </Section>
@@ -33,7 +33,7 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
     case "installation":
       return <>
         <Section id="package">
-          <p>The package is not published yet. These are the intended install commands after the first public npm release under the proposed name <code>doodlez</code>.</p>
+          <p>The package is not published yet. These are the install commands planned for the first public npm release under the name <code>doodlez-bits</code>.</p>
           <InstallCommand />
         </Section>
         <Section id="compatibility">
@@ -49,14 +49,14 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
         <Section id="local-development">
           <p>For contributors with access to the private repository, run these commands from the repository root using the pinned pnpm version and tested Node.js 22.23.2.</p>
           <CodeExample code={"pnpm install --frozen-lockfile\npnpm run build\npnpm run web:dev"} name="local setup commands" />
-          <p>The web app uses <code>doodlez</code> as a local workspace dependency. Follow the root README for package checks and artwork generation.</p>
+          <p>The web app uses <code>doodlez-bits</code> as a local workspace dependency. Follow the root README for package checks and artwork generation.</p>
           <Link className="docs-text-link" href="/docs/usage/">Use your first sticker</Link>
         </Section>
       </>;
     case "usage":
       return <>
         <Section id="react">
-          <p>Import only the components you use from <code>doodlez</code>. Each renders its own SVG; no provider, runtime catalog or global CSS is required.</p>
+          <p>Import only the components you use from <code>doodlez-bits</code>. Each renders its own SVG; no provider, runtime catalog or global CSS is required.</p>
           <CodeExample code={DOC_EXAMPLES.react} name="React usage" previewTheme="light">
             <CodingStickman size={160} theme="light" /><Coffee size={120} /><CurvedArrow size={88} theme="light" />
           </CodeExample>
@@ -187,20 +187,13 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
     case "license":
       return <>
         <Section id="status">
-          <p>Doodlez is intended to be open source, but the npm package is private and unpublished. Code and artwork licensing and provenance are still under review. A public usage license has not been granted yet.</p>
-          <p>Do not assume that previewing, copying or downloading a sticker from this development site grants public redistribution or commercial-use rights. Final license terms will be available before release.</p>
-        </Section>
-        <Section id="third-party">
-          <p>The website includes locally hosted fonts under the SIL Open Font License. Their notices are separate from Doodlez artwork and code licensing.</p>
-          <ul>
-            <li><a href="/licenses/BricolageGrotesque-OFL.txt">Bricolage Grotesque — OFL</a></li>
-            <li><a href="/licenses/Inter-OFL.txt">Inter — OFL</a></li>
-            <li><a href="/licenses/JetBrainsMono-OFL.txt">JetBrains Mono — OFL</a></li>
-          </ul>
+          <p>Doodlez Bits is intended to be open source, but the npm package is private and unpublished. MIT is the selected license for Doodlez Bits code and artwork that we have permission to license. The owner has confirmed the provenance of the 52 current illustrations and authorized MIT licensing to the extent of rights held. Public release checks are pending.</p>
+          <p>The MIT license applies only to rights Doodlez Bits holds. It does not grant trademark rights or override third-party licenses. Keep the copyright and license notice when redistributing covered materials.</p>
+          <a className="docs-text-link" href="/licenses/Doodlez-Bits-MIT.txt">Read the MIT license</a>
         </Section>
         <Section id="contributing">
-          <p>The repository is currently private. Contributors with authorized access can review the contribution guidelines. Please wait for the public release and finalized license before redistributing artwork.</p>
-          <a className="docs-text-link" href="https://github.com/VedantKulkarni05/Doodlez/blob/main/CONTRIBUTING.md">Contribution guidelines (private repository)</a>
+          <p>The repository is currently private. Contributors with authorized access can review the contribution guidelines. Public contributions and publication are not open yet.</p>
+          <a className="docs-text-link" href="https://github.com/VedantKulkarni05/Doodlez-Bits/blob/main/CONTRIBUTING.md">Contribution guidelines (private repository)</a>
         </Section>
       </>;
   }

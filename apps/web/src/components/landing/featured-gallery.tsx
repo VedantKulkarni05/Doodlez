@@ -61,7 +61,7 @@ function SelectedSticker({ item }: { item: FeaturedSticker }) {
             </div>}
           </div>
         </div>
-        <p className="caption">Preview · public release and license review pending.</p>
+        <p className="caption">Preview · public release pending.</p>
       </div>
     </div>
   );

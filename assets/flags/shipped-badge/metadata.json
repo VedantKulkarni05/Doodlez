@@ -40,8 +40,8 @@
     "status badges"
   ],
   "description": "A lavender Shipped tag with a check mark",
-  "provenance": "Owner-provided Claude-generated artwork, visually accepted; original source retained in private intake. Public license review pending.",
-  "license_status": "pending-review",
+  "provenance": "Owner-provided Claude-generated artwork, visually accepted; original source retained in private intake. Owner confirmed original prompts and authorized MIT licensing to the extent of rights held.",
+  "license_status": "mit-owner-approved",
   "changes": [
     "Normalize explicit SVG paint attributes and semantic theme roles; preserve default artwork and authored contour."
   ]

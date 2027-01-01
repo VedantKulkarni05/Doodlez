@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible package, illustration or website issue.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the affected sticker, page or API and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide a minimal example and screenshots if useful. Remove secrets and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Package, React, framework, browser and OS versions as relevant.
+    validations:
+      required: true

@@ -49,7 +49,7 @@ test("every supported variant and theme downloads exact production SVG bytes and
         const expected = readFileSync(new globalThis.URL(`../../../packages/react/src/generated/${original.exports[key]}`, import.meta.url));
         assert.deepEqual(copy, expected);
         const snippet = jsxSnippet(item, variant, theme);
-        assert.ok(snippet.includes(`import { ${item.component} } from "doodlez";`));
+        assert.ok(snippet.includes(`import { ${item.component} } from "doodlez-bits";`));
         assert.ok(snippet.includes(`variant="${effective}" theme="${theme}"`));
         checked++;
       }

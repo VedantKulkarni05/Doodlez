@@ -1,4 +1,6 @@
-@import 'tailwindcss';
+/* Scan website code only; ignore generated output, dependencies and repo notes. */
+@import 'tailwindcss' source(none);
+@source '../**/*.{ts,tsx}';
 
 :root {
   color-scheme: light;

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ThinkingStickman } from "doodlez";
+import { ThinkingStickman } from "doodlez-bits";
 import { Container } from "@/components/ui/container";
 import { ThemeArt } from "@/components/landing/theme-art";
 

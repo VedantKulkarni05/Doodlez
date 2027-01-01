@@ -12,6 +12,8 @@ fi
 for suite in "${suites[@]}"; do
   case "$suite" in
     landing|explorer|customizer|docs|motion|site) ;;
+    accessibility)
+      [[ -f "${AXE_CORE_PATH:-}" ]] || { echo "Set AXE_CORE_PATH to the installed axe.min.js file" >&2; exit 2; } ;;
     *) echo "Unknown website QA suite: $suite" >&2; exit 2 ;;
   esac
 done

@@ -17,7 +17,7 @@
     160,
     256
   ],
-  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Strengthened eyes and pointing hand details; preserved selected hybrid gesture.",
     "Exposed body ink adapts; head and face stay fixed.",
@@ -41,6 +41,6 @@
     "tutorials"
   ],
   "description": "A stickman gesturing while explaining",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

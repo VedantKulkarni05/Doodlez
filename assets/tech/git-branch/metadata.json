@@ -19,7 +19,7 @@
     160,
     256
   ],
-  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Original generic three-node branch shape, not Git trademark.",
     "Accent selects the side branch node; ink-bearing paths adapt to dark."
@@ -43,6 +43,6 @@
     "developer workflows"
   ],
   "description": "A hand-drawn branching version-control diagram with two completed nodes",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

@@ -1,9 +1,9 @@
-import { CelebratingStickman, PocketGhost } from "doodlez";
+import { CelebratingStickman, PocketGhost } from "doodlez-bits";
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
 
-const repo = "https://github.com/VedantKulkarni05/Doodlez";
+const repo = "https://github.com/VedantKulkarni05/Doodlez-Bits";
 
 export function SiteFooter() {
   return (
@@ -19,12 +19,12 @@ export function SiteFooter() {
         </div>
         <div className="footer-grid">
           <div className="footer-brand">
-            <Link href="/" aria-label="Doodlez home">
+            <Link href="/" aria-label="Doodlez Bits home">
               <Image src="/brand/signature-paper.svg" alt="" width={180} height={58} unoptimized />
             </Link>
             <p>Original SVG stickers for the web.</p>
           </div>
-          <nav aria-label="Explore Doodlez" className="footer-links">
+          <nav aria-label="Explore Doodlez Bits" className="footer-links">
             <h3>Explore</h3>
             <Link href="/stickers/">All stickers</Link>
             <Link href="/#stickers">Featured stickers</Link>
@@ -42,10 +42,10 @@ export function SiteFooter() {
             <h3>Project</h3>
             <a href={repo}>GitHub (private)</a>
             <a href={`${repo}/blob/main/CONTRIBUTING.md`}>Contributing</a>
-            <Link href="/docs/license/">License pending</Link>
+            <Link href="/docs/license/">License</Link>
           </nav>
         </div>
-        <p className="footer-status">Doodlez · Project in development</p>
+        <p className="footer-status">Doodlez Bits · Project in development</p>
       </Container>
     </footer>
   );

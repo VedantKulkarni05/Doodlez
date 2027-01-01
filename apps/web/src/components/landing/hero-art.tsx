@@ -1,4 +1,4 @@
-import { CelebratingStickman, CodingStickman, Coffee, CurvedArrow, PocketGhost, Rocket } from "doodlez";
+import { CelebratingStickman, CodingStickman, Coffee, CurvedArrow, PocketGhost, Rocket } from "doodlez-bits";
 
 /** The Butter background is light in both site themes. Render its artwork accordingly. */
 export function HeroArt() {

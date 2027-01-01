@@ -19,7 +19,7 @@
     160,
     256
   ],
-  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Retain signature head proportions; gesture and open hand redesigned.",
     "Authored waving silhouette and motion accent; dark perimeter role on filled head."
@@ -43,6 +43,6 @@
     "onboarding"
   ],
   "description": "A smiling stickman raising a hand in greeting",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

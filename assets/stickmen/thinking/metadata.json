@@ -18,7 +18,7 @@
     160,
     256
   ],
-  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Separate hand slightly below chin; simplify finger mark and strengthen eyes.",
     "Exposed body/hand ink changes on dark, fixed face/head ink.",
@@ -42,6 +42,6 @@
     "empty states"
   ],
   "description": "A stickman thinking with a hand near the chin",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

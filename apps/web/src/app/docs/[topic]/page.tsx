@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site-seo";
 import { notFound } from "next/navigation";
 import { DocumentationPage } from "@/components/docs/documentation-page";
 import { DocsContent } from "@/components/docs/docs-content";
-import { DOC_TOPICS, findDoc } from "@/lib/docs";
+import { DOC_TOPICS, docsHref, findDoc } from "@/lib/docs";
 
 type RouteProps = { params: Promise<{ topic: string }> };
 
@@ -13,7 +14,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: RouteProps): Promise<Metadata> {
   const topic = findDoc((await params).topic);
-  return topic && topic.slug ? { title: `${topic.title} | Doodlez`, description: topic.description } : { title: "Documentation not found | Doodlez" };
+  return topic && topic.slug ? pageMetadata(`${topic.title} | Doodlez Bits`, topic.description, docsHref(topic.slug)) : { title: "Documentation not found | Doodlez Bits", robots: { index: false, follow: false } };
 }
 
 export default async function DocsTopicPage({ params }: RouteProps) {

@@ -19,7 +19,7 @@
     160,
     256
   ],
-  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; licensing decision pending.",
+  "provenance": "Refined original Doodlez Phase 2 concept, no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Authored continuous nib silhouette and separate control-handle/line backing.",
     "Nominated nib fill as accent; blue control marks and interior ink remain fixed.",
@@ -45,6 +45,6 @@
     "portfolios"
   ],
   "description": "A tilted vector pen nib with control handles",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

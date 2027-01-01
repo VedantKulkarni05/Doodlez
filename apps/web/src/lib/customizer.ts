@@ -81,5 +81,5 @@ export function customJsx(item: StickerMetadata, template: StickerTemplate, inpu
     ...(settings.ink ? [`ink="${settings.ink}"`] : []),
     ...(settings.accent ? [`accent="${settings.accent}"`] : []),
   ];
-  return `import { ${item.component} } from "doodlez";\n\n<${item.component} ${props.join(" ")} />`;
+  return `import { ${item.component} } from "doodlez-bits";\n\n<${item.component} ${props.join(" ")} />`;
 }

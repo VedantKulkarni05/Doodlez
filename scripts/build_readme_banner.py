@@ -39,7 +39,7 @@ def banner(dark: bool) -> bytes:
     svg = ET.Element(tag("svg"), {
         "viewBox": "0 0 1040 320", "width": "1040", "height": "320", "role": "img",
     })
-    ET.SubElement(svg, tag("title")).text = "Doodlez — six original sticker collections"
+    ET.SubElement(svg, tag("title")).text = "Doodlez Bits — six original sticker collections"
     rect(svg, 0.5, 0.5, 1039, 319, bg, 24, border)
     artwork(svg, BRAND / ("signature-paper.svg" if dark else "signature-ink.svg"),
             365, 25, 310, 100.54)

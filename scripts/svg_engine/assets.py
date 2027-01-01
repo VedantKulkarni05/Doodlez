@@ -74,8 +74,8 @@ def load_asset(folder: Path, category: str) -> Asset:
         raise ValueError("Invalid or reserved component name")
     if m["collection"] != COLLECTIONS[category]:
         raise ValueError("Collection and directory disagree")
-    if m["license_status"]!="pending-review":
-        raise ValueError("License state must remain pending in this private pilot")
+    if m["license_status"] not in ("pending-review", "mit-owner-approved"):
+        raise ValueError("Invalid license state: expected pending-review or mit-owner-approved")
     if any(not text(m[k]) for k in ("name","description","provenance")) or any(not texts(m[k]) for k in ("tags","synonyms","use_cases","changes")):
         raise ValueError("Invalid search metadata or provenance")
     if m["review_sizes"] != [48,96,160,256] or type(m["recommended_display_px"]) is not int or m["recommended_display_px"] not in m["review_sizes"]:

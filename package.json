@@ -1,21 +1,21 @@
 {
-  "name": "doodlez-workspace",
+  "name": "doodlez-bits-workspace",
   "private": true,
   "packageManager": "pnpm@12.29.0",
   "scripts": {
-    "build": "pnpm run generate:check && pnpm --filter doodlez build",
-    "typecheck": "pnpm --filter doodlez typecheck",
-    "test": "pnpm --filter doodlez test",
+    "build": "pnpm run generate:check && pnpm --filter doodlez-bits build",
+    "typecheck": "pnpm --filter doodlez-bits typecheck",
+    "test": "pnpm --filter doodlez-bits test",
     "check": "pnpm run generate:check && pnpm run test:engine && pnpm run typecheck && pnpm run test && pnpm run pack:check",
-    "pack:check": "pnpm --filter doodlez pack:check",
+    "pack:check": "pnpm --filter doodlez-bits pack:check",
     "validate": "python -B -m scripts.svg_engine.generate --validate",
     "generate": "python -B -m scripts.svg_engine.generate",
     "generate:check": "python -B -m scripts.svg_engine.generate --check",
     "test:engine": "python -B -m unittest discover -s scripts/svg_engine -p \"test_*.py\" -v",
     "review:contrast": "pnpm run generate:check && python -B -m scripts.svg_engine.review_contrast",
-    "web:dev": "pnpm run build && python -B scripts/build_web_featured.py --check && python -B scripts/build_web_catalog.py --check && node scripts/build_web_customizer.mjs --check && pnpm --filter @doodlez/web dev",
-    "web:build": "pnpm run build && python -B scripts/build_web_featured.py --check && python -B scripts/build_web_catalog.py --check && node scripts/build_web_customizer.mjs --check && pnpm --filter @doodlez/web build && node apps/web/tests/check-explorer-export.mjs && node --experimental-strip-types --disable-warning=ExperimentalWarning apps/web/tests/check-docs-export.mjs && python -B apps/web/tests/check-site-export.py",
-    "web:check": "pnpm run build && python -B scripts/build_web_featured.py --check && python -B scripts/build_web_catalog.py --check && node scripts/build_web_customizer.mjs --check && pnpm --filter @doodlez/web typecheck && pnpm --filter @doodlez/web lint && pnpm --filter @doodlez/web test && python -B scripts/build_readme_banner.py --check",
+    "web:dev": "pnpm run build && python -B scripts/build_web_featured.py --check && python -B scripts/build_web_catalog.py --check && node scripts/build_web_customizer.mjs --check && pnpm --filter @doodlez-bits/web dev",
+    "web:build": "pnpm run build && python -B scripts/build_web_featured.py --check && python -B scripts/build_web_catalog.py --check && node scripts/build_web_customizer.mjs --check && pnpm --filter @doodlez-bits/web build && node apps/web/tests/check-explorer-export.mjs && node --experimental-strip-types --disable-warning=ExperimentalWarning apps/web/tests/check-docs-export.mjs && python -B apps/web/tests/check-site-export.py",
+    "web:check": "pnpm run build && python -B scripts/build_web_featured.py --check && python -B scripts/build_web_catalog.py --check && node scripts/build_web_customizer.mjs --check && pnpm --filter @doodlez-bits/web typecheck && pnpm --filter @doodlez-bits/web lint && pnpm --filter @doodlez-bits/web test && python -B scripts/build_readme_banner.py --check",
     "web:qa:browser": "bash apps/web/tests/run-browser-qa.sh"
   }
 }

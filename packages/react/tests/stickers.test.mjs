@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { createElement as h } from "react";
 import { renderToStaticMarkup as render } from "react-dom/server";
-import * as stickers from "doodlez";
-import { InteractiveSticker } from "doodlez/interactions";
+import * as stickers from "doodlez-bits";
+import { InteractiveSticker } from "doodlez-bits/interactions";
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 

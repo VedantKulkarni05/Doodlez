@@ -18,7 +18,7 @@
     160,
     256
   ],
-  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; licensing decision pending.",
+  "provenance": "Original Doodlez artwork authored for Phase 6.4; no third-party art; owner confirmed independent creation and authorized MIT licensing to the extent of rights held.",
   "changes": [
     "Standalone filled message badge with a recognizable speech tail.",
     "Three fixed ink dots retain readability across accent alternatives."
@@ -43,6 +43,6 @@
     "communication"
   ],
   "description": "A rounded speech bubble with three typing dots",
-  "license_status": "pending-review",
+  "license_status": "mit-owner-approved",
   "schema_version": 1
 }

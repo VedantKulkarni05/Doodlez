@@ -1,5 +1,5 @@
 {
-  "name": "@doodlez/web",
+  "name": "@doodlez-bits/web",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -12,7 +12,7 @@
     "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.mjs"
   },
   "dependencies": {
-    "doodlez": "workspace:*",
+    "doodlez-bits": "workspace:*",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"

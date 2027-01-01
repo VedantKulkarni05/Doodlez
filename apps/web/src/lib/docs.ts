@@ -1,6 +1,6 @@
 /** Static documentation routes and their section anchors. */
 export const DOC_TOPICS = [
-  { slug: "", title: "Getting started", description: "Add Doodlez to a React project, or download a sticker for any website.", sections: [
+  { slug: "", title: "Getting started", description: "Add Doodlez Bits to a React project, or download a sticker for any website.", sections: [
     { id: "installation", title: "Installation" }, { id: "use-a-sticker", title: "Use a sticker" }, { id: "without-react", title: "Use without React" },
   ] },
   { slug: "installation", title: "Installation", description: "Set up the package and understand the supported environments.", sections: [
@@ -24,7 +24,7 @@ export const DOC_TOPICS = [
     { id: "export", title: "Export a sticker" }, { id: "formats", title: "Choose a format" }, { id: "html", title: "Use in HTML" }, { id: "dimensions", title: "Export dimensions" },
   ] },
   { slug: "license", title: "License", description: "Understand the current release and licensing status.", sections: [
-    { id: "status", title: "Before the public release" }, { id: "third-party", title: "Third-party notices" }, { id: "contributing", title: "Contributing" },
+    { id: "status", title: "Before the public release" }, { id: "contributing", title: "Contributing" },
   ] },
 ] as const;
 
@@ -34,19 +34,19 @@ export const docsHref = (slug: DocSlug) => slug ? `/docs/${slug}/` : "/docs/";
 export const findDoc = (slug: string) => DOC_TOPICS.find((topic) => topic.slug === slug);
 
 export const INSTALL_COMMANDS = [
-  { manager: "npm", command: "npm install doodlez" },
-  { manager: "pnpm", command: "pnpm add doodlez" },
-  { manager: "yarn", command: "yarn add doodlez" },
+  { manager: "npm", command: "npm install doodlez-bits" },
+  { manager: "pnpm", command: "pnpm add doodlez-bits" },
+  { manager: "yarn", command: "yarn add doodlez-bits" },
 ] as const;
 
 /** Displayed code is also typechecked in docs.test.mjs against the built package. */
 export const DOC_EXAMPLES = {
-  starter: `import { Coffee } from "doodlez";
+  starter: `import { Coffee } from "doodlez-bits";
 
 export function App() {
   return <Coffee size={120} />;
 }`,
-  react: `import { Coffee, CodingStickman, CurvedArrow } from "doodlez";
+  react: `import { Coffee, CodingStickman, CurvedArrow } from "doodlez-bits";
 
 export function Intro() {
   return (
@@ -57,19 +57,19 @@ export function Intro() {
     </div>
   );
 }`,
-  next: `import { PocketGhost } from "doodlez";
+  next: `import { PocketGhost } from "doodlez-bits";
 
 export default function Page() {
   return <PocketGhost size={144} />;
 }`,
-  responsive: `import { CurvedArrow } from "doodlez";
+  responsive: `import { CurvedArrow } from "doodlez-bits";
 
 export function ResponsiveArrow() {
   return (
     <CurvedArrow size="100%" style={{ maxWidth: 240 }} />
   );
 }`,
-  custom: `import { Coffee } from "doodlez";
+  custom: `import { Coffee } from "doodlez-bits";
 
 export function CustomCoffee() {
   return (
@@ -83,14 +83,14 @@ export function CustomCoffee() {
     />
   );
 }`,
-  dark: `import { CodingStickman } from "doodlez";
+  dark: `import { CodingStickman } from "doodlez-bits";
 
 export function DarkIllustration() {
   return <CodingStickman size={144} variant="plain" theme="dark" />;
 }`,
-  motion: `import { Coffee } from "doodlez";
-import { InteractiveSticker } from "doodlez/interactions";
-import "doodlez/interactions.css";
+  motion: `import { Coffee } from "doodlez-bits";
+import { InteractiveSticker } from "doodlez-bits/interactions";
+import "doodlez-bits/interactions.css";
 
 export function AnimatedCoffee() {
   return (
@@ -99,12 +99,12 @@ export function AnimatedCoffee() {
     </InteractiveSticker>
   );
 }`,
-  decorative: `import { Coffee } from "doodlez";
+  decorative: `import { Coffee } from "doodlez-bits";
 
 export function BreakMessage() {
   return <p><Coffee size={64} /> Time for a break.</p>;
 }`,
-  meaningful: `import { ThinkingStickman } from "doodlez";
+  meaningful: `import { ThinkingStickman } from "doodlez-bits";
 
 export function Illustration() {
   return <ThinkingStickman size={120} theme="light" aria-label="A stickman thinking" />;

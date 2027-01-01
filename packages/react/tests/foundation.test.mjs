@@ -5,13 +5,13 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { FoundationFixture } from "../build/fixtures/foundation.js";
 
 test("package root resolves the ESM entry", async () => {
-  const entry = await import("doodlez");
+  const entry = await import("doodlez-bits");
   assert.equal(entry, await import("../dist/index.js"));
 });
 
 test("unexported build paths are inaccessible", async () => {
   await assert.rejects(
-    import("doodlez/dist/index.js"),
+    import("doodlez-bits/dist/index.js"),
     { code: "ERR_PACKAGE_PATH_NOT_EXPORTED" },
   );
 });

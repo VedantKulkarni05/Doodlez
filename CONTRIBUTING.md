@@ -1,6 +1,6 @@
-# Contributing to Doodlez
+# Contributing to Doodlez Bits
 
-Doodlez is in private development. These are proposed standards for contributors. Public contributions will be enabled once artwork and quality standards are stable. Review the public project README and any available asset guidelines before beginning.
+Doodlez Bits is in private development. These are proposed standards for contributors. Public contributions will be enabled once artwork and quality standards are stable. Review the public project README and any available asset guidelines before beginning.
 
 ## Asset workflow
 
@@ -27,6 +27,8 @@ Do not manually modify generated components when the intended fix belongs in sou
 - Do not make unrelated refactors, add speculative infrastructure or commit private credentials.
 - Use short meaningful commits and clear PR descriptions when working in Git.
 
+For website changes, also run `pnpm run web:check` and `pnpm run web:build`. The GitHub CI workflow runs these checks and the package checks on pull requests and main; the fresh consumer matrix is available through manual workflow dispatch. See [Deployment](docs/DEPLOYMENT.md) for static hosting and [Security policy](SECURITY.md) for vulnerability reports.
+
 ## Review checklist
 
 A code or artwork change should explain its purpose, affected assets or API, visual/functional results, validation steps, known limitations and licensing status where relevant. Maintain an actionable review process that catches visual inconsistency, package regressions and bugs without unnecessary bureaucracy.
@@ -37,4 +39,4 @@ When the repository becomes public, use issues for reproducible bugs, asset requ
 
 ## License
 
-Final contribution terms will follow the confirmed project code and artwork licensing. Before public contributions, document how submitted work is licensed and confirm contributors have permission to submit it. The project currently has no published package or finalized contribution license.
+The selected project license is [MIT](LICENSE) for code and artwork that Doodlez Bits has permission to license. Before public contributions open, confirm that contributors have permission to submit their work under the project license and record any applicable third-party terms. New assets stay at `pending-review` until the owner records explicit authorization as `mit-owner-approved`. Before release, run `python -B -m scripts.svg_engine.generate --release-check`; it checks approval records and generated freshness, not legal rights independently. The package remains private and unpublished.
