@@ -43,6 +43,8 @@ assert.match(quickstart, /<svg\b[^>]*width="120"/);
 const licensePage = readFileSync(relative("../out/docs/license/index.html"), "utf8");
 const readme = readFileSync(relative("../../../README.md"), "utf8");
 assert.match(licensePage, /MIT is the selected license/);
+assert.ok(licensePage.includes("https://vercel.com/docs/analytics/privacy-policy"));
+assert.ok(home.includes('/docs/license/#privacy'), "Missing site-wide privacy disclosure link");
 assert.doesNotMatch(licensePage, /id="third-party"/);
 for (const name of ["BricolageGrotesque-OFL.txt", "Inter-OFL.txt", "JetBrainsMono-OFL.txt"]) {
   assert.ok(!licensePage.includes(`/licenses/${name}`), `Font notices should not appear in the website docs: ${name}`);

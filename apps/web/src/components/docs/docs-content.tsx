@@ -195,6 +195,11 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
           <p>The repository is currently private. Contributors with authorized access can review the contribution guidelines. Public contributions and publication are not open yet.</p>
           <a className="docs-text-link" href="https://github.com/VedantKulkarni05/Doodlez-Bits/blob/main/CONTRIBUTING.md">Contribution guidelines (private repository)</a>
         </Section>
+        <Section id="privacy">
+          <p>This website uses Vercel Web Analytics to understand visits and page usage. Vercel provides aggregate statistics about pages, referrers, approximate location, and device and browser information, without analytics cookies. Do not include personal or sensitive information in search queries or URLs.</p>
+          <p>Sticker customization, downloads and clipboard actions run locally in your browser. The website saves your theme preference locally.</p>
+          <a className="docs-text-link" href="https://vercel.com/docs/analytics/privacy-policy">How Vercel Web Analytics handles data</a>
+        </Section>
       </>;
   }
 }

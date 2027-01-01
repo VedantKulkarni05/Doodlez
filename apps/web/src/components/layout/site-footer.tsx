@@ -43,6 +43,7 @@ export function SiteFooter() {
             <a href={repo}>GitHub (private)</a>
             <a href={`${repo}/blob/main/CONTRIBUTING.md`}>Contributing</a>
             <Link href="/docs/license/">License</Link>
+            <Link href="/docs/license/#privacy">Privacy &amp; analytics</Link>
           </nav>
         </div>
         <p className="footer-status">Doodlez Bits · Project in development</p>
