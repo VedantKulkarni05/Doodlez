@@ -18,7 +18,7 @@ The root `vercel.json` is the verified static-host configuration. Use the reposi
 
 Keep staging and preview deployments protected with the provider's access controls. A robots policy is not authentication, nor does a disallow guarantee that an externally linked URL will never appear in search. Connecting a repository can trigger deployment; do not connect until the maintainer has authorized it.
 
-The assigned production origin is `https://doodlez-bits.vercel.app`. Until the public release is explicitly approved, retain Vercel Authentication for all deployments and leave the indexing variables unset. The production environment name does not imply public access.
+The assigned production origin is `https://doodlez-bits.vercel.app`. Until a public website launch is separately approved, retain Vercel Authentication for all deployments and leave the indexing variables unset. The production environment name does not imply public access.
 
 ### Vercel Web Analytics
 

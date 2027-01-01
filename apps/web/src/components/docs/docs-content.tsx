@@ -16,7 +16,7 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
     case "":
       return <>
         <Section id="installation">
-          <p>Install the package when it is published. Doodlez Bits is currently a private release candidate.</p>
+          <p>Install Doodlez Bits from npm with your package manager.</p>
           <InstallCommand />
           <Link className="docs-text-link" href="/docs/installation/">Compatibility and local setup</Link>
         </Section>
@@ -33,11 +33,11 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
     case "installation":
       return <>
         <Section id="package">
-          <p>The package is not published yet. These are the install commands planned for the first public npm release under the name <code>doodlez-bits</code>.</p>
+          <p>Install Doodlez Bits from npm with the package manager you use.</p>
           <InstallCommand />
         </Section>
         <Section id="compatibility">
-          <p>The private package ships named ESM React components with TypeScript declarations. React is a peer dependency, not bundled with the artwork.</p>
+          <p>The package ships named ESM React components with TypeScript declarations. React is a peer dependency, not bundled with the artwork.</p>
           <dl className="docs-facts">
             <div><dt>React peer range</dt><dd><code>^18.3.1 || ^19.3.1</code></dd></div>
             <div><dt>Verified React versions</dt><dd>18.3.1 and 19.3.1</dd></div>
@@ -187,12 +187,12 @@ export function DocsContent({ topic }: { topic: DocTopic }) {
     case "license":
       return <>
         <Section id="status">
-          <p>Doodlez Bits is intended to be open source, but the npm package is private and unpublished. MIT is the selected license for Doodlez Bits code and artwork that we have permission to license. The owner has confirmed the provenance of the 52 current illustrations and authorized MIT licensing to the extent of rights held. Public release checks are pending.</p>
+          <p>Doodlez Bits is an open-source package. MIT applies to Doodlez Bits code and artwork to the extent of rights held. The owner confirmed the provenance of the 52 current illustrations and authorized MIT licensing to that extent.</p>
           <p>The MIT license applies only to rights Doodlez Bits holds. It does not grant trademark rights or override third-party licenses. Keep the copyright and license notice when redistributing covered materials.</p>
           <a className="docs-text-link" href="/licenses/Doodlez-Bits-MIT.txt">Read the MIT license</a>
         </Section>
         <Section id="contributing">
-          <p>The repository is currently private. Contributors with authorized access can review the contribution guidelines. Public contributions and publication are not open yet.</p>
+          <p>The repository is currently private. Contributors with authorized access can review the contribution guidelines. Public contributions are not open yet.</p>
           <a className="docs-text-link" href="https://github.com/VedantKulkarni05/Doodlez-Bits/blob/main/CONTRIBUTING.md">Contribution guidelines (private repository)</a>
         </Section>
         <Section id="privacy">
