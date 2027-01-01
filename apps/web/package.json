@@ -12,6 +12,7 @@
     "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "2.0.1",
     "doodlez-bits": "workspace:*",
     "next": "16.5.3",
     "react": "19.3.1",

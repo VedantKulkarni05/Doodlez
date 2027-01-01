@@ -18,6 +18,12 @@ The root `vercel.json` is a proposed static-host configuration. If Vercel is sel
 
 Keep staging and preview deployments protected with the provider's access controls. A robots policy is not authentication, nor does a disallow guarantee that an externally linked URL will never appear in search. Connecting a repository can trigger deployment; do not connect until the maintainer has authorized it.
 
+### Vercel Web Analytics
+
+The website includes Vercel's official Next.js App Router integration. To collect data, enable **Web Analytics** for the Vercel project in its dashboard, then deploy the site. No analytics environment variables or custom tracking events are required. Vercel adds its Analytics script and intake routes after deployment, including routes under `/_vercel/insights/*`; this is handled by Vercel and does not change the static export output directory or the Other framework preset. The existing security headers do not set a Content Security Policy or apply immutable caching outside `/_next/static/`.
+
+Vercel describes Web Analytics as aggregated, anonymous measurement that does not use third-party cookies. Page views can include the URL, filtered query parameters, referrer, approximate geolocation, device/browser information and timestamp; visitor identification uses a request hash discarded after 24 hours. Do not place personal or sensitive information in page paths or query parameters. Review the site's privacy disclosures and any consent obligations that apply to its audience before enabling analytics; this implementation does not determine those obligations.
+
 ## Search and social previews
 
 An ordinary build emits noindex/nofollow metadata, a disallow-all robots file, and an empty sitemap. It does not contain guessed canonical or social URLs.
