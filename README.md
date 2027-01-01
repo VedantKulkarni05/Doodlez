@@ -14,7 +14,7 @@ Original, customizable SVG stickers for developers, designers and creators. Add 
 
 **52 illustrations · 6 collections · 284 generated SVG presets**
 
-> **Release status.** The `doodlez-bits@1.0.0` npm package is prepared but has not yet been published. The website is at [doodlez-bits.vercel.app](https://doodlez-bits.vercel.app) and currently requires Vercel Authentication.
+> **Release status.** The [`doodlez-bits@1.0.0`](https://www.npmjs.com/package/doodlez-bits) npm package is published. The website is at [doodlez-bits.vercel.app](https://doodlez-bits.vercel.app) and currently requires Vercel Authentication.
 
 ## What Doodlez Bits offers
 
@@ -38,7 +38,7 @@ Original, customizable SVG stickers for developers, designers and creators. Add 
 
 ## Developer experience
 
-The examples below target `doodlez-bits@1.0.0`. The install command will work after the first npm publication.
+The examples below target the published `doodlez-bits@1.0.0` package.
 
 ### Installation
 
@@ -99,7 +99,7 @@ The optional motion interface is designed for decorative children only, keeps st
 - [x] Artwork provenance, license notices and v1.0.0 release preparation
 - [x] Release-candidate security, accessibility and compatibility verification
 - [x] Remote CI and final npm archive verification
-- [ ] First npm release
+- [x] First npm release
 
 ## Local development
 
@@ -176,7 +176,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the proposed contribution workflow.
 
 ## License
 
-Doodlez Bits uses the [MIT License](LICENSE) for its code and artwork to the extent that we hold rights to license them. This does not grant trademark rights or override third-party licenses. The owner has reviewed the provenance of all 52 current illustrations (21 Doodlez-originated and 31 Claude-assisted) and authorized MIT licensing to the extent of rights held. This is not independent legal certification. The `doodlez-bits@1.0.0` package is prepared but not yet published. See the [package changelog](packages/react/CHANGELOG.md).
+Doodlez Bits uses the [MIT License](LICENSE) for its code and artwork to the extent that we hold rights to license them. This does not grant trademark rights or override third-party licenses. The owner has reviewed the provenance of all 52 current illustrations (21 Doodlez-originated and 31 Claude-assisted) and authorized MIT licensing to the extent of rights held. This is not independent legal certification. The `doodlez-bits@1.0.0` package is published on npm. See the [package changelog](packages/react/CHANGELOG.md).
 
 ### Typography
 
